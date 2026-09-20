@@ -86,7 +86,9 @@ String Catalogs + App Intents. iOS 18+, iPhone (dikey + yatay), iPad ve iPhone D
 - **Sürüm 1.0 (build 1) Guideline 4.2 ile REDDEDİLDİ** (19 Eylül 2026, inceleme cihazı iPhone 17 Pro Max,
   submission `e2f25ed0-17b3-4c3f-9f6d-2dc6bf0b5a19`): "primarily offers content to view, not enough content".
   ASC'de yalnızca 1.0 sürümü açık (`REJECTED`), 1.1 açılmadı; TestFlight'ta build 1-5 duruyor.
-  **Yeniden gönderim 1.0 / build 6** ile yapılır (`MARKETING_VERSION 1.0`, `CURRENT_PROJECT_VERSION 6`).
+  **Yeniden gönderildi: 1.0 / build 6, 20 Eylül 2026 `WAITING_FOR_REVIEW`** (`MARKETING_VERSION 1.0`,
+  `CURRENT_PROJECT_VERSION 6`); 4.2 cevabı App Review notlarına da yazıldı, mağaza metinleri ve 8'er
+  ekran görüntüsü (tr + en-US × iPhone 6,9" + iPad 13") güncellendi.
   ASC App ID `6811577378`, bundle `com.solvy.kokce`, takım `PY8XQ9L8AA`, ücretsiz, 175 ülke, 4+.
 - **4.2'ye cevap olarak eklenen etkileşimli yetenekler:** "Yolları kesişenler" (`RootNetwork`, 58 kök
   kümesi / 120 kelime, künyede kart + ayrı liste), değer döndüren Siri intent'i (`TodayWordIntent` artık

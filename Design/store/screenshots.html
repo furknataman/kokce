@@ -137,36 +137,36 @@
   }
   .widget-group { display: flex; flex-direction: column; align-items: center; width: 100%; }
   .widget-label {
-    margin: 0 0 6%; font-size: 30px; font-weight: 600; letter-spacing: .14em;
+    margin: 0 0 5%; font-size: 34px; font-weight: 600; letter-spacing: .14em;
     text-transform: uppercase; color: var(--gold-ink);
   }
-  /* Küçük + orta ikili, ekran genişliğinin ~%88'i — okunurluk için büyük
-     tutuluyor (önceki sürümde küçük kalıp ortada yüzüyordu). */
+  /* Küçük + orta ikili, ekran genişliğinin ~%96'sı — kenara yakın, azami
+     büyüklükte (önceki sürümde ~%88 kalıp hâlâ küçük görünüyordu). */
   .widget-home__stack {
     display: flex; align-items: center; justify-content: center;
-    gap: 4%; width: 100%;
+    gap: 3%; width: 100%;
   }
   /* `.screen img { width:100% }` (0,1,1) tek sınıflı bir kuraldan (0,1,0)
      daha spesifiktir; burada atalı iki sınıfla (0,2,0) bilerek geçiliyor. */
   .widget-shot { display: block; border-radius: 11%; box-shadow: 0 30px 55px rgba(15,16,28,.28); flex: 0 0 auto; }
-  .widget-scene .widget-shot--medium { width: 54%; }
-  .widget-scene .widget-shot--small { width: 30%; }
+  .widget-scene .widget-shot--medium { width: 60%; }
+  .widget-scene .widget-shot--small { width: 33%; }
   /* Kilit ekranı: koyu zemin + widget'ın kendi render'ı; saat/tarih bağlamı
      taşıdığı için kalıyor (bu, sistemin kendi kilit ekranını taklit eden bir
      durum çubuğu/Dynamic Island değil — düz bir okuma yardımcısı). */
   .lock-badge {
-    width: 68%;
+    width: 82%;
     background: linear-gradient(180deg, #141d34 0%, #05070f 100%);
     border-radius: 8%; padding: 8%;
     display: flex; flex-direction: column; align-items: center;
     box-shadow: 0 40px 70px rgba(10,10,22,.32), inset 0 0 0 1px rgba(255,255,255,.05);
   }
-  .lock-badge__time { margin: 0; color: #F6EFDF; font-family: var(--sans); font-weight: 200; font-size: 56px; line-height: 1; }
-  .lock-badge__date { margin: 6px 0 6%; color: rgba(246,239,223,.72); font-size: 22px; font-weight: 500; }
+  .lock-badge__time { margin: 0; color: #F6EFDF; font-family: var(--sans); font-weight: 200; font-size: 62px; line-height: 1; }
+  .lock-badge__date { margin: 8px 0 6%; color: rgba(246,239,223,.72); font-size: 26px; font-weight: 500; }
   .lock-badge .widget-shot--lock { width: 100%; box-shadow: none; }
-  .slide.ipad .widget-label { font-size: 34px; }
-  .slide.ipad .lock-badge__time { font-size: 66px; }
-  .slide.ipad .lock-badge__date { font-size: 26px; }
+  .slide.ipad .widget-label { font-size: 38px; }
+  .slide.ipad .lock-badge__time { font-size: 72px; }
+  .slide.ipad .lock-badge__date { font-size: 30px; }
 
   /* ---- 08: Siri kompozisyonu — yalnızca soru metni + uygulamanın gerçek
      snippet render'ı (shots/widgets/siri.png), ikinci bir kart içine
