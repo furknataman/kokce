@@ -112,6 +112,11 @@ String Catalogs + App Intents. iOS 18+, iPhone (dikey + yatay), iPad ve iPhone D
   en güçlü kartı budur. Arşiv (geçmiş günler) de bekliyor ama `schedule.start` 14 Eylül olduğu için
   şimdilik yalnızca birkaç gün gösterir; `start` geri alınmadan anlamlı değil.
 - ControlWidget (Kontrol Merkezi) yapılmadı — inceleme için gereksiz, istenirse eklenir.
+- Slayt 07'deki kilit ekranı kartında sahte "9:41" duruyor. Apple'ın kendi pazarlama görsellerinde
+  standart olduğu için bırakıldı; metadata reddi gelirse ilk bakılacak yer burası
+  (`Design/store/screenshots.html`, `.lock-badge__time`).
+- **ASC ekran görüntüsü yüklerken** commit adımı (`PATCH /appScreenshots/{id}`) ara sıra sebepsiz
+  `401 NOT_AUTHORIZED` dönüyor; anahtar/token sorunu değil, aynı dosyayı silip yeniden yüklemek çözüyor.
 - Widget'ın kip (`wordOfDay.mode`) okuması imzasız simülatörde doğrulanamadı; gerçek cihazda test et.
 - **iPhone Duo'ya özel uyum bekliyor:** tam kenar + menteşe (`reservedRegions(.division)`) iOS 27.1 SDK ister;
   Xcode 27.1 kararlı çıkınca yapılır. İç ekran regular×regular olduğundan mevcut bölünmüş düzen zaten çalışır.
