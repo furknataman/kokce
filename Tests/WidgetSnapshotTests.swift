@@ -4,14 +4,14 @@ import Testing
 import WidgetKit
 import KokenKit
 
-/// Dört widget ailesinin görünümünü gerçek nokta boyutlarında render eder ve
+/// Altı widget ailesinin görünümünü gerçek nokta boyutlarında render eder ve
 /// PNG olarak yazar. Simülatörün widget galerisine widget eklemenin `simctl`
 /// karşılığı yok; görsel doğrulama bu yüzden görünümlerin kendisinden alınır.
 @Suite("Widget anlık görüntüleri")
 @MainActor
 struct WidgetSnapshotTests {
 
-    @Test("Dört aile açık ve koyu modda render edilir")
+    @Test("Altı aile açık ve koyu modda render edilir")
     func rendersEveryFamily() throws {
         let directory = FileManager.default.temporaryDirectory
             .appendingPathComponent("kokce-widget-snapshots", isDirectory: true)
@@ -35,11 +35,17 @@ struct WidgetSnapshotTests {
                 try render(KokceAccessoryView(word: word), size: CGSize(width: 172, height: 76),
                            scheme: scheme, accessory: true,
                            to: directory.appendingPathComponent("widget-lock\(suffix).png"))
+                try render(KokceInlineAccessoryView(word: word), size: CGSize(width: 180, height: 20),
+                           scheme: scheme, accessory: true,
+                           to: directory.appendingPathComponent("widget-inline\(suffix).png"))
+                try render(KokceCircularAccessoryView(word: word), size: CGSize(width: 76, height: 76),
+                           scheme: scheme, accessory: true,
+                           to: directory.appendingPathComponent("widget-circular\(suffix).png"))
             }
         }
 
         print("SNAPSHOT_DIR=\(directory.path)")
-        #expect(try FileManager.default.contentsOfDirectory(atPath: directory.path).count == 16)
+        #expect(try FileManager.default.contentsOfDirectory(atPath: directory.path).count == 24)
     }
 
     /// Kilit ekranı ailesi sistemin zemininde beyaz çizilir; diğerleri parşömen

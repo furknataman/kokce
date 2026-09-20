@@ -15,12 +15,25 @@ struct TodayView: View {
                 if let word = model.todayWord {
                     WordDetailView(word: word, day: .now)
                 } else {
-                    ContentUnavailableView("today.empty", systemImage: "book.closed")
+                    ContentUnavailableView("today.empty", systemImage: Symbols.todayEmpty)
                         .kokenBackground()
                         .navigationTitle("tab.today")
                 }
             }
             .navigationDestination(for: Word.self) { WordDetailView(word: $0) }
+            .toolbar {
+                // Favori/paylaşım künyenin kendi araç çubuğunda (`WordDetailView`,
+                // `.topBarTrailing`); bu menü çakışmasın diye karşı köşede.
+                ToolbarItem(placement: .topBarLeading) {
+                    // ponytail: tek giriş noktası, menü sarmalayıcısına gerek yok.
+                    NavigationLink {
+                        RootFamiliesView()
+                    } label: {
+                        Label("today.menu.rootFamilies", systemImage: Symbols.rootFamilies)
+                    }
+                    .tint(Theme.accent)
+                }
+            }
         }
     }
 }

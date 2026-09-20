@@ -7,13 +7,15 @@ oturumları için konvansiyonları tanımlar. Plan: `~/.claude/plans/yeni-bir-pr
 
 ```bash
 xcodegen generate          # Kaynak dosya ekleyince/silince/yeniden adlandırınca HER ZAMAN. .xcodeproj üretilir, elle düzenlenmez.
-xcodebuild build -scheme Koken -destination 'platform=iOS Simulator,name=iPhone 17' CODE_SIGNING_ALLOWED=NO -quiet
+xcodebuild build -scheme Koken -destination 'id=<simülatör UDID>' CODE_SIGNING_ALLOWED=NO -quiet
 cd Packages/KokenKit && swift test          # alan mantığı testleri, macOS host'ta çalışır
 python3 scripts/validate_words.py           # içerik doğrulaması
 ```
 
-Zincir: Xcode 26.6, Swift 6.3, XcodeGen 2.44. Simülatör adı için
-`xcrun simctl list devices available` (bu makinede `iPhone 17 Pro` yok).
+Zincir: Xcode 27.0 (iOS 27 SDK), Swift 6.4, XcodeGen 2.44. Simülatör artık Xcode içindeki Device Hub'dır;
+`simctl` ekrana dokunamaz, görsel doğrulama `Tests/AdaptiveLayoutTests.swift` anlık görüntüsüyle yapılır. Simülatör adı için
+`xcrun simctl list devices available`; ada göre `-destination` çözülmüyor, **UDID kullan**
+(20 Eylül 2026: iPhone 16 Pro Max, 17 Pro Max, 18 Pro, 18 Pro Max).
 
 Kullanıcıya görünen ad **Kökçe**'dir; klasör, şema ve hedef adları (`Koken`,
 `KokenKit`, `KokenWidget`) ile Swift modül adları değişmeden kalır.
@@ -21,7 +23,7 @@ Kullanıcıya görünen ad **Kökçe**'dir; klasör, şema ve hedef adları (`Ko
 ## Mimari
 
 Yalnızca yerli yığın, **üçüncü parti bağımlılık yok**: SwiftUI + WidgetKit +
-String Catalogs. iOS 18+, iPhone. Hesap yok, sunucu yok; içerik yerelden okunur.
+String Catalogs + App Intents. iOS 18+, iPhone (dikey + yatay), iPad ve iPhone Duo. Hesap yok, sunucu yok; içerik yerelden okunur.
 
 - **`project.yml` tek doğruluk kaynağıdır** (XcodeGen). `.xcodeproj`/`.pbxproj`
   elle düzenlenmez.
@@ -67,36 +69,63 @@ String Catalogs. iOS 18+, iPhone. Hesap yok, sunucu yok; içerik yerelden okunur
   tonları; **kırmızı kullanılmaz**. Kelime başlıkları `.fontDesign(.serif)`.
   Liquid Glass yalnızca gezinme/kontrollerde, `#available(iOS 26)` arkasında.
 - **Deep link:** `kokce://word/<id>`; bilinmeyen id Bugün sekmesine düşer.
+- **Uyarlanabilir düzen:** Sözlük `NavigationSplitView` (dar genişlikte kendiliğinden tek sütun;
+  `horizontalSizeClass` dallanması yazılmaz), gezinme seçim tabanlıdır (`AppModel.dictionarySelection`).
+- **Arama sekmesi tek istisnadır:** compact genişlikte `NavigationStack`, regular'da `NavigationSplitView`
+  (`horizontalSizeClass` dallanması yalnızca burada serbest). `.searchable` gezinme kabının **içinde**
+  uygulanır; `RootTabView`'daki `tabViewSearchActivation(.searchTabSelection)` (iOS 26+) sayesinde arama
+  sekmesi seçilince alt çubuk arama alanına dönüşür (Müzik gibi), `searchToolbarBehavior(.minimize)` ile
+  kaydırınca büyütece iner. `NavigationSplitView` alanı alt çubuğa taşımıyor, bu yüzden dal şart.
+  `WordDetailView` ≥ 900 pt genişlikte iki sütun. Sekme stili `.sidebarAdaptable` yapılmaz (üç sütun olur).
+- **SF Symbols:** tüm adlar `App/DesignSystem/Symbols.swift` içinde; görünümlerde string literal kullanılmaz.
+- **App Intents:** `App/Intents/` — `WordEntity` Spotlight'a dizinlenir (`AppModel.apply` →
+  `WordSpotlightIndex.reindex`; iOS 27'de ayrıca `IndexedEntityQuery`), intent'ler deep link yolunu kullanır.
 
-## Proje durumu (13 Eylül 2026)
+## Proje durumu (20 Eylül 2026)
 
-- **Sürüm 1.0 (build 1) App Store incelemesinde** (`WAITING_FOR_REVIEW`). ASC App ID `6811577378`,
-  bundle `com.solvy.kokce`, takım `PY8XQ9L8AA`. Ücretsiz, 175 ülke, yaş 4+, kategori Eğitim/Referans,
-  metadata TR + en-US, iPhone 6,9" ve iPad 13" ekran görüntüleri yüklü.
-- **Build yükleme:** `xcodebuild archive` + `-exportArchive` (`method: app-store-connect`,
-  `destination: upload`) **`-allowProvisioningUpdates` ile Xcode hesabından**; ASC API anahtarı
-  cloud signing yetkisi vermiyor. Sonraki sürümde `CURRENT_PROJECT_VERSION` artırılır.
-- **İçerik:** `words.json` contentVersion 3, 538 kelime (250 gündelik, 288 az bilinen; 429 yüksek /
-  109 orta güven; 12 kelime kaynaksız olduğu için elendi). Uzak katalog GitHub `main` dalından çekilir.
+- **Sürüm 1.0 (build 1) Guideline 4.2 ile REDDEDİLDİ** (19 Eylül 2026, inceleme cihazı iPhone 17 Pro Max,
+  submission `e2f25ed0-17b3-4c3f-9f6d-2dc6bf0b5a19`): "primarily offers content to view, not enough content".
+  ASC'de yalnızca 1.0 sürümü açık (`REJECTED`), 1.1 açılmadı; TestFlight'ta build 1-5 duruyor.
+  **Yeniden gönderim 1.0 / build 6** ile yapılır (`MARKETING_VERSION 1.0`, `CURRENT_PROJECT_VERSION 6`).
+  ASC App ID `6811577378`, bundle `com.solvy.kokce`, takım `PY8XQ9L8AA`, ücretsiz, 175 ülke, 4+.
+- **4.2'ye cevap olarak eklenen etkileşimli yetenekler:** "Yolları kesişenler" (`RootNetwork`, 58 kök
+  kümesi / 120 kelime, künyede kart + ayrı liste), değer döndüren Siri intent'i (`TodayWordIntent` artık
+  uygulamayı açmadan diyalog + snippet döner), yapılandırılabilir widget (havuz seçimi) + `accessoryInline`
+  ve `accessoryCircular` aileleri. Resolution Center cevabı: `Design/store/review-reply-en.md`.
+- **Build yükleme:** `xcodebuild archive` **`-allowProvisioningUpdates` ile** (imza Xcode hesabından;
+  ASC API anahtarı cloud signing yetkisi vermiyor), sonra `-exportArchive` **`destination: export`** ile
+  yerel `.ipa`, en son `xcrun altool --upload-app --apiKey 8V625UMHKD --apiIssuer <issuer>`.
+  `destination: upload` "Failed to Use Accounts" veriyor. Her yüklemede `CURRENT_PROJECT_VERSION` artırılır.
+- **İçerik:** `words.json` contentVersion 7, 808 kelime (251 gündelik, 557 az bilinen; 563 yüksek /
+  245 orta güven), 1,58 MB, `schedule.start` 14 Eylül 2026. Uzak katalog GitHub `main` dalından çekilir.
 - **Mağaza varlıkları:** `Design/app-icon.svg` (ikon), `Design/store/screenshots.html` + `render.sh`
-  (`out/` gitignore'da), `Design/store/metadata-tr.md`, `Design/review/kelimeler.html` (insan incelemesi).
-- **Çalışma modeli:** Claude orkestra şefi; kod Opus alt ajanları; içerik üretimi ve kod incelemesi
+  (slayt numaralarını HTML'den okur, `out/` gitignore'da), `Design/store/metadata-tr.md` (808'e göre
+  güncel, açıklama özellik odaklı), `Design/review/kelimeler.html` (insan incelemesi).
+- **Çalışma modeli:** Claude orkestra şefi; kod alt ajanları; içerik üretimi ve kod incelemesi
   Codex (`codex exec -s read-only`). İş bitmeden simülatör açılmaz; son denetim tek simülatörde.
 
 ### Bilinen eksikler / sonraki adımlar
+- **İkinci bir 4.2 reddi gelirse ilk eklenecek şey quiz** ("Kökünü bul": mevcut alanlardan üretilen çoktan
+  seçmeli soru + skor/seri). Kullanıcı bu turda kapsam dışı bıraktı; "kullanıcı ne yapıyor" argümanının
+  en güçlü kartı budur. Arşiv (geçmiş günler) de bekliyor ama `schedule.start` 14 Eylül olduğu için
+  şimdilik yalnızca birkaç gün gösterir; `start` geri alınmadan anlamlı değil.
+- ControlWidget (Kontrol Merkezi) yapılmadı — inceleme için gereksiz, istenirse eklenir.
 - Widget'ın kip (`wordOfDay.mode`) okuması imzasız simülatörde doğrulanamadı; gerçek cihazda test et.
-- iPad'de Ayarlar formu tam genişlik; `Theme.contentMaxWidth` ile daraltılabilir.
+- **iPhone Duo'ya özel uyum bekliyor:** tam kenar + menteşe (`reservedRegions(.division)`) iOS 27.1 SDK ister;
+  Xcode 27.1 kararlı çıkınca yapılır. İç ekran regular×regular olduğundan mevcut bölünmüş düzen zaten çalışır.
 - Elenen kelimeler doğru yazımla yeniden çekilebilir: `siluet`→`silüet`, `iskarmoz`→`ıskarmoz`,
   `nekahat`→`nekahet`, `ağu`→`ağı`, `stakato`→`staccato`; Kubbealtı kaynak olarak hatta yok.
+- İçerik kuyruğunda 25 işlenmemiş kelime (`scripts/wordlist.json`) + ham listelerde ~35 başlık.
 - EN arayüzde köken dili adları Türkçe (`languages` sözlüğü tek dilli).
 - ASC "Uygulama Gizliliği" beyanı yalnızca web'den girilir (veri toplanmıyor).
 
-### 1.1 için özellik fikirleri (kullanıcı, 13 Eylül 2026)
-- **Akraba kelimeler tıklanabilir:** `relatives` içindeki her kelime sözlükte madde olsun (eksikler
-  içerik hattıyla üretilir); dokununca detay açılır.
-- **"Bağlantı var mı?":** iki kelime seçilir, ortak kök/ara halka bulunursa gösterilir
-  (ör. kalem ↔ kalamar: Yunanca *kálamos*). Şemaya `root` alanı (Arapça üçlü kök `k-t-b`,
-  Farsça/Yunanca kök biçimi) eklenir; eşleme `chain[].form` + `root` üzerinden yapılır.
+### Sonraki sürüm için fikirler
+- **Akraba kelimeler tıklanabilir:** yapıldı; ayrıca `relatives` hedeflerinin 422'si hâlâ sözlükte madde
+  değil, içerik hattıyla üretilirse ağ belirgin şekilde zenginleşir.
+- **İki kelime arası yol bulma:** "Yolları kesişenler" tek halkayı yakalıyor; iki kelime seçip aradaki
+  zinciri göstermek için şemaya `root` alanı (Arapça üçlü kök `k-t-b`, Farsça/Yunanca kök biçimi)
+  eklenmeli. `RootNetwork` bu alan gelince genişletilir — **aksan katlaması yapılmaz**, gerekçesi
+  `RootNetwork.links(in:)` doc yorumunda.
 - İçerik genişletme: edebî/Osmanlıca ağırlıklı ~300 kelime (`scripts/edebilist.raw.json`),
   mevcut `schedule.ids` sonuna eklenir; mağaza sürümü beklemeden GitHub'dan dağıtılır.
 - **Uzak katalog boyut sınırı:** `WordRepository` 2 MB kabul ediyor; `words.json` v4 = 1,57 MB (801 kelime).

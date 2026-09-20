@@ -20,8 +20,8 @@ struct KokceWidgetView: View {
             .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
             .widgetURL(entry.word.flatMap { DeepLink.url(wordID: $0.id) })
             .containerBackground(for: .widget) {
-                // Kilit ekranı ailesi sistemin kendi zeminini kullanır.
-                if family == .accessoryRectangular {
+                // Kilit ekranı aileleri sistemin kendi zeminini kullanır.
+                if isAccessoryFamily {
                     Color.clear
                 } else {
                     Theme.parchment
@@ -29,11 +29,17 @@ struct KokceWidgetView: View {
             }
     }
 
+    private var isAccessoryFamily: Bool {
+        family == .accessoryRectangular || family == .accessoryInline || family == .accessoryCircular
+    }
+
     @ViewBuilder
     private var content: some View {
         if let word = entry.word {
             switch family {
             case .accessoryRectangular: KokceAccessoryView(word: word)
+            case .accessoryInline: KokceInlineAccessoryView(word: word)
+            case .accessoryCircular: KokceCircularAccessoryView(word: word)
             case .systemMedium: KokceMediumView(entry: entry, word: word)
             case .systemLarge: KokceLargeView(entry: entry, word: word)
             default: KokceSmallView(entry: entry, word: word)
@@ -41,7 +47,7 @@ struct KokceWidgetView: View {
         } else {
             Text("widget.empty", bundle: KokceStrings.bundle)
                 .font(.caption)
-                .foregroundStyle(family == .accessoryRectangular ? Color.primary : Theme.inkSoft)
+                .foregroundStyle(isAccessoryFamily ? Color.primary : Theme.inkSoft)
         }
     }
 }
@@ -233,6 +239,35 @@ struct KokceAccessoryView: View {
     }
 }
 
+/// Kilit ekranı satır içi. Sistem tek satıra indirdiği için ayrıca kesme
+/// uygulanmaz; kelime ve kısa anlam bir çizgiyle ayrılır.
+struct KokceInlineAccessoryView: View {
+    let word: Word
+
+    var body: some View {
+        Text("\(word.word) — \(word.shortMeaning)")
+    }
+}
+
+/// Kilit ekranı dairesi. Sistem zemini + serif baş harf + küçük yaprak.
+struct KokceCircularAccessoryView: View {
+    private static let turkish = Locale(identifier: "tr_TR")
+    let word: Word
+
+    var body: some View {
+        ZStack {
+            AccessoryWidgetBackground()
+            VStack(spacing: 1) {
+                Text(word.word.prefix(1).uppercased(with: Self.turkish))
+                    .font(.kokenWord(.title2))
+                Image(systemName: "leaf.fill")
+                    .font(.caption2)
+                    .widgetAccentable()
+            }
+        }
+    }
+}
+
 /// "GÜNÜN KELİMESİ" — büyük harfli metin katalogda hazır durur; Türkçede
 /// `i` harfinin büyütülmesi yerel ayara bağlı olduğu için kodda çevrilmez.
 private struct KokceLabel: View {
@@ -320,6 +355,18 @@ private struct KokceStepRow: View {
 }
 
 #Preview("Kilit ekranı", as: .accessoryRectangular) {
+    KokceWidget()
+} timeline: {
+    KokcePreview.entry
+}
+
+#Preview("Kilit ekranı — satır içi", as: .accessoryInline) {
+    KokceWidget()
+} timeline: {
+    KokcePreview.entry
+}
+
+#Preview("Kilit ekranı — daire", as: .accessoryCircular) {
     KokceWidget()
 } timeline: {
     KokcePreview.entry

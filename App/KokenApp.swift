@@ -1,10 +1,19 @@
+import AppIntents
 import SwiftUI
 import KokenKit
 
 @main
 struct KokenApp: App {
-    @State private var model = AppModel()
+    @State private var model: AppModel
     @Environment(\.scenePhase) private var scenePhase
+
+    init() {
+        // Intent'ler (Spotlight, Kestirmeler, Siri) aynı modele ulaşsın diye
+        // model bağımlılık olarak kaydedilir.
+        let model = AppModel()
+        _model = State(initialValue: model)
+        AppDependencyManager.shared.add(dependency: model)
+    }
 
     var body: some Scene {
         WindowGroup {

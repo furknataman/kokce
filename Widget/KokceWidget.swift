@@ -92,7 +92,7 @@ enum KokceSummary {
     }
 }
 
-struct KokceProvider: TimelineProvider {
+struct KokceProvider: AppIntentTimelineProvider {
 
     /// Uzantının kendi bundle'ındaki katalog; App Group'ta daha yeni bir
     /// önbellek varsa `CatalogLoader` onu seçer. Widget uygulama hiç açılmadan
@@ -138,31 +138,33 @@ struct KokceProvider: TimelineProvider {
         firstWordEntry()
     }
 
-    func getSnapshot(in context: Context, completion: @escaping (KokceEntry) -> Void) {
-        completion(firstWordEntry())
+    func snapshot(for configuration: KokceWidgetIntent, in context: Context) async -> KokceEntry {
+        firstWordEntry()
     }
 
     /// Önümüzdeki 7 günün girdisi önceden üretilir; her giriş İstanbul gece
     /// yarısında başlar, böylece widget gün dönümünü sistemden bağımsız çevirir.
-    func getTimeline(in context: Context, completion: @escaping (Timeline<KokceEntry>) -> Void) {
+    /// Havuz, yapılandırmadan seçilmişse ondan; `followSettings` ise Ayarlar'daki
+    /// kipten (`WordOfDayMode.current()`) gelir.
+    func timeline(for configuration: KokceWidgetIntent, in context: Context) async -> Timeline<KokceEntry> {
         guard let catalog = catalog() else {
-            completion(Timeline(entries: [KokceEntry.empty], policy: .atEnd))
-            return
+            return Timeline(entries: [KokceEntry.empty], policy: .atEnd)
         }
-        let mode = WordOfDayMode.current()
+        let mode = configuration.pool.mode ?? WordOfDayMode.current()
         let days = WordOfDay.upcoming(from: .now, count: 7, in: catalog, mode: mode)
         let entries = days.map { entry(for: $0.word, date: $0.date, in: catalog) }
-        completion(Timeline(entries: entries.isEmpty ? [KokceEntry.empty] : entries, policy: .atEnd))
+        return Timeline(entries: entries.isEmpty ? [KokceEntry.empty] : entries, policy: .atEnd)
     }
 }
 
 struct KokceWidget: Widget {
     var body: some WidgetConfiguration {
-        StaticConfiguration(kind: "KokceWidget", provider: KokceProvider()) { entry in
+        AppIntentConfiguration(kind: "KokceWidget", intent: KokceWidgetIntent.self, provider: KokceProvider()) { entry in
             KokceWidgetView(entry: entry)
         }
         .configurationDisplayName(Text("widget.title"))
         .description(Text("widget.description"))
-        .supportedFamilies([.systemSmall, .systemMedium, .systemLarge, .accessoryRectangular])
+        .supportedFamilies([.systemSmall, .systemMedium, .systemLarge,
+                            .accessoryRectangular, .accessoryInline, .accessoryCircular])
     }
 }

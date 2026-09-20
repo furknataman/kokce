@@ -62,9 +62,11 @@ extension View {
 
 extension View {
     /// Okunabilir genişlikte, ortalanmış içerik sütunu. Listeler tam
-    /// genişlikte kalır; bu yalnızca metin kartları içindir.
-    func kokenContentColumn() -> some View {
-        frame(maxWidth: Theme.contentMaxWidth)
+    /// genişlikte kalır; bu yalnızca metin kartları içindir. Genişlik
+    /// verilmezse `Theme.contentMaxWidth` kullanılır — iki sütuna bölünen
+    /// geniş düzenler daha geniş bir sütun ister.
+    func kokenContentColumn(maxWidth: CGFloat = Theme.contentMaxWidth) -> some View {
+        frame(maxWidth: maxWidth)
             .frame(maxWidth: .infinity)
     }
 }

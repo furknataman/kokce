@@ -6,19 +6,32 @@ struct RootTabView: View {
     var body: some View {
         @Bindable var model = model
         TabView(selection: $model.selectedTab) {
-            Tab("tab.today", systemImage: "sun.horizon", value: AppModel.Tab.today) {
+            Tab("tab.today", systemImage: Symbols.tabToday, value: AppModel.Tab.today) {
                 TodayView()
             }
-            Tab("tab.dictionary", systemImage: "character.book.closed", value: AppModel.Tab.dictionary) {
+            Tab("tab.dictionary", systemImage: Symbols.tabDictionary, value: AppModel.Tab.dictionary) {
                 DictionaryView()
             }
-            Tab("tab.settings", systemImage: "gearshape", value: AppModel.Tab.settings) {
+            Tab("tab.settings", systemImage: Symbols.tabSettings, value: AppModel.Tab.settings) {
                 SettingsView()
             }
-            Tab("tab.search", systemImage: "magnifyingglass", value: AppModel.Tab.search, role: .search) {
+            Tab("tab.search", systemImage: Symbols.tabSearch, value: AppModel.Tab.search, role: .search) {
                 SearchView()
             }
         }
         .tint(Theme.accent)
+        .kokenSearchTabActivation()
+    }
+}
+
+private extension View {
+    /// iOS 26: arama sekmesi seçilince alt çubuk arama alanına dönüşür (Müzik gibi).
+    @ViewBuilder
+    func kokenSearchTabActivation() -> some View {
+        if #available(iOS 26.0, *) {
+            tabViewSearchActivation(.searchTabSelection)
+        } else {
+            self
+        }
     }
 }

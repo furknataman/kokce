@@ -37,14 +37,25 @@ final class AppModel {
     private var wordsByName: [String: Word] = [:]
     /// Köken dili çipleri; katalogla birlikte bir kez hesaplanır.
     private(set) var originChips: [OriginChip] = []
+    /// "Yolları kesişenler" kümeleri; katalogla birlikte bir kez hesaplanır.
+    private(set) var rootLinks: [RootLink] = []
+    /// Kelime kimliği → o kelimenin içinde bulunduğu kök kümeleri.
+    private var rootLinksByWordID: [String: [RootLink]] = [:]
 
     /// Gösterilen günün başlangıcı (Europe/Istanbul). Gün dönünce ve uygulama
     /// öne gelince tazelenir; günün kelimesi ile tarih başlığı bunu okur.
     private(set) var today: Date = WordOfDay.calendar.startOfDay(for: .now)
 
     var selectedTab: Tab = .today
-    /// Sözlük sekmesinin gezinme yığını. Deep link buraya yazar.
-    var dictionaryPath: [Word] = []
+    /// Sözlük sekmesinde seçili madde (bölünmüş görünümde künye sütununu
+    /// belirler). Deep link buraya yazar.
+    var dictionarySelection: Word? {
+        // Aynı kelimeye yeniden deep link gelse bile künye yığını (akraba
+        // kelime itmeleri) sıfırlanır.
+        didSet { dictionaryDetailPath = [] }
+    }
+    /// Sözlük künye sütununda akraba kelimelerle açılan yığın.
+    var dictionaryDetailPath: [Word] = []
     var searchText = ""
     var originFilter: String?
     /// Favoriler, köken dilinden ayrı bir filtre eksenidir.
@@ -145,6 +156,17 @@ final class AppModel {
         wordsByName = Dictionary(catalog.words.map { ($0.word.lowercased(with: Self.turkish), $0) },
                                  uniquingKeysWith: { first, _ in first })
         originChips = Self.chips(in: catalog)
+        rootLinks = RootNetwork.links(in: catalog)
+        var byWordID: [String: [RootLink]] = [:]
+        for link in rootLinks {
+            for wordID in link.wordIDs {
+                byWordID[wordID, default: []].append(link)
+            }
+        }
+        rootLinksByWordID = byWordID
+        // Spotlight dizini katalogla birlikte tazelenir (iOS 27'de sistem
+        // ayrıca `IndexedEntityQuery` üzerinden kendisi de ister).
+        Task { await WordSpotlightIndex.reindex(words: catalog.words) }
     }
 
     private static func chips(in catalog: WordCatalog) -> [OriginChip] {
@@ -212,6 +234,11 @@ final class AppModel {
     /// bağlantısız çizilir.
     func word(for relative: Relative) -> Word? {
         wordsByName[relative.word.lowercased(with: Self.turkish)]
+    }
+
+    /// Bir kelimenin yollarının kesiştiği kök kümeleri; kesişme yoksa boş.
+    func rootLinks(for word: Word) -> [RootLink] {
+        rootLinksByWordID[word.id] ?? []
     }
 
     // MARK: - Bildirim

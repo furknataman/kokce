@@ -66,7 +66,7 @@ private struct StepRow: View {
                 .fill(Theme.border)
                 .frame(width: 1)
                 .frame(maxHeight: .infinity)
-            Image(systemName: "arrowtriangle.down.fill")
+            Image(systemName: Symbols.journeyStepArrow)
                 .font(.system(size: 7))
                 .foregroundStyle(Theme.border)
                 .accessibilityHidden(true)

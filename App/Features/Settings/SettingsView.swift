@@ -16,6 +16,14 @@ struct SettingsView: View {
     private static let privacyURL = URL(string: "https://github.com/furknataman/kokce/blob/main/PRIVACY.md")!
     private static let systemSettingsURL = URL(string: UIApplication.openSettingsURLString)!
 
+    /// Form'un ölçülen genişliği. iPad'de tam genişliğe yayılmasın diye
+    /// kenar payı buradan hesaplanır; `.frame` vermek kaydırma alanını
+    /// daraltıyordu, `contentMargins` daraltmıyor.
+    @State private var width: CGFloat = 0
+    private var horizontalMargin: CGFloat {
+        max(0, (width - Theme.contentMaxWidth) / 2)
+    }
+
     var body: some View {
         @Bindable var model = model
         return NavigationStack {
@@ -25,6 +33,8 @@ struct SettingsView: View {
                 content
                 about
             }
+            .onGeometryChange(for: CGFloat.self, of: \.size.width) { width = $0 }
+            .contentMargins(.horizontal, horizontalMargin, for: .scrollContent)
             .scrollContentBackground(.hidden)
             .kokenBackground()
             .navigationTitle("tab.settings")

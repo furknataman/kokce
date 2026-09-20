@@ -9,7 +9,8 @@ shoot() {  # $1 cihaz  $2 genişlik  $3 yükseklik
   local dev=$1 w=$2 h=$3
   local out="$here/out/tr/$dev"
   mkdir -p "$out"
-  for n in 01 02 03 04 05; do
+  # Slayt numaraları HTML'den okunur; yeni slayt eklemek için burayı düzenlemek gerekmez.
+  for n in ${(f)"$(grep -o 'data-slide="[0-9]*"' "$here/screenshots.html" | grep -o '[0-9]*' | sort -u)"}; do
     local url="file://$here/screenshots.html?slide=$n"
     [ "$dev" = "ipad" ] && url="$url&device=ipad"
     "$chrome" --headless --disable-gpu --hide-scrollbars \
