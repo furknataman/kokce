@@ -38,4 +38,13 @@ enum Symbols {
     static let rootLinks = "arrow.triangle.merge"
     /// Bugün sekmesi araç çubuğundaki menü ve kök kümeleri listesi.
     static let rootFamilies = "point.3.filled.connected.trianglepath.dotted"
+
+    // MARK: - Tanıtım ve tema
+
+    /// Tanıtımın ilk sayfası ve widget maketi; widget'taki filizle aynı işaret.
+    static let onboardingIntro = "leaf.fill"
+    static let onboardingExplore = "point.3.filled.connected.trianglepath.dotted"
+    static let onboardingTheme = "paintpalette"
+    /// Tema seçicide seçili temanın işareti.
+    static let themeSelected = "checkmark.circle.fill"
 }

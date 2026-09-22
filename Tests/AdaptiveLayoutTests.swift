@@ -9,7 +9,9 @@ import KokenKit
 /// cihazın gerçek penceresinde render edildiğini doğrular. `simctl` ekrana
 /// dokunamadığı için Sözlük sekmesinin görüntüsü buradan alınır: iPad'de
 /// bölünmüş, iPhone'da tek sütun çıkar.
-@Suite("Uyarlanabilir gezinme")
+// Testler aynı sahneyi döndürüp kendi penceresini öne alıyor; paralel
+// koşarsa birinin dikey görüntüsü ötekinin yatayında çekilir.
+@Suite("Uyarlanabilir gezinme", .serialized)
 @MainActor
 struct AdaptiveLayoutTests {
 
@@ -46,6 +48,8 @@ struct AdaptiveLayoutTests {
         defer { window.isHidden = true }
 
         try await snapshot(window, "dictionary")
+        model.selectedTab = .settings
+        try await snapshot(window, "settings")
         model.selectedTab = .search
         model.searchText = "ka"
         try await snapshot(window, "search")
@@ -59,7 +63,92 @@ struct AdaptiveLayoutTests {
         scene.requestGeometryUpdate(.iOS(interfaceOrientations: .portrait))
     }
 
-    private func snapshot(_ window: UIWindow, _ name: String) async throws {
+    @Test("Tanıtım gerçek pencerede render edilir, tema değişince sayfa yerinde kalır")
+    func rendersOnboardingInWindow() async throws {
+        let model = AppModel()
+        // Tema App Group'ta durur; sonraki testler varsayılanla başlasın.
+        defer { AppTheme.save(.parchment) }
+
+        let scene = try #require(UIApplication.shared.connectedScenes.first as? UIWindowScene)
+        let window = UIWindow(windowScene: scene)
+        window.makeKeyAndVisible()
+        defer { window.isHidden = true }
+
+        for page in [OnboardingView.Page.intro, .widget, .theme] {
+            window.rootViewController = UIHostingController(
+                rootView: OnboardingView(page: page) {}.environment(model))
+            try await snapshot(window, "onboarding-\(page)")
+        }
+
+        // Son sayfa açıkken tema değişir: zemin yeni renge geçmeli, sayfa
+        // başa dönmemeli (görüntüde tema seçici görünür kalır).
+        model.theme = .lavender
+        #expect(AppTheme.current() == .lavender)
+        try await snapshot(window, "onboarding-theme-lavender")
+
+        scene.requestGeometryUpdate(.iOS(interfaceOrientations: .landscapeRight))
+        try await snapshot(window, "onboarding-theme-lavender-landscape")
+        window.rootViewController = UIHostingController(
+            rootView: OnboardingView(page: .widget) {}.environment(model))
+        try await snapshot(window, "onboarding-widget-lavender-landscape")
+        scene.requestGeometryUpdate(.iOS(interfaceOrientations: .portrait))
+    }
+
+    /// Renkler gözlenmeyen bir kaynaktan (App Group) okunur; yeniden çizimi
+    /// `RootTabView`'daki `.id(model.theme)` tetikler. Uygulama açıkken tema
+    /// değişince zemin pikseli değişmeli, geri alınınca eski rengine dönmeli ve
+    /// seçili sekme yerinde kalmalı. Bugün sekmesi seçildi çünkü temayı hiç
+    /// okumuyor: Ayarlar tema seçiciyi gözlediği için `.id` olmadan da tazelenirdi.
+    @Test("Uygulama açıkken tema değişince sekme ağacı yeni renklerle çizilir")
+    func themeChangeRedrawsTabs() async throws {
+        let model = AppModel()
+        await model.load()
+        defer { AppTheme.save(.parchment) }
+        model.theme = .parchment
+        model.selectedTab = .today
+
+        let scene = try #require(UIApplication.shared.connectedScenes.first as? UIWindowScene)
+        let window = UIWindow(windowScene: scene)
+        window.rootViewController = UIHostingController(rootView: RootTabView().environment(model))
+        window.makeKeyAndVisible()
+        defer { window.isHidden = true }
+
+        // Durum çubuğu hizası: zemin güvenli alanı yok sayar, burada yalnızca zemin var.
+        let probe = CGPoint(x: 8, y: 8)
+        let parchment = pixel(try await snapshot(window, "theme-live-parchment"), at: probe)
+        model.theme = .lavender
+        let lavender = pixel(try await snapshot(window, "theme-live-lavender"), at: probe)
+        #expect(lavender != parchment)
+        #expect(model.selectedTab == .today)
+        model.theme = .parchment
+        #expect(pixel(try await snapshot(window, "theme-live-back"), at: probe) == parchment)
+    }
+
+    /// Tema seçici hem tanıtımda hem Ayarlar'da; en büyük erişilebilirlik
+    /// boylarından birinde seçenekler kırpılmadan alt satıra inmeli.
+    @Test("Tema seçici büyük yazı boyunda render edilir")
+    func rendersThemePickerWithLargeType() async throws {
+        let model = AppModel()
+        let scene = try #require(UIApplication.shared.connectedScenes.first as? UIWindowScene)
+        let window = UIWindow(windowScene: scene)
+        window.makeKeyAndVisible()
+        defer { window.isHidden = true }
+
+        window.rootViewController = UIHostingController(
+            rootView: OnboardingView(page: .theme) {}
+                .environment(model)
+                .environment(\.dynamicTypeSize, .accessibility3))
+        try await snapshot(window, "onboarding-theme-ax3")
+
+        window.rootViewController = UIHostingController(
+            rootView: SettingsView()
+                .environment(model)
+                .environment(\.dynamicTypeSize, .accessibility3))
+        try await snapshot(window, "settings-ax3")
+    }
+
+    @discardableResult
+    private func snapshot(_ window: UIWindow, _ name: String) async throws -> UIImage {
         try await Task.sleep(for: .seconds(2))
         let image = UIGraphicsImageRenderer(bounds: window.bounds).image { _ in
             window.drawHierarchy(in: window.bounds, afterScreenUpdates: true)
@@ -67,5 +156,14 @@ struct AdaptiveLayoutTests {
         let url = FileManager.default.temporaryDirectory.appendingPathComponent("kokce-\(name).png")
         try #require(image.pngData()).write(to: url)
         print("SNAPSHOT \(url.path)")
+        return image
+    }
+
+    /// Görüntüdeki bir noktanın ham bayt değerleri (bayt sırası önemsiz; yalnızca karşılaştırılır).
+    private func pixel(_ image: UIImage, at point: CGPoint) -> [UInt8] {
+        guard let cg = image.cgImage, let data = cg.dataProvider?.data,
+              let bytes = CFDataGetBytePtr(data) else { return [] }
+        let offset = Int(point.y * image.scale) * cg.bytesPerRow + Int(point.x * image.scale) * cg.bitsPerPixel / 8
+        return Array(UnsafeBufferPointer(start: bytes + offset, count: cg.bitsPerPixel / 8))
     }
 }

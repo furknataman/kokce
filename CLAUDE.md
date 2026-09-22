@@ -68,6 +68,11 @@ String Catalogs + App Intents. iOS 18+, iPhone (dikey + yatay), iPad ve iPhone D
 - **Tasarım:** `App/DesignSystem/Theme.swift`. Mürekkep laciverti + parşömen
   tonları; **kırmızı kullanılmaz**. Kelime başlıkları `.fontDesign(.serif)`.
   Liquid Glass yalnızca gezinme/kontrollerde, `#available(iOS 26)` arkasında.
+- **Tema:** beş palet (`KokenKit/AppTheme`, App Group anahtarı `app.theme`); `Theme` renkleri seçili
+  paletten okur, widget dahil. Tema değişince `KokenApp` sekme ağacını `.id(model.theme)` ile yeniden
+  kurar, bu yüzden korunması gereken görünüm durumu `@State`'te değil `AppModel`'de tutulur.
+  Yeni palette `ink`/`inkSoft`/`accent` her iki zeminde ≥ 4.5:1 olmalı.
+- **Tanıtım:** ilk açılışta `OnboardingView` (`@AppStorage("onboarding.done")`, standart defaults).
 - **Deep link:** `kokce://word/<id>`; bilinmeyen id Bugün sekmesine düşer.
 - **Uyarlanabilir düzen:** Sözlük `NavigationSplitView` (dar genişlikte kendiliğinden tek sütun;
   `horizontalSizeClass` dallanması yazılmaz), gezinme seçim tabanlıdır (`AppModel.dictionarySelection`).

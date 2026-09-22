@@ -56,6 +56,13 @@ final class AppModel {
     }
     /// Sözlük künye sütununda akraba kelimelerle açılan yığın.
     var dictionaryDetailPath: [Word] = []
+    /// Bugün sekmesinde akraba kelime çiplerinden açılan maddeler. Görünümde
+    /// değil burada durur: tema değişince sekme ağacı `.id` ile yeniden
+    /// kurulur ve yerel durum sıfırlanırdı.
+    var todayPath: [Word] = []
+    /// Arama sekmesinin bölünmüş görünümünde seçili madde; Sözlük'ten
+    /// bağımsızdır. Modelde durmasının nedeni `todayPath` ile aynı.
+    var searchSelection: Word?
     var searchText = ""
     var originFilter: String?
     /// Favoriler, köken dilinden ayrı bir filtre eksenidir.
@@ -73,6 +80,15 @@ final class AppModel {
             Task { await refreshNotifications() }
         }
     }
+    /// Uygulamanın ve widget'ların teması. Uygulama yazar, widget okur; ikisi
+    /// de App Group'taki aynı anahtara bakar.
+    var theme: AppTheme = .parchment {
+        didSet {
+            guard oldValue != theme else { return }
+            AppTheme.save(theme)
+            WidgetCenter.shared.reloadAllTimelines()
+        }
+    }
     /// Katalog yüklenmeden gelen deep link'in ya da bildirimin kimliği. Soğuk
     /// açılışta dış giriş `load()` bitmeden gelebilir; kimlik atılmaz, burada
     /// bekler. Giriş noktaları `AppModel+DeepLink` dosyasında, bu yüzden alan
@@ -86,6 +102,7 @@ final class AppModel {
         // Özellik gözlemcileri init sırasında çalışmaz: kayıtlı kip okunurken
         // geri yazma ve widget yenileme tetiklenmez.
         self.wordOfDayMode = WordOfDayMode.current()
+        self.theme = AppTheme.current()
         // Delege burada bağlanır: soğuk açılışta sistem bildirim yanıtını hemen
         // teslim eder, delege geç bağlanırsa dokunuş kaybolur.
         router.attach(to: self)

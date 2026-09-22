@@ -6,6 +6,8 @@ import KokenKit
 struct KokenApp: App {
     @State private var model: AppModel
     @Environment(\.scenePhase) private var scenePhase
+    /// Tanıtım yalnızca ilk açılışta gösterilir.
+    @AppStorage("onboarding.done") private var onboardingDone = false
 
     init() {
         // Intent'ler (Spotlight, Kestirmeler, Siri) aynı modele ulaşsın diye
@@ -17,8 +19,9 @@ struct KokenApp: App {
 
     var body: some Scene {
         WindowGroup {
+            // Tema değişince sekme ağacı `RootTabView` içinde yeniden kurulur;
+            // aşağıdaki görevler ve tanıtım onun dışında kalır, yeniden başlamaz.
             RootTabView()
-                .environment(model)
                 .task { await model.load() }
                 .task { await model.watchDayChange() }
                 .onOpenURL { model.open($0) }
@@ -32,6 +35,21 @@ struct KokenApp: App {
                         await model.refreshNotifications()
                     }
                 }
+                // Tanıtım sekme ağacının dışında: son sayfada tema seçilince
+                // kapanmaz, gösterilen sayfa yerinde kalır.
+                .fullScreenCover(isPresented: showsOnboarding) {
+                    OnboardingView { onboardingDone = true }
+                        .environment(model)
+                }
+                .environment(model)
+        }
+    }
+
+    private var showsOnboarding: Binding<Bool> {
+        Binding {
+            !onboardingDone
+        } set: {
+            onboardingDone = !$0
         }
     }
 }

@@ -21,6 +21,11 @@ struct RootTabView: View {
         }
         .tint(Theme.accent)
         .kokenSearchTabActivation()
+        // Renkler seçili temayı App Group'tan okur, gözlenmez: tema değişince
+        // sekme ağacı yeni kimlikle yeniden kurulur. Sekme, gezinme yığınları
+        // ve seçimler modelde durduğu için yerinde kalır; yalnızca kaydırma
+        // konumu sıfırlanır.
+        .id(model.theme)
     }
 }
 

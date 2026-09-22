@@ -11,7 +11,6 @@ struct SearchView: View {
 
     @Environment(AppModel.self) private var model
     @Environment(\.horizontalSizeClass) private var horizontalSizeClass
-    @State private var selection: Word?
 
     var body: some View {
         if horizontalSizeClass == .compact {
@@ -63,7 +62,7 @@ struct SearchView: View {
     @ViewBuilder
     private var pushContent: some View {
         let words = model.searchResults
-        if isQueryEmpty || words.isEmpty {
+        if words.isEmpty {
             placeholder
         } else {
             List(words) { word in
@@ -77,15 +76,16 @@ struct SearchView: View {
 
     @ViewBuilder
     private var selectionContent: some View {
+        @Bindable var model = model
         let words = model.searchResults
-        if isQueryEmpty || words.isEmpty {
+        if words.isEmpty {
             placeholder
         } else {
-            List(selection: $selection) {
+            List(selection: $model.searchSelection) {
                 ForEach(words) { word in
                     WordRow(word: word)
                         .tag(word)
-                        .listRowBackground(word == selection ? Theme.parchmentDeep : Theme.parchment)
+                        .listRowBackground(word == model.searchSelection ? Theme.parchmentDeep : Theme.parchment)
                 }
             }
             .listStyle(.plain)
@@ -95,7 +95,7 @@ struct SearchView: View {
 
     @ViewBuilder
     private var detail: some View {
-        if let word = selection {
+        if let word = model.searchSelection {
             NavigationStack {
                 WordDetailView(word: word)
                     .navigationDestination(for: Word.self) { WordDetailView(word: $0) }

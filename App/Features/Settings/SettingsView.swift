@@ -4,7 +4,7 @@ import ReviewKit
 import UIKit
 import KokenKit
 
-/// Ayarlar sekmesi: günlük bildirim tercihi, içerik durumu, kaynaklar ve
+/// Ayarlar sekmesi: tema, günlük bildirim tercihi, içerik durumu, kaynaklar ve
 /// hakkında. Bildirim burada yalnızca saklanır; planlamayı
 /// `NotificationScheduler` üstlenir.
 struct SettingsView: View {
@@ -28,6 +28,7 @@ struct SettingsView: View {
         @Bindable var model = model
         return NavigationStack {
             Form {
+                theme(selection: $model.theme)
                 wordOfDay(mode: $model.wordOfDayMode)
                 notifications
                 content
@@ -40,6 +41,20 @@ struct SettingsView: View {
             .navigationTitle("tab.settings")
             .tint(Theme.accent)
         }
+    }
+
+    /// Tema seçimi. Seçilen tema widget'lara da uygulanır; sekme ağacı
+    /// `KokenApp`'teki `.id` ile yeni renklerle yeniden kurulur.
+    private func theme(selection: Binding<AppTheme>) -> some View {
+        Section {
+            ThemePicker(selection: selection)
+                .padding(.vertical, 6)
+        } header: {
+            Text("settings.theme")
+        } footer: {
+            Text("settings.theme.footer")
+        }
+        .listRowBackground(Theme.parchmentDeep)
     }
 
     /// Günün kelimesi havuzu. Üç seçenek satır satır listelenir: büyük yazı
