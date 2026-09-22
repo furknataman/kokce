@@ -86,8 +86,11 @@ String Catalogs + App Intents. iOS 18+, iPhone (dikey + yatay), iPad ve iPhone D
 - **App Intents:** `App/Intents/` — `WordEntity` Spotlight'a dizinlenir (`AppModel.apply` →
   `WordSpotlightIndex.reindex`; iOS 27'de ayrıca `IndexedEntityQuery`), intent'ler deep link yolunu kullanır.
 
-## Proje durumu (20 Eylül 2026)
+## Proje durumu (22 Eylül 2026)
 
+- **1.0 / build 6 yayında** (`READY_FOR_SALE`). **1.1 / build 7 incelemede** (22 Eylül 2026 `WAITING_FOR_REVIEW`,
+  submission `423bace3-728a-4f1a-9992-9bdfdbcda550`, `AFTER_APPROVAL`): tanıtım, 5 tema, arama boş açılmıyor.
+  Ekran görüntüleri 1.0'dan kopyalandı; temalar görsellerde yok. Widget'ın temayı okuması hâlâ gerçek cihazda denenmeli.
 - **Sürüm 1.0 (build 1) Guideline 4.2 ile REDDEDİLDİ** (19 Eylül 2026, inceleme cihazı iPhone 17 Pro Max,
   submission `e2f25ed0-17b3-4c3f-9f6d-2dc6bf0b5a19`): "primarily offers content to view, not enough content".
   ASC'de yalnızca 1.0 sürümü açık (`REJECTED`), 1.1 açılmadı; TestFlight'ta build 1-5 duruyor.
