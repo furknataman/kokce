@@ -254,6 +254,10 @@ id'ler `rarity` değerine göre ikiye ayrılıp oranlarına göre serpiştirilir
 ilk gün `gündelik` bir kelimedir, aynı türden en fazla iki gün üst üste gelir,
 fazlalık sona yığılmaz. Düzeltme dosyasında `rarity` yoksa parti dosyasındaki
 değer korunur.
+Yazmadan önce her madde `normalize_translit.py` ile okur yazımına çevrilir
+(`raˀā` → `ra’â`, `ḳalam` → `kalam`, `<1250?` → `1250 öncesi (tahmini)`); parti
+dosyaları ham kalır, `validate_words.py` birleşik dosyada kalan bilimsel işareti
+hata sayar. Yıldızlı ve `reconstructed` biçimlere yalnızca hemze/ayın kuralı uygulanır.
 `schedule.start` var olan dosyadan alınır; dosya yoksa `2026-10-01`.
 `contentVersion` her çalıştırmada +1; içerik değişmeyen yeniden üretimlerde
 `--no-bump` ile sabit tutulur. `relatives` alanı `null` ise boş diziye

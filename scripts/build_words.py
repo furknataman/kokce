@@ -29,6 +29,7 @@ import os
 import random
 import sys
 
+from normalize_translit import normalize_item
 from validate_words import (
     LANGUAGES, RARITY, SCHEMA_VERSION, collect_languages, nfc, slugify_id,
     validate_words_file,
@@ -303,6 +304,8 @@ def main(argv=None):
     schedule_note += " · %d yeni id sona eklendi" % (
         len(schedule_ids) - len(survivors))
     words = order_words(kept, existing["order"])
+    # Okur yazımı: ˀ/ˁ ve alt noktalı çevriyazı uygulamada bozuk görünüyor.
+    words = [normalize_item(w) for w in words]
 
     used = collect_languages(words)
     unknown = sorted(used - set(LANGUAGES))

@@ -444,6 +444,13 @@ def validate_words_file(path):
         rep.add("-", "words", "en az 1 kelime içeren dizi olmalı")
         return rep.errors
     seen = _validate_word_list(words, rep)
+    # Yalnızca birleşik dosyada: partiler kaynakla karşılaştırılacağı için ham kalır.
+    from normalize_translit import diff_fields
+    for item in words:
+        if isinstance(item, dict):
+            for path, old, new in diff_fields(item):
+                rep.add(item.get("id", "-"), path,
+                        "okur yazımına çevrilmeli: %r → %r (normalize_translit.py)" % (old, new))
 
     # schedule
     schedule = data.get("schedule")
