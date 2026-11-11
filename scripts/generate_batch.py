@@ -340,8 +340,13 @@ def generate(number, words, template, args):
     print("Parti %s üretiliyor: %d kelime (%s ...)"
           % (tag, len(chunk), ", ".join(chunk_words[:3])))
 
+    if args.from_raw:
+        # ponytail: üretim başka yerde (ör. alt ajan) yapıldı; ham çıktı hazır.
+        proc = subprocess.CompletedProcess([], 0)
+    else:
+        proc = None
     try:
-        proc = run_codex(prompt, raw_path, log_path, args.model, args.timeout)
+        proc = proc or run_codex(prompt, raw_path, log_path, args.model, args.timeout)
     except subprocess.TimeoutExpired:
         print("Parti %s: codex %d saniyede bitmedi." % (tag, args.timeout),
               file=sys.stderr)
@@ -427,7 +432,7 @@ def generate(number, words, template, args):
         "requestedCount": len(chunk),
         "returnedCount": len(items),
         "rawFile": show(raw_path),
-        "logFile": show(log_path),
+        "logFile": None if args.from_raw else show(log_path),
     }
     with open(meta_path, "w", encoding="utf-8") as handle:
         json.dump(meta, handle, ensure_ascii=False, indent=2)
@@ -611,6 +616,9 @@ def main(argv=None):
                         help="Codex modeli (varsayılan: %s)." % DEFAULT_MODEL)
     parser.add_argument("--timeout", type=int, default=1800,
                         help="Parti başına saniye sınırı (varsayılan: 1800).")
+    parser.add_argument("--from-raw", action="store_true",
+                        help="codex çağırma; batches/NN.raw.txt hazır ham çıktıdır "
+                             "(--model ile üreteni yaz).")
     parser.add_argument("--only", metavar="KELİMELER",
                         help="Partideki yalnızca bu kelimeleri üretir "
                              "(virgülle ayrılmış id/kelime); sonuç var olan "

@@ -1,0 +1,948 @@
+[
+  {
+    "id": "kösele",
+    "word": "kösele",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fa",
+    "ultimateOrigin": "fa",
+    "chain": [
+      {
+        "language": "fa",
+        "form": "gō",
+        "meaning": "inek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fa",
+        "form": "gōsāla",
+        "meaning": "bir yıllık inek, dana",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "kösele",
+        "meaning": "büyükbaş hayvanın işlenmiş kalın derisi",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "İşlenmiş kalın büyükbaş derisi.",
+    "currentMeaning": "Ayakkabı tabanı, bavul ve çanta yapımında kullanılan, işlenmiş büyükbaş hayvan derisi.",
+    "story": "Kösele, Farsçada bir yıllık inek ya da dana anlamındaki gōsāladan gelir; sözcük, inek anlamındaki gō ile yıllık anlamındaki sāladan kurulmuştur. Türkçede ad, hayvandan çok onun gönden terbiye edilen kalın derisini anlatır oldu. Bugün ayakkabı tabanı ve çanta yapımında kullanılan işlenmiş büyükbaş derisi bu adla anılır.",
+    "firstAttestation": {
+      "source": "Meninski — Thesaurus",
+      "period": "1680",
+      "form": "kösele"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "kösele maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/k%C3%B6sele"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "kösele",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "malakit",
+    "word": "malakit",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "malaχḗ",
+        "meaning": "ebegümeci",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "la",
+        "form": "malachites",
+        "meaning": "yeşil renkli bir tür yarı değerli taş",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "malachite",
+        "meaning": "yeşil renkli bir tür yarı değerli taş",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "malakit",
+        "meaning": "yeşil renkli, bakırlı yarı değerli taş",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Yeşil renkli, bakır içeren yarı değerli taş.",
+    "currentMeaning": "Yontulup parlatılabilen, güzel yeşil renkli, doğal bakırlı bir taş.",
+    "story": "Malakitin adı, Eski Yunancada ebegümecini anlatan malaχḗ sözcüğüne dayanır. Taş, rengi yüzünden bu bitki adıyla anılmış ve sözcük Latincede malachites biçimini almıştır. Fransızca malachite aracılığıyla Türkçeye gelen ad, bugün yeşil renkli, bakır içeren yarı değerli taşı adlandırır.",
+    "firstAttestation": {
+      "source": "Cumhuriyet - gazete",
+      "period": "1940",
+      "form": "malakit"
+    },
+    "relatives": [
+      {
+        "word": "malva",
+        "relation": "eş köken"
+      },
+      {
+        "word": "mallow",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": null,
+    "funFact": "Ebegümeci anlamındaki Latince malva ve İngilizce mallow, malakitin dayandığı Yunanca sözcükle eş kökenlidir.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "malakit maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/malakit"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "malakit",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "mandıra",
+    "word": "mandıra",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "el",
+    "ultimateOrigin": "el",
+    "chain": [
+      {
+        "language": "el",
+        "form": "mándra",
+        "meaning": "ağıl, hayvanların kapatıldığı yer",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "mandıra",
+        "meaning": "süt ve süt ürünlerinin üretildiği çiftlik",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Süt ve süt ürünleri üretilen çiftlik.",
+    "currentMeaning": "Hayvanların süt elde etmek için beslendiği ve süt ürünlerinin üretildiği çiftlik ya da işletme.",
+    "story": "Mandıra, Yunancada hayvanların kapatıldığı ağılı anlatan mándra sözcüğünden gelir. Türkçeye önce mandra biçiminde geçen sözcük, hayvanların süt için beslenip barındırıldığı çiftliğin adı oldu. Bugün satın alınan sütten süt ürünleri yapıp satan yeri de anlatır.",
+    "firstAttestation": {
+      "source": "Muhâsebe-i Vilayet-i Karaman ve Rum Defteri",
+      "period": "1530",
+      "form": "mandra"
+    },
+    "relatives": [
+      {
+        "word": "mandıracı",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "mandıra maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/mand%C4%B1ra"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "mandıra",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "merserize",
+    "word": "merserize",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "en",
+    "chain": [
+      {
+        "language": "en",
+        "form": "mercerise",
+        "meaning": "yünü soda ile parlatmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "mercerisé",
+        "meaning": "soda ile işlenerek parlatılmış yün",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "merserize",
+        "meaning": "kimyasal işlemle parlatılmış pamuk ipliği",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Kimyasal işlemle parlatılmış pamuk ipliği.",
+    "currentMeaning": "Kimyasal bir yöntemle parlaklık verilmiş pamuk ipliği; bu iplikle yapılan ürünleri de niteler.",
+    "story": "Merserize, 19. yüzyılda yaşamış İngiliz boya sanayicisi John Mercer'in soyadından türetilen İngilizce mercerise sözcüğüne dayanır. Fransızcada merceriser eylemi yünü soda ile parlatmak, mercerisé ise bu yolla parlatılmış yün demekti. Türkçede sözcük, kimyasal işlemle parlaklık kazandırılmış pamuk ipliğinin adıdır.",
+    "firstAttestation": {
+      "source": "Cumhuriyet - gazete",
+      "period": "1929",
+      "form": "Merserize"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "merserize maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/merserize"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "merserize",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "nikel",
+    "word": "nikel",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "de",
+    "ultimateOrigin": "de",
+    "chain": [
+      {
+        "language": "de",
+        "form": "Kupfernickel",
+        "meaning": "yalancı bakır, bakıra benzeyen bir maden cevheri",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "de",
+        "form": "Nickel",
+        "meaning": "metalik bir element",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "nikel",
+        "meaning": "gümüş parlaklığında metalik element",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Gümüş parlaklığında, kolay işlenen metalik element.",
+    "currentMeaning": "Atom numarası 28 olan, gümüş parlaklığında ve demir sertliğinde bir metalik element.",
+    "story": "Nikelin kökeninde Almancada bakır anlamındaki Kupfer ile Nickel sözcüklerinden kurulan Kupfernickel vardır; bu ad bakıra benzeyen bir maden cevherini anlatır. Sonradan Nickel tek başına metalik elementin adı oldu. Sözcük Batı dillerine Almancadan girdi ve Türkçede gümüş parlaklığındaki elementi adlandırır.",
+    "firstAttestation": {
+      "source": "İbrahim Edhem Paşa — Medhal-i İlm-i Jeoloji",
+      "period": "1863",
+      "form": "nikel"
+    },
+    "relatives": [],
+    "alternatives": [
+      "Nişanyan Sözlük sözcüğü Almanca Nickel biçiminden alıntı sayarken TDK Güncel Türkçe Sözlük Fransızca nickel biçimini kaynak gösterir."
+    ],
+    "funFact": "Kupfernickel adının ikinci parçası olan Nickel, Almancada şeytan demekti.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "nikel maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/nikel"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "nikel",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "obüs",
+    "word": "obüs",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "de",
+    "chain": [
+      {
+        "language": "de",
+        "form": "Haubitze",
+        "meaning": "ağır gülle atan bir tür top",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "obus",
+        "meaning": "top mermisi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "obüs",
+        "meaning": "kısa namlulu, orta menzilli top",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Kısa namlulu, orta menzilli top.",
+    "currentMeaning": "Yüksek ve alçak açıyla mermi atabilen, orta menzilli, kısa namlulu ateşli silah.",
+    "story": "Obüsün uzak kökeni, Çekçede taş fırlatan katapult anlamındaki houfnice sözcüğüdür. Sözcük Almancaya ağır gülle atan bir top olarak Haubitze biçiminde geçti; Fransızcada ise obus, top mermisinin adı oldu. 19. yüzyılda Türkçeye giren obüs, bugün hem kısa namlulu bu topu hem de onun mermisini adlandırır.",
+    "firstAttestation": {
+      "source": "Kemal Beydilli — Mühendishane",
+      "period": "1816",
+      "form": "obüs"
+    },
+    "relatives": [
+      {
+        "word": "howitzer",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "obüs maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/ob%C3%BCs"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "obüs",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "ozon",
+    "word": "ozon",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "ozón",
+        "meaning": "pis kokan",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "de",
+        "form": "Ozon",
+        "meaning": "oksijenden elde edilen kötü kokulu gaz",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "ozone",
+        "meaning": "oksijenden elde edilen kötü kokulu gaz",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "ozon",
+        "meaning": "üç oksijen atomundan oluşan, ağır kokulu gaz",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Üç oksijen atomlu, ağır kokulu gaz.",
+    "currentMeaning": "Molekülünde üç oksijen atomu bulunan, ağır kokulu, gaz durumundaki basit element.",
+    "story": "Ozonun adı, Eski Yunancada pis kokmak anlamındaki ózō eyleminden türeyen ozón, yani pis kokan sözcüğüne dayanır. Almancada Ozon biçimini alan sözcük, oksijenden elde edilen kötü kokulu bir gazın adı oldu. Fransızca ozone yoluyla Türkçeye geçen ad, bugün üç oksijen atomundan oluşan gazı anlatır.",
+    "firstAttestation": {
+      "source": "Tıngır & Sinapian — Istılahat Lugati",
+      "period": "1892",
+      "form": "ozon"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "ozon maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/ozon"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "ozon",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "pandispanya",
+    "word": "pandispanya",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "it",
+    "ultimateOrigin": "ine",
+    "chain": [
+      {
+        "language": "ine",
+        "form": "peh₂-",
+        "meaning": "beslemek",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "la",
+        "form": "panis",
+        "meaning": "ekmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "it",
+        "form": "pane di Spagna",
+        "meaning": "İspanyol ekmeği",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "pandispanya",
+        "meaning": "yumurtalı, şekerli, kabarık pasta türü",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Yumurtalı, kabarık, yumuşak bir pasta türü.",
+    "currentMeaning": "Yumurta katılarak yapılan, şekerli, kabarık ve yumuşak bir pasta türü.",
+    "story": "Pandispanya, İtalyancada İspanyol ekmeği anlamındaki pane di Spagna ifadesinden gelir. Buradaki pane, Latincede de ekmek anlamına gelen panis sözcüğünün devamıdır; panis ise beslemek anlamındaki Hint-Avrupa köküne dayanır. Türkçede ad ekmeği değil, yumurtayla yapılan şekerli ve kabarık pasta türünü anlatır.",
+    "firstAttestation": {
+      "source": "Ahmed Mithat — Paris'te Bir Türk",
+      "period": "1877",
+      "form": "pandispanya"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "pandispanya maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/pandispanya"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "pandispanya",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "pelür",
+    "word": "pelür",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "pilare",
+        "meaning": "yolmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "peler",
+        "meaning": "deri yüzmek, soymak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "pelure",
+        "meaning": "meyve kabuğu, zar, soymuk, ince kâğıt",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "pelür",
+        "meaning": "ince ve yarı saydam kâğıt",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "İnce ve yarı saydam kâğıt türü.",
+    "currentMeaning": "Daktiloda kullanılan, ince ve yarı saydam bir kâğıt türü.",
+    "story": "Pelürün uzak kökünde Latincede kıl ve saç anlamındaki pilus vardır; ondan yolmak anlamındaki pilare eylemi türemiştir. Fransızcada peler deri yüzmek, soymak demekti; soyulan şeyi, yani meyve kabuğunu ve ince zarı anlatan pelure ondan doğdu. Türkçeye geçen sözcük, daktiloda kullanılan ince kâğıdı adlandırır.",
+    "firstAttestation": {
+      "source": "TDK — Türkçe Sözlük, 2. Baskı",
+      "period": "1955",
+      "form": "pelür"
+    },
+    "relatives": [
+      {
+        "word": "peel",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": null,
+    "funFact": "Soymak anlamındaki İngilizce peel de aynı Fransızca fiilden gelir.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "pelür maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/pel%C3%BCr"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "pelür",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "poplin",
+    "word": "poplin",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "fro",
+    "chain": [
+      {
+        "language": "fro",
+        "form": "pape",
+        "meaning": "papa",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fro",
+        "form": "papeline",
+        "meaning": "papaya ait",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "en",
+        "form": "poplin",
+        "meaning": "bir tür pamuklu kumaş",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "poplin",
+        "meaning": "sık dokunmuş ince kumaş türü",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Sık dokunmuş ince bir kumaş türü.",
+    "currentMeaning": "Pamuk, keten veya ipekten sık dokunmuş ince bir kumaş türü.",
+    "story": "Poplinin adı, Eski Fransızcada papa anlamındaki pape sözcüğünden türeyen papeline, yani papaya ait anlamındaki biçime dayanır. Kumaş, 14. yüzyılda Papalık Devleti'ne ait olan Avignon kentinde üretildiği için bu adı aldı. Sözcük İngilizce poplin olarak Türkçeye ulaştı ve sık dokunmuş ince kumaşı adlandırır.",
+    "firstAttestation": {
+      "source": "Cumhuriyet - gazete",
+      "period": "1929",
+      "form": "poplin"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "poplin maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/poplin"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "poplin",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "potasyum",
+    "word": "potasyum",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "la",
+    "ultimateOrigin": "en",
+    "chain": [
+      {
+        "language": "en",
+        "form": "potash",
+        "meaning": "bitki külünden elde edilen kimyasal madde, potasyum karbonat",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "la",
+        "form": "potassium",
+        "meaning": "bir element",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "potasyum",
+        "meaning": "yumuşak, gümüşi bir metalik element",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Atom numarası 19 olan yumuşak metalik element.",
+    "currentMeaning": "Atom numarası 19 olan, mum gibi yumuşak, simgesi K olan metalik element.",
+    "story": "Potasyum, İngilizcede çanak anlamındaki pot ve kül anlamındaki ash sözcüklerinden oluşan potash adına dayanır. Bu ad, bitki külünden elde edilen kimyasal maddeyi, yani potasyum karbonatı anlatıyordu. Yeni Latincede potassium biçimiyle bir elementin adı oldu ve Türkçeye bu yoldan geçti.",
+    "firstAttestation": {
+      "source": "Hakimiyet-i Milliye - gazete",
+      "period": "1929",
+      "form": "potasyum"
+    },
+    "relatives": [],
+    "alternatives": [
+      "Nişanyan Sözlük sözcüğü Yeni Latince potassium biçiminden alıntı sayarken TDK Güncel Türkçe Sözlük Fransızca potassium biçimini kaynak gösterir."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "potasyum maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/potasyum"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "potasyum",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "röfle",
+    "word": "röfle",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "reflectere",
+        "meaning": "geri dönmek, yansımak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "it",
+        "form": "riflettere",
+        "meaning": "yansımak (ışık için)",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "reflet",
+        "meaning": "yansıma, parıltı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "röfle",
+        "meaning": "saça parça parça uygulanan açık renk",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Saça parça parça uygulanan açık renk.",
+    "currentMeaning": "Saçın ana renginden birkaç ton açık bir rengin parça parça uygulanmasıyla yapılan boyama.",
+    "story": "Röflenin kökeni, Latincede geri dönmek, yansımak anlamındaki reflectere eylemidir. İtalyanca riflettere ışık için yansımak demektir; Fransızca reflet ise yansıma ve parıltı anlamına gelir. Türkçede önce resimdeki renk yansımasını anlatan röfle, bugün saça parça parça uygulanan açık rengi adlandırır.",
+    "firstAttestation": {
+      "source": "Cumhuriyet - gazete",
+      "period": "1943",
+      "form": "röfle"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "röfle maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/r%C3%B6fle"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "röfle",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "siroz",
+    "word": "siroz",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "kirrhós",
+        "meaning": "kirli sarı, bej",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "la",
+        "form": "cirrhosis",
+        "meaning": "karaciğer çürümesi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "cirrhose",
+        "meaning": "karaciğer çürümesi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "siroz",
+        "meaning": "karaciğerin işlevlerini yitirdiği hastalık",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Karaciğerin işlevlerini yitirdiği hastalık.",
+    "currentMeaning": "Karaciğerin büyümesi veya işlevlerinin körelmesiyle ortaya çıkan bir hastalık.",
+    "story": "Sirozun adı, Eski Yunancada kirli sarı, bej anlamındaki kirrhós sözcüğüne dayanır. Karaciğerde oluşan sarı topaklar yüzünden bu renk adı hastalığa verildi ve Yeni Latincede cirrhosis biçimini aldı. Fransızca cirrhose üzerinden Türkçeye geçen sözcük, karaciğerin işlevlerini yitirdiği hastalığı anlatır.",
+    "firstAttestation": {
+      "source": "Cemiyeti Tıbbiyei Osmaniye — Lugat-i Tıbbiye",
+      "period": "1873",
+      "form": "siroz"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "siroz maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/siroz"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "siroz",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "skolastik",
+    "word": "skolastik",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "sıfat",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "sχolastikós",
+        "meaning": "âlim, sohbet erbabı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "la",
+        "form": "scholasticus",
+        "meaning": "okullu, okula ait, bir okula mensup olan",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "scolastique",
+        "meaning": "okula ait; Orta Çağ üniversitelerinin düşünce sistemine ait",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "skolastik",
+        "meaning": "Orta Çağ okul felsefesine ait",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Orta Çağ okul felsefesine ait.",
+    "currentMeaning": "İnanç ile bilgiyi kilise öğretisiyle uyumlu biçimde birleştirmeye çalışan Orta Çağ felsefesine ait.",
+    "story": "Skolastiğin kökü, Eski Yunancada çalışmaya mecbur olmamak anlamındaki sχolḗdir; ilim bu serbest uğraş sayıldığı için sχolastikós ilim erbabını adlandırdı. Latincede scholasticus okullu, okula ait demekti. Fransızca scolastique ise Orta Çağ üniversitelerinin düşünce sistemine ait anlamını da kazandı.",
+    "firstAttestation": {
+      "source": "Tercüman-ı Hakikat - gazete",
+      "period": "1882",
+      "form": "skolastik"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "skolastik maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/skolastik"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "skolastik",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "tiryak",
+    "word": "tiryak",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fa",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "thḗrion",
+        "meaning": "zehirli yılan",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "grc",
+        "form": "thēriakē",
+        "meaning": "Mithridates'e atfedilen panzehir",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fa",
+        "form": "tiryāk",
+        "meaning": "panzehir; mecazen afyon",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "tiryak",
+        "meaning": "panzehir",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Panzehir.",
+    "currentMeaning": "Zehrin etkisini gideren ilaç, panzehir.",
+    "story": "Tiryak sözcüğünün kökü, Eski Yunancada zehirli yılan anlamındaki thḗriondur. Ondan türeyen thēriakē, Pontus kralı Mithridates'e atfedilen bir panzehir için kullanıldı. Sözcük Farsça tiryāk biçimiyle Türkçeye geçti; Farsçada panzehir anlamının yanında mecazen afyon anlamı da taşıdı.",
+    "firstAttestation": {
+      "source": "Yusuf Hacib — Kutadgu Bilig",
+      "period": "1069",
+      "form": "tiryāk"
+    },
+    "relatives": [
+      {
+        "word": "tiryaki",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": [
+      "Nişanyan Sözlük sözcüğü Farsça tiryāk biçiminden alıntı sayarken TDK Güncel Türkçe Sözlük Arapça tiryāḳ biçimini kaynak gösterir."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "tiryak maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/tiryak"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "tiryak",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  }
+]

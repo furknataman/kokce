@@ -1,0 +1,136 @@
+[
+  {
+    "id": "manikür",
+    "verdict": "fix",
+    "objections": [
+      "currentMeaning'deki 'tırnaklara şekil verilmesini ve törpülenmesini' ortak öge yanlışlığı içeriyor; 'tırnaklara' yönelme eki 'törpülenmesini' ile uyuşmuyor, 'tırnakların ... törpülenmesini' olmalı.",
+      "currentMeaning'deki 'Elin temizlenmesi' TDK tanımında 'ölü derinin temizlenmesi' olarak geçiyor."
+    ]
+  },
+  {
+    "id": "marul",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "maskot",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "maydanoz",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "mazot",
+    "verdict": "fix",
+    "objections": [
+      "chain[1] mazút için verilen 'yağlamak' anlamı yanlış; kaynakta 'a.a.' ile Fransızca mazout'un 'bir petrol ürünü' anlamına bağlanan bu sözcük bir isimdir, eylem anlamı taşımaz."
+    ]
+  },
+  {
+    "id": "menü",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "metro",
+    "verdict": "fix",
+    "objections": [
+      "TDK yazımı 'demir yolu' ayrıdır; story ile chain[0] ve chain[1] anlamlarındaki 'demiryolu' yanlış.",
+      "metrobüs, metro ile otobüs sözcüklerinin birleşmesinden oluştuğu için relatives ilişkisi 'türev' değil 'birleşik' olmalı."
+    ]
+  },
+  {
+    "id": "midye",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'Hint-Avrupa Anadili' yazımı yanlış; TDK'ye ve şema belgesine göre 'Hint-Avrupa ana dili' ayrı ve küçük harfle yazılır."
+    ]
+  },
+  {
+    "id": "miting",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "modem",
+    "verdict": "fix",
+    "objections": [
+      "alternatives'teki 'TDK sözcüğü ... baş kısımlarından oluşturur' ifadesi anlatım bozukluğu; TDK sözcüğü oluşturmaz, sözcüğün bu parçalardan oluştuğunu belirtir.",
+      "Fransızca biçim 'demodulateur' değil 'démodulateur' yazılır."
+    ]
+  },
+  {
+    "id": "moral",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'Hint-Avrupa Anadili' yazımı yanlış; doğrusu 'Hint-Avrupa ana dili'.",
+      "TDK yazımı şapkalı 'ruh hâli'dir; story, shortMeaning ve chain[2] anlamındaki 'ruh hali' yanlış.",
+      "currentMeaning 'içinde bulunduğu ruhsal gücü ... anlatan durum' diyerek anlatım bozukluğu içeriyor; insan bir gücün içinde bulunmaz."
+    ]
+  },
+  {
+    "id": "motor",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'Fransızca moteur ise sözcüğü hareket üreten aygıta uyguladı' cümlesi anlatım bozukluğu; özne olan sözcük kendini başka bir şeye uygulayamaz, moteur'ün hareket üreten aygıtın da adı olduğu söylenmeli."
+    ]
+  },
+  {
+    "id": "motosiklet",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "nankör",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "olanak",
+    "verdict": "fix",
+    "objections": [
+      "TDK yazımı bitişik 'gayrimümkün'dür; story'deki 'gayri mümkün' yanlış.",
+      "story'deki 'Olmak kökünden' ifadesi mastarı kök gibi gösteriyor (kök ol- eylemidir) ve 'Aynı kökten olanaksız biçimi' ifadesi olanaksızın doğrudan olanak sözcüğünden türediğini bulanıklaştırıyor."
+    ]
+  },
+  {
+    "id": "omlet",
+    "verdict": "fix",
+    "objections": [
+      "alternatives alanındaki cümle alternatif bir köken açıklaması değil, story'deki 'kaynağı bilinmiyor' bilgisinin tekrarı; null olmalı.",
+      "story'deki 'bu sözcüğün de asıl kaynağı bilinmiyor' cümlesinde 'de' bağlacı yersiz, çünkü kaynağı bilinmeyen başka bir sözcük anılmıyor."
+    ]
+  },
+  {
+    "id": "omuz",
+    "verdict": "fix",
+    "objections": [
+      "Son tr halkasına kaynaktaki Orta Türkçe anlam ('köprücük kemiği veya o kemiğin başı') yazılmış; Orta Türkçe halka otk olarak ayrıca eklenmeli, tr halkası bugünkü anlamı taşımalı.",
+      "story'deki 'Omuzun' biçimi ünlü düşmesine aykırı (omuz → omzun); 'Omuz sözcüğünün' denmeli.",
+      "funFact'teki 'omuza çarpıcı biçimde benzer' hem ünlü düşmesine aykırı hem de sözcüğü değil organı işaret ediyor; 'dil bilimcileri yıllardır ikiye bölüyor' ifadesinin de kaynakta dayanağı yok.",
+      "alternatives 'Proto-Türkçe' diyor; story ve yayımdaki içerik aynı aşama için 'Ana Türkçe' terimini kullanıyor."
+    ]
+  },
+  {
+    "id": "opera",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "otomobil",
+    "verdict": "fix",
+    "objections": [
+      "currentMeaning'deki 'Yolcu veya yük taşımak için' ifadesi TDK tanımında yok ve anlamı değiştiriyor; yük taşıyan araç otomobil değil kamyon ya da kamyonettir."
+    ]
+  },
+  {
+    "id": "oğlan",
+    "verdict": "fix",
+    "objections": [
+      "story'nin son cümlesindeki 'oğul sözcüğüyle aynı kökten gelir' ifadesi, ilk cümlede kök olarak verilen oğul sözcüğünü kardeş bir türev gibi gösteriyor; oğlan doğrudan oğul sözcüğünden türemiştir."
+    ]
+  }
+]

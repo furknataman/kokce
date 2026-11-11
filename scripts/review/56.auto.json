@@ -1,0 +1,110 @@
+[
+  {
+    "id": "internet",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "istasyon",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "istavrit",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "istiridye",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "jandarma",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "jöle",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: ine"
+    ]
+  },
+  {
+    "id": "kadın",
+    "verdict": "check",
+    "reasons": [
+      "donorLanguage sog zincirde var ama en yakın dil değil (kaynak: otk)"
+    ]
+  },
+  {
+    "id": "kamera",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "kamu",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "kaptan",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: vec"
+    ]
+  },
+  {
+    "id": "kaput",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "kapuçino",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "kar",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "karakter",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "kardeş",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "karides",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "karne",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "karyola",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "kasa",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "kavram",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: tr"
+    ]
+  }
+]

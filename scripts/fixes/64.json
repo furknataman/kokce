@@ -1,0 +1,804 @@
+[
+  {
+    "id": "yulaf",
+    "word": "yulaf",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "ar",
+    "ultimateOrigin": "ar",
+    "chain": [
+      {
+        "language": "ar",
+        "form": "ˁalaf",
+        "meaning": "her türlü ot, yonca",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "yulaf",
+        "meaning": "hayvan yemi olarak yetiştirilen otsu bitki",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Hayvan yemi olarak yetiştirilen buğdaygil bitkisi.",
+    "currentMeaning": "Buğdaygillerden, en çok hayvan yemi olarak yetiştirilen otsu bir bitki.",
+    "story": "Yulafın muhtemel kaynağı, her türlü otu ve yoncayı anlatan Arapça ˁalaf sözcüğüdür. Hayvana yem olan genel ot adı, Türkçede buğdaygillerden tek bir yem bitkisine daralmış görünür. Önseste beliren /yu/ sesinin açıklaması olmadığı için Arapçadan alıntı kesin değil, güçlü bir olasılıktır.",
+    "firstAttestation": {
+      "source": "Meninski — Thesaurus",
+      "period": "1680",
+      "form": "yulaf"
+    },
+    "relatives": [],
+    "alternatives": [
+      "Nişanyan Sözlük Arapçadan alıntıyı güçlü olasılık sayar ancak önseste türeyen /yu/ biçimini açıklayamaz.",
+      "TDK Güncel Türkçe Sözlük sözcüğün kökenini Rumca olarak kaydeder."
+    ],
+    "funFact": "İngilizcedeki alfalfa, yem olarak yetiştirilen bir yonca türünün adıdır ve İspanyolca yoluyla Arapçadan alınmıştır.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "yulaf maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/yulaf"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "yulaf",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "yumurta",
+    "word": "yumurta",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "otk",
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "yum-",
+        "meaning": "top yapmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "otk",
+        "form": "yumurtġa",
+        "meaning": "tavuk ve kuş yumurtası; testis",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "yumurta",
+        "meaning": "dişinin vücudunda oluşan döl hücresi",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Dişi canlının döllenince yeni canlı veren hücresi.",
+    "currentMeaning": "Bir dişinin vücudunda oluşan ve döllenmeden sonra yeni bir canlı oluşturan hücre.",
+    "story": "Yumurtanın adı olasılıkla Eski Türkçede top yapmak anlamındaki yum- fiiline dayanır. Eski Türkçedeki yumurtġa hem tavuk ve kuş yumurtasını hem de testisi anlatırdı. Ses evrimiyle yumurta biçimine gelen sözcük, bugün yeni bir canlı oluşturan döl hücresini adlandırır.",
+    "firstAttestation": {
+      "source": "Kaşgarî — Divan-i Lugati't-Türk",
+      "period": "1073",
+      "form": "yumurtġa"
+    },
+    "relatives": [
+      {
+        "word": "yumurtlamak",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": [
+      "Nişanyan Sözlük yum- fiilinden türemeyi muhtemel sayar; ek yapısının açık olmadığını belirtir."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "yumurta maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/yumurta"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "yumurta",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "yürek",
+    "word": "yürek",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "yürek",
+        "meaning": "kalp",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "yürek",
+        "meaning": "kalp",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Kalp.",
+    "currentMeaning": "Kanı vücutta dolaştıran organ, kalp; duyguların yeri sayılan gönül.",
+    "story": "Yürek, Eski Türkçeden bu yana biçimini koruyarak kalbi anlatır. Daha o dönemde yürek, gönülle birlikte deprenip titreyen bir organdı. Sonraki yüzyıllarda yüreklü sözü hiçbir şeyden korkmayan kişiyi anlatmaya başladı; organın adı böylece cesaretle de ilişkilendi.",
+    "firstAttestation": {
+      "source": "Uygurca metinler",
+      "period": "1000 öncesi",
+      "form": "yürekimin"
+    },
+    "relatives": [
+      {
+        "word": "yürekli",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": null,
+    "funFact": "Moğolcadaki cirüke(n) sözcüğü, aynı anlama gelen Türkçe yüreğin Moğolcaya geçmiş biçimidir.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "yürek maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/y%C3%BCrek"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "yürek",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "yüz",
+    "word": "yüz",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "yüz",
+        "meaning": "100",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "yüz",
+        "meaning": "doksan dokuzdan sonra gelen sayı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Doksan dokuzdan sonra gelen sayı.",
+    "currentMeaning": "Doksan dokuzdan sonra gelen, on kere on olarak bilinen sayının adı.",
+    "story": "Yüz sayısının adı Eski Türkçeden bu yana aynı biçimle yaşar; en eski yazılı örneğinde yéti yüz, yani yedi yüz biçiminde geçer. Sözcük zamanla yüzde yüz gibi oran bildiren kalıplara da girdi. Asır anlamındaki yüzyıl birleşiği de doksan dokuzdan sonra gelen bu sayının adından kurulmuştur.",
+    "firstAttestation": {
+      "source": "Orhun Yazıtları",
+      "period": "735",
+      "form": "yüz"
+    },
+    "relatives": [
+      {
+        "word": "yüzyıl",
+        "relation": "birleşik"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "yüz2 maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/y%C3%BCz2"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "yüz",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "yıldız",
+    "word": "yıldız",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "yulduŕ",
+        "meaning": "yıldız",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "otk",
+        "form": "yulduz",
+        "meaning": "yıldız",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "yıldız",
+        "meaning": "ışıklı gök cismi",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Kendi ışığıyla parlayan gök cismi.",
+    "currentMeaning": "Çekirdeğindeki füzyonla enerji üretip ışınım olarak uzaya yayan gök cisimlerinden her biri.",
+    "story": "Yıldızın kökeni, Ana Türkçe için yeniden kurulan yulduŕ biçimine uzanır. Eski Türkçede yultuz ya da yulduz diye söylenen sözcük, ışık anlamındaki yula ile bağlantılı olabilir. Eski denizciler pusulada kuzeye de yıldız derdi; bugün sözcük, ışıklı gök cisimlerinin yanında ünlü sanatçıları da adlandırır.",
+    "firstAttestation": {
+      "source": "Türkische Turfantexte",
+      "period": "1000 öncesi",
+      "form": "yultuz"
+    },
+    "relatives": [
+      {
+        "word": "yıldızlı",
+        "relation": "türev"
+      },
+      {
+        "word": "takımyıldız",
+        "relation": "birleşik"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "yıldız maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/y%C4%B1ld%C4%B1z"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "yıldız",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "çikolata",
+    "word": "çikolata",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "it",
+    "ultimateOrigin": "nah",
+    "chain": [
+      {
+        "language": "nah",
+        "form": "xocolatl",
+        "meaning": "kakao içeceği",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "es",
+        "form": "chocolate",
+        "meaning": "kakao ve şekerle yapılan gıda maddesi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "it",
+        "form": "cioccolata",
+        "meaning": "kakao ve şekerle yapılan gıda maddesi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "çikolata",
+        "meaning": "kakaolu tatlı yiyecek",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Kakao ve şekerle yapılan tatlı yiyecek.",
+    "currentMeaning": "Kakaoya şeker, süt, fındık gibi katkılar eklenerek yapılan tatlı yiyecek.",
+    "story": "Çikolatanın adı Aztek dilindeki xocolatl sözcüğüne, yani kakao içeceğine dayanır. 1519'da Hernan Cortés ürünü Avrupa'ya getirdi ve ad İspanyolcada chocolate oldu. Türkçeye İtalyanca cioccolata yoluyla yerleşen sözcük, bugün kakaolu tatlı yiyeceği adlandırır.",
+    "firstAttestation": {
+      "source": "Temeşvarlı Osman Ağa'nın Anıları",
+      "period": "1724",
+      "form": "çoklādiler"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": "Aztek dilindeki xocolatl, acı anlamındaki xocolli ile su anlamındaki atl sözcüklerinin birleşimidir; yani ad özünde acı su demektir.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "çikolata maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/%C3%A7ikolata"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "çikolata",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "çocuk",
+    "word": "çocuk",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "çocuk",
+        "meaning": "yavru, özellikle domuz yavrusu",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "çocuk",
+        "meaning": "bebeklik ile erginlik arasındaki dönemde bulunan oğlan veya kız",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Bebeklik ile erginlik arasındaki dönemdeki kız veya oğlan.",
+    "currentMeaning": "Bebeklik ile erginlik arasındaki gelişme döneminde bulunan oğlan veya kız.",
+    "story": "Çocuk, Eski Türkçede insanı değil yavruyu, özellikle de domuz yavrusunu anlatırdı. Sözcük çocuk dilinden doğmuş bir addır; küçük parmak ve serçe gibi anlamlar taşıyan benzer biçimler de bilinir. Bugün aynı ad, bebeklik ile erginlik arasındaki insan yavrusunu adlandırır.",
+    "firstAttestation": {
+      "source": "Kaşgarî — Divan-i Lugati't-Türk",
+      "period": "1073",
+      "form": "çocuk"
+    },
+    "relatives": [
+      {
+        "word": "çocukluk",
+        "relation": "türev"
+      },
+      {
+        "word": "çocuksu",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "çocuk maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/%C3%A7ocuk"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "çocuk",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "çözüm",
+    "word": "çözüm",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "tr",
+    "chain": [
+      {
+        "language": "tr",
+        "form": "çöz-",
+        "meaning": "bağlı veya karışık olanı açmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "çözüm",
+        "meaning": "bir sorunun çözülmesinden alınan sonuç",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Bir sorunun çözülmesinden alınan sonuç.",
+    "currentMeaning": "Bir sorunun çözülmesinden alınan sonuç ya da sorundan çıkış yolu.",
+    "story": "Çözüm, çözmek fiilinden türeyen bir addır ve Fransızca résolution karşılığı olarak ortaya çıkmıştır. Sözcük, çözme işinin sonucunu anlatır; bir sorunun çözülmesinden alınan sonuç da çıkış yolu da çözümdür. Bugün matematikte de bir denklemi sağlayan sayıları ve problemi çözmek için yapılan işlemleri adlandırır.",
+    "firstAttestation": {
+      "source": "Hakimiyet-i Milliye (gazete)",
+      "period": "1931",
+      "form": "çözüm"
+    },
+    "relatives": [
+      {
+        "word": "çözümlemek",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "çözüm maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/%C3%A7%C3%B6z%C3%BCm"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "çözüm",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "ülke",
+    "word": "ülke",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "mn",
+    "ultimateOrigin": "mn",
+    "chain": [
+      {
+        "language": "mn",
+        "form": "ölke",
+        "meaning": "dağ eteği; Moğollarda bir idari birim",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "ülke",
+        "meaning": "bir devletin egemenliği altındaki topraklar",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Bir devletin egemenliği altındaki topraklar.",
+    "currentMeaning": "Bir devletin egemenliği altında bulunan toprakların tümü.",
+    "story": "Ülkenin kökeni Moğolcadaki ölge ya da ölke sözcüğüne uzanır; ad dağ eteğini ve bir idari birimi anlatırdı. İlhanlı hakanı Geyhatu döneminde emir-i ölke, vali eşdeğeri bir Moğol unvanıydı. Timur çağında yaygınlaşan sözcük Çağatay Türkçesine yerleşti ve bugün bir devletin topraklarının bütününü adlandırır.",
+    "firstAttestation": {
+      "source": "Ali Şir Nevai",
+      "period": "1500 öncesi",
+      "form": "ölgem"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "ülke maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/%C3%BClke"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "ülke",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "ırmak",
+    "word": "ırmak",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "otk",
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "ır-",
+        "meaning": "yarmak, ayırmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "otk",
+        "form": "ırmak",
+        "meaning": "dere, vadi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "ırmak",
+        "meaning": "büyük akarsu",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Denize dökülen büyük akarsu.",
+    "currentMeaning": "Çoğunlukla denize dökülen, genişliği ve su niceliği bakımından en büyük akarsu.",
+    "story": "Irmağın adı, yarmak ve ayırmak anlamındaki Eski Türkçe ır- ya da yır- fiiline dayanır. Orta Türkçede dere ve vadi anlamlarını taşıyan sözcük, tıpkı Arapçadaki vadi gibi, yarılmış toprağın adından içinde akan suyun adına geçti. Bugün ırmak, çoğunlukla denize dökülen büyük akarsuyu adlandırır.",
+    "firstAttestation": {
+      "source": "Ebu Hayyan — Kitabu'l-İdrak",
+      "period": "1312",
+      "form": "ırmak"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "ırmak maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/%C4%B1rmak"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "ırmak",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "şampuan",
+    "word": "şampuan",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "hi",
+    "chain": [
+      {
+        "language": "hi",
+        "form": "śāpo",
+        "meaning": "masaj yapma, ovuşturma",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "en",
+        "form": "shampooing",
+        "meaning": "saç masajı yapma, özel merhemle saç yıkama",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "shampooing",
+        "meaning": "saç yıkama, saç yıkamaya mahsus sabun",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "şampuan",
+        "meaning": "saç yıkamakta kullanılan sıvı sabun",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Saç yıkamakta kullanılan köpüklü sıvı sabun.",
+    "currentMeaning": "Çoğunlukla saç yıkamakta kullanılan, kokulu ve bol köpüklü bir tür sıvı sabun.",
+    "story": "Şampuanın atası, Hintçede masaj yapmayı ve ovuşturmayı anlatan śāpo sözcüğüdür. İngilizceye saç masajı ve özel merhemle saç yıkama anlamında girdi, Fransızcada saç yıkamaya özgü sabunun da adı oldu. Türkçeye 1910 dolayında geçen sözcük bugün köpüklü saç sabununu adlandırır.",
+    "firstAttestation": {
+      "source": "İlan-ı Ticaret",
+      "period": "1914",
+      "form": "Şampuan"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "şampuan maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/%C5%9Fampuan"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "şampuan",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "şans",
+    "word": "şans",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "cadēre",
+        "meaning": "düşmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "la",
+        "form": "cadentia",
+        "meaning": "düşme; payına düşme, rast gelme",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "chance",
+        "meaning": "rastlantı, talih",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "şans",
+        "meaning": "rastlantı sonucu elde edilen elverişli durum",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Rastlantıyla elde edilen elverişli durum.",
+    "currentMeaning": "Bilgi ve emekten çok rastlantı sonucu elde edilen elverişli durum.",
+    "story": "Şansın kökeninde Latincede düşmek anlamındaki cadere vardır. Ondan gelen cadentia, düşme anlamından payına düşme, rast gelme ve kısmetine çıkma anlamlarına geçti. Fransızcada rastlantı ve talih diye anlaşılan chance, Türkçeye şans olarak girdi ve bugün bilgi ile emekten çok rastlantıyla gelen elverişli durumu anlatır.",
+    "firstAttestation": {
+      "source": "Recaizade Ekrem — Araba Sevdası",
+      "period": "1896",
+      "form": "şans"
+    },
+    "relatives": [
+      {
+        "word": "şanslı",
+        "relation": "türev"
+      },
+      {
+        "word": "dekadan",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "şans maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/%C5%9Fans"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "şans",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "şort",
+    "word": "şort",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "ine",
+    "chain": [
+      {
+        "language": "ine",
+        "form": "(s)ker-",
+        "meaning": "kesmek",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "gem",
+        "form": "skeran",
+        "meaning": "kesmek",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "gem",
+        "form": "skurtaz",
+        "meaning": "kısa",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "en",
+        "form": "short",
+        "meaning": "kısa",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "en",
+        "form": "short trousers",
+        "meaning": "kısa pantolon",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "şort",
+        "meaning": "paçaları dizlerin yukarısında olan kısa pantolon",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Paçaları dizlerin yukarısında kalan kısa pantolon.",
+    "currentMeaning": "Paçaları dizlerin yukarısında olan kısa pantolon.",
+    "story": "Şortun adı, Hint-Avrupa ana dilinde kesmek anlamındaki köke kadar gider. Germencede kesmekten kısa anlamına geçen sözcük İngilizcede short oldu ve short trousers, yani kısa pantolon sözüyle giysiye bağlandı. Türkçeye alınan ad bugün paçaları dizlerin yukarısında kalan kısa pantolonu adlandırır.",
+    "firstAttestation": {
+      "source": "Cumhuriyet (gazete)",
+      "period": "1938",
+      "form": "şort"
+    },
+    "relatives": [
+      {
+        "word": "tişört",
+        "relation": "akraba"
+      },
+      {
+        "word": "skor",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "şort maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/%C5%9Fort"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "şort",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  }
+]

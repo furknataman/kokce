@@ -1,0 +1,1125 @@
+[
+  {
+    "id": "kral",
+    "word": "kral",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "sr",
+    "ultimateOrigin": "gem",
+    "chain": [
+      {
+        "language": "gem",
+        "form": "karlaz",
+        "meaning": "adam, erkek",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "la",
+        "form": "Carolus",
+        "meaning": "Frank kralı Karl'ın (Şarlman) adı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "sr",
+        "form": "kralj",
+        "meaning": "hükümdar",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "kral",
+        "meaning": "hükümdar, özellikle Macar hükümdarı",
+        "period": "15. yy",
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Monarşiyle yönetilen ülkenin başındaki hükümdar.",
+    "currentMeaning": "Kalıtım yoluyla ya da soylularca seçilerek devlet başkanlığı yetkilerini elinde tutan hükümdar.",
+    "story": "Kralın uzak kaynağı, Germencede adam ve erkek anlamına gelen karlaz sözcüğüdür; Frank hükümdarı Şarlman'ın Latince adı Carolus da ondan türemiştir. Slav dillerinde bu kişi adı hükümdar unvanına dönüştü ve Sırpçada kralj biçimini aldı. Türkçede sözcük 15. yüzyılda özellikle Macar hükümdarını anlatmak için yaygınlaştı.",
+    "firstAttestation": {
+      "source": "Gazavat-ı Sultan Murad",
+      "period": "1451 öncesi",
+      "form": "krallara"
+    },
+    "relatives": [
+      {
+        "word": "kraliyet",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": [
+      "Nişanyan Sözlük aktarıcı dil olarak Sırpça kralj yanında, unvanı 11. yüzyılda ya da öncesinde Güney Slav dillerinden almış olan Macarcadaki kral ya da királ biçimini de gösterir; TDK yalnızca Sırpçayı verir."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "kral maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/kral"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "kral",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "krem",
+    "word": "krem",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "crama",
+        "meaning": "kaymak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "crème",
+        "meaning": "kaymak ve kaymak kıvamındaki müstahzar; açık bej rengi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "krem",
+        "meaning": "ten bakımında sürülen koyu kıvamlı madde",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Cilde sürülen yumuşatıcı ve koruyucu madde.",
+    "currentMeaning": "Tene yumuşaklık vermek veya dış etkilerden korumak için sürülen koyu kıvamlı madde.",
+    "story": "Kremin kökü Kelt dillerine uzanır; sözcük Geç Latinceye crama biçimiyle geçti. Fransızcada crème olarak yerleşen sözcük hem kaymağı ve kaymak kıvamındaki müstahzarı hem de açık bej rengini adlandırdı. Türkçede aynı sözcük ikiye ayrıştı; krema kaymağın, krem ise merhem ve pomat gibi maddelerle rengin adı oldu.",
+    "firstAttestation": {
+      "source": "Ahmed Rasim — Şehir Mektupları",
+      "period": "1897",
+      "form": "krem"
+    },
+    "relatives": [
+      {
+        "word": "krema",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "krem maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/krem"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "krem",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "krema",
+    "word": "krema",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "fr",
+    "chain": [
+      {
+        "language": "fr",
+        "form": "crème",
+        "meaning": "süt kaymağı, bir tür sütlü tatlı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "krema",
+        "meaning": "yumurtalı süt tatlısı; sütün yüzünde toplanan yağlı kısım",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Yumurta ve sütle yapılan bir tür tatlı.",
+    "currentMeaning": "Yumurtalı bir süt tatlısı; ayrıca sütün yüzünde toplanan yağlı kısım, kaymak.",
+    "story": "Kremanın adı, süt kaymağını ve bir tür sütlü tatlıyı anlatan Fransızca crème sözcüğünden gelir. Türkçede 19. yüzyılın sonunda kremalı çikolata gibi tatlılarla anılan sözcük, sonraki sözlüklerde hem yumurtalı süt tatlısını hem de sütün yüzünde toplanan yağlı kısmı adlandırır.",
+    "firstAttestation": {
+      "source": "Recaizade Ekrem — Araba Sevdası",
+      "period": "1896",
+      "form": "kremalı"
+    },
+    "relatives": [
+      {
+        "word": "krem",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": [
+      "TDK Güncel Türkçe Sözlük sözcüğün kaynağı olarak Fransızcayı değil İtalyanca crema biçimini gösterir."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "krema maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/krema"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "krema",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "kuaför",
+    "word": "kuaför",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "cofea",
+        "meaning": "kask, başlık",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "coiffe",
+        "meaning": "saç kesimi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "coiffeur",
+        "meaning": "kadın ve erkek berberi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "kuaför",
+        "meaning": "kadınların saçını kesen ve biçim veren berber",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Saç kesen ve saça biçim veren kişi.",
+    "currentMeaning": "Kadınların saçını kesen ve saç bakımı yapan berber.",
+    "story": "Kuaförün kökünde, Germenceden Geç Latinceye geçen ve kask, başlık anlamına gelen cofea vardır. Fransızcada bundan türeyen coiffe saç kesimini adlandırdı, coiffeur ise kadın ve erkek berberine ad oldu. Türkçeye bu son biçimden giren sözcük, bugün özellikle kadınların saçıyla ilgilenen kişiyi anlatır.",
+    "firstAttestation": {
+      "source": "Akşam",
+      "period": "1929",
+      "form": "Kuvafföre"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "kuaför maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/kuaf%C3%B6r"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "kuaför",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "kulak",
+    "word": "kulak",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "kulkak",
+        "meaning": "kulak, işitme organı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "kulak",
+        "meaning": "başın iki yanındaki işitme organı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Başın iki yanındaki işitme organı.",
+    "currentMeaning": "Başın her iki yanında bulunan, sesleri algılamaya yarayan organ.",
+    "story": "Kulak, Eski Türkçede kulkak biçimiyle işitme organını adlandırıyordu; Orhun Yazıtları, halkın saçını ve kulağını kestiğini bu sözcükle anlatır. Sonraki yüzyıllarda sözcük kulkak, kulġak ve kulak söyleyişleriyle yan yana dolaştı. Bugünkü biçim bu söyleyişlerden sonuncusunun yerleşmesiyle oluştu.",
+    "firstAttestation": {
+      "source": "Orhun Yazıtları",
+      "period": "735",
+      "form": "kulkakın"
+    },
+    "relatives": [
+      {
+        "word": "kulaklık",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "kulak maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/kulak"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "kulak",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "kulüp",
+    "word": "kulüp",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "gem",
+    "chain": [
+      {
+        "language": "gem",
+        "form": "klumb-",
+        "meaning": "topak",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "non",
+        "form": "klubba",
+        "meaning": "topak, topuz",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "en",
+        "form": "club",
+        "meaning": "kalın sopa, topuz; belli bir yerde toplanan zümre, dernek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "kulüp",
+        "meaning": "üyelerin toplandığı dernek ve bu derneğin yeri",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Üyelerin bir araya geldiği dernek veya mekân.",
+    "currentMeaning": "Görüşme, okuma, spor gibi amaçlarla yalnız üyelerin toplandığı yer veya topluluk.",
+    "story": "Kulübün kökünde Norsçadaki klubba, yani topak ve topuz vardır. İngilizcede club kalın bir sopayı adlandırdı, 17. yüzyıl ortalarında ise belli bir yerde toplanan zümreyi ve derneği de anlatmaya başladı. Sözcük Türkçeye İngilizceden alındı, ancak Fransızca söyleyişe uyarlandı.",
+    "firstAttestation": {
+      "source": "Ahmed Midhat Ef. — çeşitli yazıları",
+      "period": "1900 öncesi",
+      "form": "klüb"
+    },
+    "relatives": [],
+    "alternatives": [
+      "TDK Güncel Türkçe Sözlük sözcüğün kaynağı olarak İngilizceyi değil Fransızca club biçimini gösterir."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "kulüp maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/kul%C3%BCp"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "kulüp",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "kupon",
+    "word": "kupon",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "fr",
+    "chain": [
+      {
+        "language": "fr",
+        "form": "couper",
+        "meaning": "kesmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "coupon",
+        "meaning": "kesilen şey",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "kupon",
+        "meaning": "kesilerek kullanılan basılı parça",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Kesilerek kullanılan basılı belge veya parça.",
+    "currentMeaning": "Çekiliş, indirim veya faiz gibi işlemlerde kesilerek kullanılan basılı parça.",
+    "story": "Kuponun kökünde Fransızca couper, yani kesmek eylemi vardır. Ondan türeyen coupon, bir bütünden kesilen parçayı adlandırdı. Türkçede 1870 dolaylarında faiz kuponu olarak görülen sözcük, sonra gazetelerin para yerine geçen kuponlarında ve çekilişlerde kesilip kullanılan basılı parçalarda yaygınlaştı.",
+    "firstAttestation": {
+      "source": "Schlechta-Wssehrd — Manuel terminologique français-turque",
+      "period": "1870",
+      "form": "kupon"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": "Türkçede kupon, ülkede eşi bulunmayan elbiselik kumaş parçasının da adı olmuştur.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "kupon maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/kupon"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "kupon",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "körfez",
+    "word": "körfez",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "el",
+    "ultimateOrigin": "ine",
+    "chain": [
+      {
+        "language": "ine",
+        "form": "kʷelp-",
+        "meaning": "kucak",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "grc",
+        "form": "kólpos",
+        "meaning": "kucak, koy",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "kórfos",
+        "meaning": "koy",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "körfez",
+        "meaning": "karaya sokulan deniz parçası",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Denizin karaya sokulan kısmı.",
+    "currentMeaning": "Karanın içine sokulmuş deniz parçası.",
+    "story": "Körfezin kökünde, Hint-Avrupa ana dili için yeniden kurulan ve kucak anlamına gelen kʷelp- kökü vardır. Eski Yunancada kólpos hem kucağı hem koyu anlatıyordu, Yunancada ise kórfos biçimiyle koy anlamında kaldı. Türkçeye körfüz olarak giren sözcük zamanla körfeze dönüşüp karanın içine sokulan deniz parçasını adlandırdı.",
+    "firstAttestation": {
+      "source": "Ferec ba'd eş-şidde",
+      "period": "1451 öncesi",
+      "form": "körfüz"
+    },
+    "relatives": [
+      {
+        "word": "gulf",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": null,
+    "funFact": "İngilizce gulf ve İtalyanca golfo da nihai olarak aynı Eski Yunanca kólpos sözcüğüne dayanır.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "körfez maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/k%C3%B6rfez"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "körfez",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "kız",
+    "word": "kız",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "kï̄ŕ",
+        "meaning": "dişi",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "otk",
+        "form": "ḳız",
+        "meaning": "kıt, nadir; cimri; yetişkin olmayan dişi, bakire",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "kız",
+        "meaning": "dişi çocuk",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Dişi çocuk.",
+    "currentMeaning": "Dişi çocuk, henüz yetişkin olmamış kadın cinsinden insan.",
+    "story": "Kızın kökü, Ana Türkçede dişi anlamına gelen bir biçime uzanır. Eski Türkçede kız hem kıt ve nadir olanı hem cimriyi hem de henüz yetişkin olmayan dişiyi, bakireyi anlatan geniş bir sözcüktü. Bakire anlamı kimine göre asıl anlamdır, kimine göre ise eksiklik fikrinden doğmuştur; bugün sözcük dişi çocuğu adlandırır.",
+    "firstAttestation": {
+      "source": "Orhun Yazıtları",
+      "period": "735",
+      "form": "kız"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": "Eski Türkçede \"bu at kız aldım\" demek, atın pahalıya alındığını anlatırdı.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "kız maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/k%C4%B1z"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "kız",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "lahana",
+    "word": "lahana",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "el",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "laχaínō",
+        "meaning": "kazmak, toprağı sürmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "grc",
+        "form": "láχanon",
+        "meaning": "her türlü sebze",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "láχano",
+        "meaning": "kelem, lahana",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "lahana",
+        "meaning": "kat kat yapraklı kış sebzesi",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Kat kat yapraklı, kış sebzesi olarak yetişen bitki.",
+    "currentMeaning": "Geniş ve kalınca kat kat yaprakları olan, güz ve kış sebzesi olarak yetiştirilen bitki.",
+    "story": "Lahananın kökünde Eski Yunancada toprağı kazmak ve sürmek anlamına gelen laχaínō eylemi bulunur. Ondan türeyen láχanon her türlü sebzenin adıydı. Yunancada láχano biçiminde anlamı kelem, yani lahana olarak tek bir sebzeye daralan sözcük Türkçeye bu anlamla geçti.",
+    "firstAttestation": {
+      "source": "Codex Cumanicus",
+      "period": "1303",
+      "form": "laghan"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "lahana maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/lahana"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "lahana",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "lazanya",
+    "word": "lazanya",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "it",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "lasanum",
+        "meaning": "kap, kavanoz",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "it",
+        "form": "lasagna",
+        "meaning": "kapçık; bir tür mantı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "lazanya",
+        "meaning": "bir tür İtalyan makarnası",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Bir tür İtalyan makarnası ve bu makarnayla yapılan yemek.",
+    "currentMeaning": "Bir tür İtalyan makarnası ve bununla yapılan yemek.",
+    "story": "Lazanyanın kökünde Latincede kap ve kavanoz anlamına gelen lasanum vardır. İtalyancada bu sözcük lasagna biçimiyle hem küçük bir kabı hem de bir tür mantıyı adlandırdı. Türkçeye İtalyancadan giren lazanya, bugün bir tür İtalyan makarnasının ve onunla yapılan yemeğin adıdır.",
+    "firstAttestation": {
+      "source": "Milliyet",
+      "period": "1975",
+      "form": "Lazanya"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "lazanya maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/lazanya"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "lazanya",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "lazer",
+    "word": "lazer",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "en",
+    "chain": [
+      {
+        "language": "en",
+        "form": "laser",
+        "meaning": "bir tür ışın",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "lazer",
+        "meaning": "yoğunlaştırılmış ışık kaynağı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Yoğunlaştırılmış, çok güçlü bir ışık demeti.",
+    "currentMeaning": "Çok güçlü pırıltılar oluşturan, değişik alanlarda kullanılan yoğunlaşmış ışık kaynağı.",
+    "story": "Lazer, İngilizcedeki Light Amplification by Stimulated Emission of Radiation, yani uyarılmış ışıma yoluyla ışık yükseltimi deyiminin baş harflerinden doğmuş bir addır. Türkçeye laser biçimiyle, önce yeni bir silahın adı olarak geçti. Bugün yazıcıdan işaretçiye dek kullanılan yoğunlaşmış ışık kaynağını anlatır.",
+    "firstAttestation": {
+      "source": "Cumhuriyet",
+      "period": "1963",
+      "form": "Laser"
+    },
+    "relatives": [],
+    "alternatives": [
+      "TDK Güncel Türkçe Sözlük sözcüğün kaynağı olarak İngilizceyi değil Fransızca laser biçimini gösterir."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "lazer maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/lazer"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "lazer",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "levrek",
+    "word": "levrek",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "el",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "lábros",
+        "meaning": "yırtıcı, açgözlü",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "grc",
+        "form": "lábraks",
+        "meaning": "yırtıcı bir balık türü",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "lavráki",
+        "meaning": "bir balık türü",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "levrek",
+        "meaning": "eti beyaz, üzeri pullu iri bir deniz balığı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Eti beyaz, pullu ve iri bir deniz balığı.",
+    "currentMeaning": "Levrekgillerden, eti beyaz, üzeri pullu iri bir balık.",
+    "story": "Levreğin adı, Eski Yunancada yırtıcı ve açgözlü anlamına gelen lábros sıfatına uzanır. Ondan türeyen lábraks, yırtıcı bir balık türünün adıydı. Yunanca lavráki biçiminden Türkçeye geçen levrek, bugün de eti beyaz, üzeri pullu iri bir deniz balığının adıdır.",
+    "firstAttestation": {
+      "source": "Filippo Argenti — Regola del Parlare Turco",
+      "period": "1533",
+      "form": "leuréch"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": "Fransızcada levreğe loup de mer, Almancada Seewolf, yani deniz kurdu denir; bu adlar balığın yırtıcı doğasını vurgular.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "levrek maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/levrek"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "levrek",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "link",
+    "word": "link",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "gem",
+    "chain": [
+      {
+        "language": "gem",
+        "form": "hlink-",
+        "meaning": "zincir baklası, bağlantı",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "en",
+        "form": "link",
+        "meaning": "zincir baklası, eklem, bağlantı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "link",
+        "meaning": "bağlantı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Bir sayfadan başka bir sayfaya geçişi sağlayan bağlantı.",
+    "currentMeaning": "Bir internet sayfasından başka bir sayfaya ya da belgeye geçişi sağlayan bağlantı.",
+    "story": "Linkin kökü Germencedeki hlink- biçimine uzanır. İngilizcede link zincir baklasını, eklemi ve bağlantıyı adlandırıyordu. Türkçede önce radyo-link gibi telsiz bağlantılarında görüldü, 1990'ların sonunda ise internet sayfalarını birbirine bağlayan bağlantının adı oldu.",
+    "firstAttestation": {
+      "source": "Milliyet",
+      "period": "1957",
+      "form": "radyo-link"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "link maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/link"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "link",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "lokanta",
+    "word": "lokanta",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "it",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "locare",
+        "meaning": "yerleştirmek, para yatırmak, kiraya vermek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "it",
+        "form": "locanda",
+        "meaning": "konaklama odaları bulunan aşevi, han",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "lokanta",
+        "meaning": "yemek pişirilip satılan yer",
+        "period": "19. yy",
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Yemek pişirilip satılan yer.",
+    "currentMeaning": "Yemek pişirilip müşterilere sunulan, aşevi niteliğindeki iş yeri.",
+    "story": "Lokantanın kökünde Latincede yerleştirmek ve kiraya vermek anlamına gelen locare eylemi vardır. İtalyancada bundan türeyen locanda, konaklama odaları bulunan aşevini, yani hanı adlandırdı. İstanbul'da 19. yüzyıl ortalarında yemekli otel diye benimsenen sözcük, sonradan yalnızca yemek sunan yer oldu.",
+    "firstAttestation": {
+      "source": "Ceride-i Havadis",
+      "period": "1856",
+      "form": "lokanta"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "lokanta maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/lokanta"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "lokanta",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "lüfer",
+    "word": "lüfer",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "el",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "gómphos",
+        "meaning": "çivi, mıh, kazık; kefal balığı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "gomphárion",
+        "meaning": "kefale benzer bir balık",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "lufári",
+        "meaning": "lüfer balığı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "lüfer",
+        "meaning": "sırtı koyu, karnı beyaz bir deniz balığı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Sırtı koyu, karnı beyaz, kemikli bir deniz balığı.",
+    "currentMeaning": "Eti ve karnı beyaz, sırtı koyu, hafif pullu, kemikli bir balık.",
+    "story": "Lüferin adı, Eski Yunancada çivi, mıh ve kazık anlamına gelen gómphos sözcüğüne dayanır; aynı sözcük kefal balığını da adlandırırdı. Orta Yunancada kefale benzer bir balık için gomphárion denmeye başlandı. Yunancada lufári biçimini alan sözcük Türkçeye geçerek lüfer balığına ad oldu.",
+    "firstAttestation": {
+      "source": "Evliya Çelebi — Seyahatname",
+      "period": "1665",
+      "form": "lüfer"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "lüfer maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/l%C3%BCfer"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "lüfer",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "makarna",
+    "word": "makarna",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "el",
+    "ultimateOrigin": "it",
+    "chain": [
+      {
+        "language": "it",
+        "form": "maccherone",
+        "meaning": "bir tür hamur işi, bademli kurabiye",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "it",
+        "form": "maccheroni",
+        "meaning": "yuvarlak erişte",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "makarónia",
+        "meaning": "yuvarlak erişte",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "makarna",
+        "meaning": "kuru hamurdan yapılan türlü biçimli yiyecek",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Una veya irmiğe yumurta katılarak yapılan kuru hamur.",
+    "currentMeaning": "İrmik veya una yumurta karıştırılarak hazırlanmış, türlü biçimlerdeki kuru hamur.",
+    "story": "Makarnanın adı İtalyancada tekil maccherone biçimiyle bir tür hamur işini anlatıyordu. Çoğul biçimi maccheroni ise anlaşılamayan bir evrimle yuvarlak şeritler hâlinde kesilen erişteye ad oldu. Yunanca makarónia üzerinden Türkçeye giren sözcük, bugün kuru hamurdan yapılan türlü biçimli yiyeceği adlandırır.",
+    "firstAttestation": {
+      "source": "M. Viguier — Elémens de la langue turque",
+      "period": "1790",
+      "form": "makarna"
+    },
+    "relatives": [
+      {
+        "word": "macaron",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": [
+      "TDK Güncel Türkçe Sözlük sözcüğün kaynağı olarak Yunancayı değil İtalyanca maccherone biçimini gösterir.",
+      "Nişanyan Sözlük İtalyanca sözcüğün kökenini belirsiz sayar ve Arapçadan alıntıyı güçlü olasılık olarak görür."
+    ],
+    "funFact": "Fransızca macaron ve İngilizce macaroon, makarnayla aynı İtalyanca sözcüğün tekil biçiminden gelir ve bademli kurabiye anlamını korur.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "makarna maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/makarna"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "makarna",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "makyaj",
+    "word": "makyaj",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "ine",
+    "chain": [
+      {
+        "language": "ine",
+        "form": "meh₂ḱ-",
+        "meaning": "şekil vermek, yoğurmak",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "gem",
+        "form": "makōn",
+        "meaning": "şekil vermek, yoğurmak",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "nl",
+        "form": "maken",
+        "meaning": "yapmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "maquiller",
+        "meaning": "boyamak, süsleyerek değişik hâle sokmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "maquillage",
+        "meaning": "boya ve güzellik malzemeleriyle görüntüyü değiştirme",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "makyaj",
+        "meaning": "yüze boya ve güzellik malzemeleri sürme",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Yüzü güzelleştirmek için sürülen boya ve malzemeler.",
+    "currentMeaning": "Yüzü daha bakımlı göstermek için ruj, far, allık gibi malzemeler sürme işi.",
+    "story": "Makyajın uzak kökü, Hint-Avrupa ana dilindeki şekil vermek ve yoğurmak anlamlı meh₂ḱ- köküdür. Bu kök Germence makōn üzerinden Felemenkçede yapmak anlamlı maken eylemine ulaştı; Fransızca maquiller ise boyamak demekti. Türkçe, görüntüyü boya ve güzellik malzemeleriyle değiştirmeyi anlatan maquillage biçimini aldı.",
+    "firstAttestation": {
+      "source": "Mehmed Bahaeddin [Toven] — Yeni Türkçe Lugat",
+      "period": "1924",
+      "form": "makyaj"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": "Sözcüğün Fransızcadaki kullanımı, 1815 dolayında Kuzey Fransa'daki Picardie halk ağzından genel kullanıma girmiştir.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "makyaj maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/makyaj"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "makyaj",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  }
+]

@@ -1,0 +1,131 @@
+[
+  {
+    "id": "palamut",
+    "verdict": "fix",
+    "objections": [
+      "story 'Palamutun adı' diye başlıyor; TDK'ye göre sözcük ünsüz yumuşamasına uğrar (palamut, -du), doğrusu 'Palamudun adı'dır."
+    ]
+  },
+  {
+    "id": "panayır",
+    "verdict": "fix",
+    "objections": [
+      "story'de 'panēgýris'e' yazılmış; yabancı biçime getirilen ek kesmeyle ayrılmaz ve yayımdaki maddelerde bu kullanım yok, cümle ek gerektirmeyecek biçimde kurulmalı.",
+      "story'nin ilk cümlesi 'ágyris ya da agorá' diyerek aday biçim sıralıyor; bileşiğin ikinci öğesi olarak ágyris tek başına yeterlidir."
+    ]
+  },
+  {
+    "id": "panik",
+    "verdict": "fix",
+    "objections": [
+      "chain[1].meaning ve story içinde geçen 'akıldışı' TDK yazımına aykırı; doğrusu ayrı yazılan 'akıl dışı' biçimidir.",
+      "story'deki 'Türkçeye de bu biçimiyle girdi' ifadesi yanlış; Türkçeye giren biçim panique değil, panik sözcüğüdür."
+    ]
+  },
+  {
+    "id": "pankart",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "papaz",
+    "verdict": "fix",
+    "objections": [
+      "story'deki '1303 dolaylarında bapas biçiminde yazıya geçmişti ve Hristiyan din adamını adlandırmak için kullanılır oldu' cümlesi zaman bakımından uyumsuz ve din adamı anlamının 1303'ten sonra doğduğunu ima ediyor; oysa 1303 tanıklığı sözcüğü zaten 'rahip' karşılığında veriyor.",
+      "story'nin 'Papazın adı' açılışı 'bir papazın kendi adı' gibi okunabiliyor; 'Papaz sözcüğü' denmeli."
+    ]
+  },
+  {
+    "id": "parfüm",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "parmak",
+    "verdict": "fix",
+    "objections": [
+      "story 'büyük olasılıkla bar- eylemiyle ilişkilidir' diyor, oysa Nişanyan bu bağı yalnızca 'belki … düşünülebilir' diye veriyor.",
+      "story'nin ikinci cümlesi birinci cümledeki bar- bağını yineliyor ve 'büyük olasılıkla' iddiasıyla çelişecek biçimde 'kesin değildir' diyor.",
+      "alternatives alanındaki cümle alternatif bir köken açıklaması değil, story'deki olasılık notunun tekrarı; null olmalı."
+    ]
+  },
+  {
+    "id": "pasta",
+    "verdict": "fix",
+    "objections": [
+      "firstAttestation olarak verilen Evliya Çelebi 1665 kaydı 'darı lapası' anlamındadır ve Nişanyan bu anlamın Yunancadan alındığını söyler; maddenin İtalyancadan gelen 'tatlı hamur işi' anlamının kaynaktaki ilk tanıklığı Şemseddin Sami, Kamus-ı Türki (1900) kaydıdır.",
+      "story'nin son cümlesindeki 'fırında pişirilen tatlı hamuru' ifadesi yanlış; pasta hamur değil, pişirilmiş bir hamur tatlısıdır."
+    ]
+  },
+  {
+    "id": "pedikür",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'Bugün sözcük … ayak bakımına denir' cümlesinde özne ile yüklem uyuşmuyor; 'sözcük … ayak bakımını anlatır' biçiminde kurulmalı."
+    ]
+  },
+  {
+    "id": "pelerin",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "peron",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "piksel",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "piyano",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "pizza",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "polis",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "protesto",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "prova",
+    "verdict": "fix",
+    "objections": [
+      "alternatives cümlesindeki 'biçimlerini veya diyerek yan yana verir' ifadesi bozuk Türkçe; Nişanyan'ın iki biçimi seçenek olarak verdiği düzgün bir cümleyle anlatılmalı.",
+      "funFact'teki improve Latince probare kökünden gelmez; Anglo-Fransızca emprouer 'kâra çevirmek' biçimine dayanır ve -prove yazımı yalnızca prove etkisidir."
+    ]
+  },
+  {
+    "id": "pusula",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "püre",
+    "verdict": "fix",
+    "objections": [
+      "firstAttestation.form 'Purée' Fransızca-Türkçe sözlüğün Fransızca madde başıdır; tanıklıktaki Türkçe biçim 'püre' olarak yazılmalı.",
+      "story'deki 'Türkçeye bu biçimiyle girdi' ifadesi yanlış; Türkçeye giren biçim purée değil, püre sözcüğüdür."
+    ]
+  },
+  {
+    "id": "pırasa",
+    "verdict": "fix",
+    "objections": [
+      "story'nin ikinci cümlesi birinci cümledeki 'soğangillerden bu sebze' ifadesini aynen yineliyor.",
+      "story ve chain sebzeyi soğangillere, currentMeaning ise zambakgillere bağlıyor; aynı maddede iki farklı familya adı geçmemeli."
+    ]
+  }
+]

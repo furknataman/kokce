@@ -1,0 +1,145 @@
+[
+  {
+    "id": "tren",
+    "verdict": "fix",
+    "objections": [
+      "story ve chain[3].meaning içindeki 'demiryolu' TDK yazımına aykırı; doğrusu ayrı yazılan 'demir yolu'."
+    ]
+  },
+  {
+    "id": "tünel",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'demiryolunun' TDK yazımıyla 'demir yolunun' olmalı.",
+      "Gerçek anlamdaki 'yeraltı geçidi' TDK'de ayrı yazılır ('yer altı'); bitişik 'yeraltı' yalnızca 'gizli, yasa dışı' anlamındaki mecaz sıfattır, story ve chain[2].meaning düzeltilmeli."
+    ]
+  },
+  {
+    "id": "tırnak",
+    "verdict": "fix",
+    "objections": [
+      "donorLanguage 'tr' verilmiş, oysa sözcük Eski Türkçede tırŋa- fiilinden türemiştir ve zincirde Türkçeye doğrudan veren halka otk olduğundan değer 'otk' olmalı."
+    ]
+  },
+  {
+    "id": "ulus",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "un",
+    "verdict": "fix",
+    "objections": [
+      "donorLanguage 'tr' verilmiş, oysa türeme Eski Türkçede gerçekleşmiştir ve zincirde Türkçeye veren halka otk olduğundan değer 'otk' olmalı.",
+      "story'nin son cümlesindeki 'öğütülüp toz durumuna getirilmişini' yapısı bozuk; 'öğütülerek toz durumuna getirilen başka besin maddelerini' denmeli."
+    ]
+  },
+  {
+    "id": "uskumru",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "uydu",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "uzay",
+    "verdict": "fix",
+    "objections": [
+      "story 1937 ve 1962 tanıklıklarını tarih tarih sıralıyor; standart kronoloji yerine tek anlam yolculuğu ister ve Mariner-2 ayrıntısı anlam gelişimine bir şey katmıyor."
+    ]
+  },
+  {
+    "id": "uçak",
+    "verdict": "fix",
+    "objections": [
+      "funFact 1928'deki aday biçimleri sıralıyor; standart aday biçim listesine izin vermez ve adaylık zaten story'de anılıyor.",
+      "funFact kaynaktaki asıl şaşırtıcı bilgiyi, 1935'te uçak sözcüğünün tayyare meydanı, uçku sözcüğünün ise tayyare karşılığı olarak verildiğini atlıyor."
+    ]
+  },
+  {
+    "id": "vagon",
+    "verdict": "fix",
+    "objections": [
+      "Nişanyan zinciri İngilizce wagon ile bitiyor; zincire kaynakta olmayan Fransızca halka eklenip donorLanguage 'fr' yapılmış, katalogdaki benzer maddeler gibi veren dil 'en' olmalı ve TDK'nin Fransızcası alternatives'te kalmalı.",
+      "Kaynaklar veren dilde ayrıştığı hâlde confidence 'yüksek'; katalogdaki aynı durumdaki maddeler gibi 'orta' olmalı.",
+      "story ve chain'deki 'demiryolu arabası' TDK yazımıyla 'demir yolu arabası' olmalı."
+    ]
+  },
+  {
+    "id": "veri",
+    "verdict": "fix",
+    "objections": [
+      "story 1937 ve 1995 tanıklıklarını tarih tarih sıralıyor; standart kronolojiye izin vermez.",
+      "story'deki 'Fransızca donnée ve muta' ifadesi muta sözcüğünü de Fransızca gibi gösteriyor."
+    ]
+  },
+  {
+    "id": "veteriner",
+    "verdict": "fix",
+    "objections": [
+      "Zincirde Fransızca vétérinaire biçiminin kaynakta gösterilen doğrudan kaynağı Latince veterinarius halkası atlanmış.",
+      "story hayvan hekimi anlamını Fransızcada doğmuş gibi sunuyor; kaynakta bu anlam ('a.a.') Latince veterinarius biçiminde zaten var."
+    ]
+  },
+  {
+    "id": "vişne",
+    "verdict": "fix",
+    "objections": [
+      "chain[1].meaning 'ökse otu' yanlış; kaynaktaki 'a.a.' kısaltması bir sonraki halkanın anlamını, yani ekşi kirazı gösterir.",
+      "story yeniden kurulmuş vişnya biçimini 'Eski Slavcada yaşayan' tanıklı bir sözcük gibi sunuyor; chain'deki reconstructed: true story'ye yansımalı.",
+      "Kaynaktaki 'Eski Slavca' etiketi hattın eşlemesinde cu koduna karşılık gelir; chain[1].language sla yerine cu olmalı."
+    ]
+  },
+  {
+    "id": "voleybol",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "votka",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'Hint-Avrupa Anadilinde' yanlış; TDK'de 'anadili' yoktur, doğrusu 'Hint-Avrupa ana dilinde'.",
+      "story ve chain[2].meaning içindeki 'özsuyu' TDK'de ayrı yazılan 'öz su' sözcüğüdür; belirtme durumu da 'özsuyunu' değil 'öz suyu' olmalı."
+    ]
+  },
+  {
+    "id": "yanıt",
+    "verdict": "fix",
+    "objections": [
+      "donorLanguage 'tr' verilmiş, oysa sözcük Eski Türkçe yanut biçiminden gelir ve zincirde Türkçeye veren halka otk olduğundan değer 'otk' olmalı."
+    ]
+  },
+  {
+    "id": "yavru",
+    "verdict": "fix",
+    "objections": [
+      "donorLanguage 'tr' verilmiş, oysa zincirde Türkçeye veren halka Eski/Orta Türkçedir; değer 'otk' olmalı.",
+      "Kaynak zincirinde bulunan ve story'de de anılan Orta Türkçe yavrıġ 'hayvanın küçüğü' halkası chain'de atlanmış.",
+      "story'nin son cümlesindeki 'bu yola evrilmiştir' anlatımı bozuk."
+    ]
+  },
+  {
+    "id": "yazılım",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "yağmur",
+    "verdict": "fix",
+    "objections": [
+      "donorLanguage 'tr' verilmiş, oysa türeme Eski Türkçede gerçekleşmiştir; değer 'otk' olmalı.",
+      "story'deki 'aynı zamanda ... de' kullanımı gereksiz sözcük tekrarıdır."
+    ]
+  },
+  {
+    "id": "yel",
+    "verdict": "fix",
+    "objections": [
+      "story'nin son cümlesindeki 'sözlüklerde rüzgâr maddesine gönderme yapar' ifadesi sözcüğün değil sözlük düzeninin bilgisidir ve kaynak anma yasağına takılır."
+    ]
+  }
+]

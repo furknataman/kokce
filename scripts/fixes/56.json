@@ -1,0 +1,861 @@
+[
+  {
+    "id": "internet",
+    "word": "internet",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "en",
+    "chain": [
+      {
+        "language": "en",
+        "form": "internet",
+        "meaning": "bilgisayarlar arası ağ",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "internet",
+        "meaning": "genel ağ",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Bilgisayarları birbirine bağlayan genel ağ.",
+    "currentMeaning": "Dünyadaki bilgisayar ağlarını birbirine bağlayan genel iletişim ağı.",
+    "story": "İnternetin adı, İngilizcede bilgisayarlar arası ağı anlatan intercomputer network tamlamasından türetildi. İngilizcede 1970'lerden beri kullanılan sözcük, bugünkü anlamını 1980'lerin ortasında kazandı. Türkçeye İngilizceden geçen internet, bugün dünyadaki bilgisayar ağlarını birbirine bağlayan genel ağı adlandırır.",
+    "firstAttestation": {
+      "source": "Cumhuriyet",
+      "period": "1990",
+      "form": "Internet"
+    },
+    "relatives": [],
+    "alternatives": [
+      "Nişanyan Sözlük sözcüğü intercomputer network tamlamasından açıklar, TDK ise inter[national] net[work] biçiminden."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "internet maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/internet"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "internet",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "istasyon",
+    "word": "istasyon",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "ine",
+    "chain": [
+      {
+        "language": "ine",
+        "form": "stā-",
+        "meaning": "durmak",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "la",
+        "form": "stātio",
+        "meaning": "durma, duruş",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "station",
+        "meaning": "durma, duruş; durma yeri, durak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "istasyon",
+        "meaning": "tren veya metro durağı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Tren veya metronun durduğu yer.",
+    "currentMeaning": "Trenlerin, metroların durup yolcu aldığı ve indirdiği durak.",
+    "story": "İstasyonun uzak atası, Hint-Avrupa ana dilinde durmayı anlatan yeniden kurulmuş stā- köküdür. Latincede bu kökten gelen stātio durma ve duruş demekti; Fransızcada station biçimiyle durma yeri anlamını da kazandı. Türkçeye Fransızcadan geçen sözcük bugün tren ve metro duraklarını adlandırır.",
+    "firstAttestation": {
+      "source": "Basiretçi Ali Bey — İstanbul Mektupları",
+      "period": "1874",
+      "form": "istasyon"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "istasyon maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/istasyon"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "istasyon",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "istiridye",
+    "word": "istiridye",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "el",
+    "ultimateOrigin": "ine",
+    "chain": [
+      {
+        "language": "ine",
+        "form": "h₃ésth₁",
+        "meaning": "kemik veya kemiğe benzer kabuk",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "grc",
+        "form": "óstreion",
+        "meaning": "deniz kabuklusu",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "strídi(on)",
+        "meaning": "kemik gibi şey, deniz kabuklusu",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "istiridye",
+        "meaning": "iki kabuklu, eti yenen deniz yumuşakçası",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "İki kabuklu, içinde inci oluşabilen deniz hayvanı.",
+    "currentMeaning": "İki kabuğu kaslarla kapanan, içinde inci oluşabilen, eti beğenilen deniz yumuşakçası.",
+    "story": "İstiridyenin adı, Hint-Avrupa ana dilinde kemik ya da kemiğe benzer kabuğu anlatan yeniden kurulmuş h₃ésth₁ köküne uzanır. Eski Yunancada bu kökten gelen óstreion deniz kabuklusunun adıydı ve Yunancada strídi(on) biçimine evrildi. Türkçeye Rumcadan geçen sözcük, eti beğenilen kabuklu hayvanı anlatır.",
+    "firstAttestation": {
+      "source": "Evliya Çelebi — Seyahatname",
+      "period": "1665",
+      "form": "istridyecilere"
+    },
+    "relatives": [
+      {
+        "word": "ostéon",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": null,
+    "funFact": "Eski Yunancada kemiğe verilen ad olan ostéon, istiridyeyle aynı Hint-Avrupa kökünden gelir.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "istiridye maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/istiridye"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "istiridye",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "jöle",
+    "word": "jöle",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "ine",
+    "chain": [
+      {
+        "language": "ine",
+        "form": "gel-",
+        "meaning": "donmak, dondurmak",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "la",
+        "form": "gelare",
+        "meaning": "donmak, dondurmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "gelée",
+        "meaning": "donmuş şey, buz; pelte kıvamında madde",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "jöle",
+        "meaning": "meyve suyundan yapılan pelte kıvamında şekerleme",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Meyve suyundan yapılan pelte kıvamında şekerleme.",
+    "currentMeaning": "Meyve suyunun şekerle kaynatılıp istenen yoğunluğa getirilmesiyle yapılan şekerleme.",
+    "story": "Jölenin geçmişi, Hint-Avrupa ana dilinde donmayı anlatan yeniden kurulmuş gel- köküne uzanır. Latincede bu kökten gelen gelare donmak, ondan türeyen gelata ise donmuş şeyler demekti. Fransızcadaki gelée hem buzu hem pelte kıvamındaki maddeyi adlandırırdı; Türkçeye geçen jöle bugün meyve suyundan yapılan şekerlemedir.",
+    "firstAttestation": {
+      "source": "Ali Haydar Taner — Yabancı Kelimeler Lûgati",
+      "period": "1941",
+      "form": "jele"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "jöle maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/j%C3%B6le"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "jöle",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "kamera",
+    "word": "kamera",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "kamára",
+        "meaning": "oda",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "la",
+        "form": "camera obscura",
+        "meaning": "karanlık oda, görüntü yansıtan cihaz",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "en",
+        "form": "camera",
+        "meaning": "fotoğraf veya film makinesi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "kamera",
+        "meaning": "görüntü kaydeden alet",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Görüntüleri filme alan alet.",
+    "currentMeaning": "Görüntülerin filme ya da kayda alınmasını sağlayan alet.",
+    "story": "Kameranın uzak atası, Eski Yunancada oda anlamlı kamára sözcüğüdür. Latincedeki camera obscura karanlık oda demekti ve bir delik ile mercek yardımıyla nesnelerin görüntüsünü yansıtan cihazın adıydı. Aynı ad İngilizcede fotoğraf ve film makinesine verildi; Türkçedeki kamera da görüntü alan alettir.",
+    "firstAttestation": {
+      "source": "Cumhuriyet",
+      "period": "1930",
+      "form": "Kamera"
+    },
+    "relatives": [
+      {
+        "word": "kemer",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": [
+      "TDK sözcüğün Fransızca caméra biçiminden alındığını belirtir, Nişanyan Sözlük İngilizce camera der."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "kamera maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/kamera"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "kamera",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "kaput",
+    "word": "kaput",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "cappa",
+        "meaning": "külah, kukuleta",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "it",
+        "form": "caputo",
+        "meaning": "kukuletalı palto",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "capote",
+        "meaning": "kukuletalı palto, asker kaputu, otomobilin dış örtüsü",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "kaput",
+        "meaning": "asker paltosu, otomobilin dış örtüsü",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Asker paltosu; otomobilin dış örtüsü.",
+    "currentMeaning": "Asker paltosu ya da otomobilin motorunu örten dış kapak.",
+    "story": "Kaputun kökü, Geç Latincede külah ve kukuleta anlamlı capa ya da cappa sözcüğüdür. İtalyanca caputo kukuletalı paltoyu adlandırdı; Fransızca capote ise asker kaputunu, at arabasının ve otomobilin örtüsünü de anlattı. Türkçede önce kukuleta demek olan sözcük, bugün asker paltosunu ve motor kapağını adlandırır.",
+    "firstAttestation": {
+      "source": "Meninski — Thesaurus",
+      "period": "1680",
+      "form": "ḳaput"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "kaput maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/kaput"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "kaput",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "kar",
+    "word": "kar",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "kar",
+        "meaning": "kar",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "kar",
+        "meaning": "yeryüzüne düşen beyaz billurlar",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Yeryüzüne beyaz billurlar hâlinde düşen donmuş su.",
+    "currentMeaning": "Atmosferdeki su buharının donarak yeryüzüne beyaz ve hafif billurlar hâlinde düşmesi.",
+    "story": "Kar, Eski Türkçedeki aynı biçimli sözcüğün hiç değişmeden bugüne ulaşmış hâlidir. Orhun Yazıtları'nda süngünün batacağı kadar derin karı aşmayı anlatan bir cümlede geçer. Bugün su buharının atmosferde donarak beyaz ve hafif billurlar hâlinde yeryüzüne düşmesini adlandırır.",
+    "firstAttestation": {
+      "source": "Orhun Yazıtları",
+      "period": "735",
+      "form": "karıġ"
+    },
+    "relatives": [
+      {
+        "word": "kardelen",
+        "relation": "birleşik"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "kar maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/kar"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "kar",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "karakter",
+    "word": "karakter",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "ine",
+    "chain": [
+      {
+        "language": "ine",
+        "form": "ǵʰer-",
+        "meaning": "oymak, kazmak, çizmek",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "grc",
+        "form": "χaraktḗr",
+        "meaning": "metale kazılmış damga, mühür, kimlik",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "caractère",
+        "meaning": "huy, tabiat, kişilik; romanda şahsiyet",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "karakter",
+        "meaning": "ayırt edici nitelik",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Bir kişiyi ya da şeyi ayıran temel nitelik.",
+    "currentMeaning": "Bir kişiyi, nesneyi veya olguyu diğerlerinden ayıran temel nitelik.",
+    "story": "Karakterin kökünde, Hint-Avrupa ana dilinde oymak, kazmak ve çizmek anlamlı yeniden kurulmuş ǵʰer- kökü yatar. Eski Yunancada bu kökten türeyen χaraktḗr, metale kazılmış damgayı ya da mührü anlatıyordu. Fransızca caractère huy ve kişilik anlamını da aldı; Türkçedeki karakter ayırt edici niteliği adlandırır.",
+    "firstAttestation": {
+      "source": "Mehmed Bahaeddin [Toven] — Yeni Türkçe Lugat",
+      "period": "1924",
+      "form": "karakter"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "karakter maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/karakter"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "karakter",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "kardeş",
+    "word": "kardeş",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "otk",
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "karın",
+        "meaning": "karın",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "otk",
+        "form": "karındaş",
+        "meaning": "aynı anadan doğma",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "kardeş",
+        "meaning": "aynı anne babadan doğmuş çocukların birbirine göre adı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Aynı anne babadan doğan çocukların birbirine göre adı.",
+    "currentMeaning": "Aynı anne babadan ya da en az bir ortak ebeveynden doğmuş çocukların birbirine göre adı.",
+    "story": "Kardeşin kökü, Eski Türkçedeki karın sözcüğünden türeyen karındaştır; bu ad aynı anadan doğmuş kişiyi anlatırdı. Sözcük zamanla kısalarak kardaş oldu. İkinci hecedeki ince ünlü ise 20. yüzyıldan önce İstanbul ağzında ortaya çıktı ve bugünkü kardeş biçimini verdi.",
+    "firstAttestation": {
+      "source": "Codex Cumanicus",
+      "period": "1303",
+      "form": "ḫarandas"
+    },
+    "relatives": [
+      {
+        "word": "karın",
+        "relation": "akraba"
+      },
+      {
+        "word": "kardeşlik",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "kardeş maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/karde%C5%9F"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "kardeş",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "karides",
+    "word": "karides",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "el",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "kārís",
+        "meaning": "deniz böceği",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "karída",
+        "meaning": "deniz böceği",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "karides",
+        "meaning": "kabuklu, eti yenen deniz hayvanı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Kabuklu, eti yenen bir deniz hayvanı.",
+    "currentMeaning": "Denizlerde veya tatlı sularda yaşayan, yüzücü, orta büyüklükte, kabuklu, eti yenir bir hayvan.",
+    "story": "Karidesin adı, Eski Yunancadaki kārís sözcüğüne uzanır. Bu sözcük Yunancada deniz böceği anlamlı karída biçimine evrildi; Türkçeye ise onun çoğulu olan karídes geçti. Rumcadan alınan ad, bugün denizlerde veya tatlı sularda yaşayan, yüzücü ve kabuklu bir hayvanı anlatır.",
+    "firstAttestation": {
+      "source": "Evliya Çelebi — Seyahatname",
+      "period": "1665",
+      "form": "karidyacılara"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "karides maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/karides"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "karides",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "karne",
+    "word": "karne",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "quaterni",
+        "meaning": "dörtlü; ikiye katlanmış tabakadan oluşan dört yüzlü defter",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fro",
+        "form": "caern",
+        "meaning": "dört yüzlü defter",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "carnet",
+        "meaning": "defter",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "karne",
+        "meaning": "öğrencinin başarı durumunu gösteren belge",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Öğrencinin dönem sonu başarı belgesi.",
+    "currentMeaning": "Öğrencilerin dönem sonunda her dersteki başarı durumunu gösteren belge.",
+    "story": "Karnenin kökü, Latincede dört anlamlı quatuor sözcüğünden türeyen quaterni biçimidir; bu ad ikiye katlanmış tabakadan oluşan dört yüzlü defteri de anlatırdı. Bu sözcükten evrilen Eski Fransızca caern biçiminden defter anlamlı carnet türetildi. Türkçedeki karne, öğrencinin dönem sonu başarı durumunu gösteren belgedir.",
+    "firstAttestation": {
+      "source": "Cumhuriyet",
+      "period": "1930",
+      "form": "karne"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "karne maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/karne"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "karne",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "karyola",
+    "word": "karyola",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "it",
+    "ultimateOrigin": "it",
+    "chain": [
+      {
+        "language": "it",
+        "form": "carro",
+        "meaning": "araba",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "it",
+        "form": "carriola",
+        "meaning": "el arabası",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "karyola",
+        "meaning": "üzerine yatak konulan ev eşyası",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Üzerine yatak konulan tahta veya metal eşya.",
+    "currentMeaning": "Üzerine yatak konulup yatılan tahta veya metal ev eşyası.",
+    "story": "Karyolanın kökü, İtalyancada araba anlamlı carro sözcüğüdür. Bundan türeyen carriola, İtalyancada el arabası dışında bir anlam taşımaz. Türkiye'de 19. yüzyıl ortalarından itibaren yaygınlaşan ve çoğu tekerlekli olan yataklar bu adı aldı; sözcük bugün üzerine yatak konan eşyayı anlatır.",
+    "firstAttestation": {
+      "source": "Ahmet Midhat — Felatun Bey ile Rakım Efendi",
+      "period": "1876",
+      "form": "karyola"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "karyola maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/karyola"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "karyola",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "kasa",
+    "word": "kasa",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "it",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "capsa",
+        "meaning": "her çeşit kap veya mahfaza",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "it",
+        "form": "cassa",
+        "meaning": "sandık, kutu, özellikle para sandığı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "kasa",
+        "meaning": "para veya değerli eşya saklanan çelik dolap",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Para ve değerli eşya saklanan çelik dolap.",
+    "currentMeaning": "Para veya değerli eşya saklamaya yarayan çelik dolap.",
+    "story": "Kasanın kökü, Latincede almak, tutmak ve saklamak anlamlı capere eylemidir. Bundan türeyen capsa her çeşit kap ve mahfazayı adlandırdı. İtalyanca cassa sandık ve kutuyu, özellikle para sandığını anlatıyordu; Türkçede önce tüccarın dolabı olan kasa, bugün para saklanan çelik dolabı ve ödeme yapılan yeri adlandırır.",
+    "firstAttestation": {
+      "source": "Ahmed Vefik Paşa — Lehce-i Osmani",
+      "period": "1876",
+      "form": "kasa"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "kasa maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/kasa"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "kasa",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "kavram",
+    "word": "kavram",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "tr",
+    "chain": [
+      {
+        "language": "tr",
+        "form": "kavra-",
+        "meaning": "tutmak, ele geçirmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "kavram",
+        "meaning": "düşüncenin zihindeki soyut tasarımı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Bir şeyin zihindeki soyut ve genel tasarımı.",
+    "currentMeaning": "Bir nesnenin veya düşüncenin zihindeki soyut ve genel tasarımı.",
+    "story": "Kavram, Türkçedeki kavra- eyleminden türetilmiş bir sözcüktür. Dil Devrimi yıllarında zekâ sözcüğüne ve ele geçirme anlamındaki zapt sözcüğüne karşılık olarak önerildi. Aynı dönemde Fransızca concept karşılığı olarak da kullanılan kavram, bugün bir düşüncenin zihindeki soyut tasarımını anlatır.",
+    "firstAttestation": {
+      "source": "Cumhuriyet",
+      "period": "1933",
+      "form": "kavram"
+    },
+    "relatives": [
+      {
+        "word": "kavramak",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "kavram maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/kavram"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "kavram",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  }
+]

@@ -1,0 +1,471 @@
+[
+  {
+    "id": "fagot",
+    "word": "fagot",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "facus",
+        "meaning": "başak veya kamış destesi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "it",
+        "form": "fagotto",
+        "meaning": "demet, başak veya kamış destesi; nefesli bir çalgı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "fagot",
+        "meaning": "nefesli bir çalgı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "fagot",
+        "meaning": "uzun borulu üflemeli çalgı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Uzun borulu, perdeli bir üflemeli çalgı.",
+    "currentMeaning": "Tahta parçaların uç uca takılmasıyla yapılmış, uzun borulu ve perdeli üflemeli çalgı.",
+    "story": "Fagotun adı, Geç Latincede başak veya kamış destesini anlatan facus sözcüğüne dayanır. İtalyancada fagotto hem demet ve deste hem de nefesli bir çalgı anlamını taşıdı; ad, Fransızcada fagot biçimiyle çalgı adı olarak sürdü. Türkçedeki fagot, uzun boru biçimindeki bu üflemeli çalgının adıdır.",
+    "firstAttestation": {
+      "source": "Mustafa Saffet — Solfej yahud Nazariyat-ı Musıki",
+      "period": "1890",
+      "form": "fago"
+    },
+    "relatives": [
+      {
+        "word": "phákelos",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": [
+      "TDK sözcüğün kaynağını Almanca Fagott olarak gösterir; Nişanyan Fransızca fagot üzerinden verir."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "fagot maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/fagot"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "fagot",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "ilik",
+    "word": "ilik",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "otk",
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "il-",
+        "meaning": "takılmak, tutmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "otk",
+        "form": "ilkik",
+        "meaning": "düğme iliği",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "ilik",
+        "meaning": "düğmenin geçirildiği küçük yarık",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Düğmenin geçirildiği küçük yarık.",
+    "currentMeaning": "Giysi, yorgan çarşafı veya yastık kılıfında düğmenin geçirilmesi için açılan küçük yarık.",
+    "story": "İlik, Türkçedeki il- fiiline, yani takılmak ve tutmak eylemine dayanır. Orta Türkçede Kıpçak ve Oğuz lehçelerinde ilkik ya da ilik biçimiyle düğme iliğini adlandırdı. Düğmeyi tutan bu küçük yarık, bugün giysi, yorgan çarşafı ve yastık kılıfında düğmenin geçirildiği yer olarak yaşar.",
+    "firstAttestation": {
+      "source": "Ebu Hayyan — Kitabu'l-İdrak",
+      "period": "1312",
+      "form": "ilkik"
+    },
+    "relatives": [
+      {
+        "word": "iliklemek",
+        "relation": "türev"
+      },
+      {
+        "word": "ilmik",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": "İlmik sözcüğü ilikle aynı kökün ikizidir; zamanla anlamları birbirinden ayrışmıştır.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "ilik2 maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/ilik2"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "ilik",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "iskarpela",
+    "word": "iskarpela",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "it",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "scalpere",
+        "meaning": "yontmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "la",
+        "form": "scalpellum",
+        "meaning": "ağaç yontma bıçağı, kalemtıraş",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "it",
+        "form": "scalpello",
+        "meaning": "ağaç yontma bıçağı, kalemtıraş",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "iskarpela",
+        "meaning": "tahta, metal veya taşı işlemeye yarayan çelik araç",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Tahta, metal veya taşı işleyen çelik araç.",
+    "currentMeaning": "Tahta, metal veya taşı yontmaya ve işlemeye yarayan çelik araç.",
+    "story": "İskarpelanın uzak kökü, Latincede yontmak anlamındaki scalpere fiilidir. Ondan türeyen ve ağaç yontma bıçağını anlatan scalpellum, İtalyanca scalpello ya da Venedikçe scarpèlo biçimi üzerinden Türkçeye iskarpela olarak girdi. Bugün sözcük, tahta, metal veya taşı işlemeye yarayan çelik aracı adlandırır.",
+    "firstAttestation": {
+      "source": "Hüseyin Rahmi Gürpınar — Şıpsevdi",
+      "period": "1909",
+      "form": "iskarpela"
+    },
+    "relatives": [
+      {
+        "word": "scalpel",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": [
+      "Nişanyan aktarımı Venedikçe scarpèlo ya da İtalyanca scalpello üzerinden gösterir; TDK İtalyanca scarpello der."
+    ],
+    "funFact": "Cerrah bıçağı anlamındaki İngilizce scalpel de aynı Latince sözcüğün soyundan gelir.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "iskarpela maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/iskarpela"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "iskarpela",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "jarse",
+    "word": "jarse",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "fr",
+    "chain": [
+      {
+        "language": "fr",
+        "form": "jersey",
+        "meaning": "bir tür yünlü kumaş",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "jarse",
+        "meaning": "esnek dokunmuş ipekli veya yünlü kumaş",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Esnek dokunmuş ipekli veya yünlü kumaş.",
+    "currentMeaning": "Esnek biçimde dokunmuş, ipekli veya yünlü bir kumaş türü.",
+    "story": "Jarse, adını Britanya'ya ait Jersey Adası'ndan alır. Adanın adı İngilizcede ve Fransızcada jersey biçimiyle bir tür yünlü kumaşın adı oldu. Türkçeye Fransızca jersey olarak giren sözcük, bugün esnek biçimde dokunmuş ipekli veya yünlü bir kumaşı adlandırır.",
+    "firstAttestation": {
+      "source": "İlan-ı Ticaret",
+      "period": "1910",
+      "form": "jersey"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "jarse maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/jarse"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "jarse",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "kantar",
+    "word": "kantar",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "ar",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "centum",
+        "meaning": "yüz",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "la",
+        "form": "centenarium",
+        "meaning": "yüz librelik tartı birimi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "kentinárion",
+        "meaning": "yüz librelik tartı birimi, yaklaşık 32 kg",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "ar",
+        "form": "ḳinṭār",
+        "meaning": "100 rıtl veya 45 okka eşdeğeri büyük ağırlık birimi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "kantar",
+        "meaning": "kütleleri tartan araç",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Ağırlık tartmaya yarayan büyük terazi.",
+    "currentMeaning": "Bir kaldıraç kolu ve ibre aracılığıyla kütleleri tartan araç.",
+    "story": "Kantarın kökü, Latincede yüz demek olan centum sözcüğüne dayanır. Ondan türeyen centenarium Orta Yunancaya geçerek yüz librelik, yaklaşık 32 kilogramlık bir tartı birimini adlandırdı. Arapçada ḳinṭār olarak büyük bir ağırlık birimine dönüşen ad Türkçeye kantar olarak girdi ve bugün kütleleri tartan aracı anlatır.",
+    "firstAttestation": {
+      "source": "Gazavat-ı Sultan Murad",
+      "period": "1444",
+      "form": "kantar"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "kantar maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/kantar"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "kantar",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "kreozot",
+    "word": "kreozot",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "sōzō",
+        "meaning": "korumak, esirgemek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "grc",
+        "form": "kréas",
+        "meaning": "et",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "de",
+        "form": "Kreosot",
+        "meaning": "çürümeye karşı kullanılan bir kimyasal madde",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "créosote",
+        "meaning": "çürümeye karşı kullanılan bir kimyasal madde",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "kreozot",
+        "meaning": "katran damıtımından elde edilen keskin kokulu sıvı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Katran damıtımından elde edilen keskin kokulu sıvı.",
+    "currentMeaning": "Çeşitli katranların damıtılmasıyla elde edilen, hekimlikte kullanılan keskin kokulu sıvı.",
+    "story": "Kreozot, Eski Yunancada et anlamındaki kréas ile korumak anlamındaki sōzō sözcüklerinin birleşmesine dayanır. Almancada Kreosot biçimini alan ad, Fransızcada créosote olarak çürümeye karşı kullanılan bir kimyasal maddeyi adlandırdı. Türkçede kreozot, katranların damıtılmasıyla elde edilen keskin kokulu sıvıdır.",
+    "firstAttestation": {
+      "source": "Cemiyeti Tıbbiyei Osmaniye — Lugat-i Tıbbiye",
+      "period": "1873",
+      "form": "kreozot"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": "Kreozottaki et sözcüğü, Latince crudus ve İngilizce crude gibi çiğ anlamındaki sözcüklerle aynı Hint-Avrupa kökünden gelir.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "kreozot maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/kreozot"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "kreozot",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "filika",
+    "word": "filika",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "grc",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "ephélkō",
+        "meaning": "ardından çekmek, sürüklemek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "grc",
+        "form": "ephólkion",
+        "meaning": "bir tür küçük tekne",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "filika",
+        "meaning": "cankurtaran sandalı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Gemilerdeki cankurtaran sandalı.",
+    "currentMeaning": "Gemilerde kazaya uğrayanları kurtarmak için kullanılan küçük sandal.",
+    "story": "Filika, Eski Yunancada küçük bir tekne adı olan ephólkion sözcüğüne dayanır; ad, ardından çekmek anlamındaki ephélkō fiiline bağlanır, ama bu bir yakıştırma olabilir. Aynı kökten gelen İtalyanca feluca, Mısır'a özgü küçük bir yelkenliydi. Türkçeye Rumca ya da İtalyanca yoluyla geçtiği düşünülen filika, bugün cankurtaran sandalıdır.",
+    "firstAttestation": {
+      "source": "Evliya Çelebi — Seyahatname",
+      "period": "1665",
+      "form": "felukalar"
+    },
+    "relatives": [
+      {
+        "word": "falūka",
+        "relation": "eş köken"
+      },
+      {
+        "word": "feluca",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": [
+      "Nişanyan Sözlük, ephólkion sözcüğünü Eski Yunanca ephélkō fiilinden türetmenin yakıştırma olabileceğini belirtir.",
+      "Nişanyan Sözlük sözcüğün Türkçeye Rumca veya İtalyanca yoluyla alınmış olabileceğini belirtir; TDK Güncel Türkçe Sözlük İtalyanca feluca der."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "filika maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/filika"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "filika",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  }
+]

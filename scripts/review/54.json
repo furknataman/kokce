@@ -1,0 +1,145 @@
+[
+  {
+    "id": "dolu",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "donanım",
+    "verdict": "fix",
+    "objections": [
+      "chain'de kaynağın türeme halkası olan Türkçe donan- eksik; yayımdaki kıvanç örneğindeki gibi ilk halka olarak eklenmeli.",
+      "story 1900 ve 1981 tanıklıklarını tarih tarih sıralayan bir kronoloji kuruyor ve 'görünür' diyerek geçmiş zamanlı anlatımla uyumsuzlaşıyor; standart tarih kronolojisine izin vermiyor."
+    ]
+  },
+  {
+    "id": "dosya",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "dudak",
+    "verdict": "fix",
+    "objections": [
+      "donorLanguage tr verilmiş; türeme Eski ve Orta Türkçede gerçekleştiği için değer, aylak kararında olduğu gibi otk olmalı.",
+      "firstAttestation Codex Cumanicus 1303 gösteriliyor, oysa kaynakta İbni Mühenna Lugat'ında 1300 tarihli ve madde başını içeren daha eski bir tanıklık (dudak توتاق) var.",
+      "story'deki 'todak gibi biçimlerden geçerek dudak biçimine ulaştı' iddiasının kaynakta dayanağı yok; todak Kıpçakça Codex Cumanicus kaydıdır ve ondan eski 1300 kaydı zaten dudak biçimini verir."
+    ]
+  },
+  {
+    "id": "efendi",
+    "verdict": "fix",
+    "objections": [
+      "funFact'teki 'Mevlana'nın' yazımı yanlış; TDK yazımıyla 'Mevlâna'nın' olmalı (TDK: Mevlâna Celâlettin Rumi)."
+    ]
+  },
+  {
+    "id": "elma",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'Bronz Çağında' yazımı yanlış; çağ adları özel ad sayıldığı için ek kesme işaretiyle ayrılır ve TDK'deki 'Orta Çağ'da' yazımı gibi 'Bronz Çağı'nda' olmalı."
+    ]
+  },
+  {
+    "id": "emek",
+    "verdict": "fix",
+    "objections": [
+      "donorLanguage tr verilmiş; emgek Eski Türkçede türeyip Türkçeye oradan süreklilikle geldiği için değer otk olmalı.",
+      "story 'Emeğin başlangıcı emig sözcüğüdür' diyor, oysa kaynak emig sözcüğünü de Eski Türkçe em- fiilinden türetir."
+    ]
+  },
+  {
+    "id": "empati",
+    "verdict": "fix",
+    "objections": [
+      "chain İngilizce empathy ile Fransızca empathie halkalarını art arda diziyor; hiçbir kaynak Fransızcanın sözcüğü İngilizceden aldığını söylemiyor, Nişanyan doğrudan İngilizceden, TDK doğrudan Fransızcadan gösteriyor.",
+      "Yayımdaki arketip ve mango örneklerinde olduğu gibi zincir Nişanyan'a göre kurulmalı, donorLanguage en olmalı ve TDK'nin Fransızca kaydı alternatives alanında kalmalı.",
+      "Kaynaklar Türkçeye veren dilde ayrıştığı için confidence yüksek değil orta olmalı.",
+      "story 'Türkçeye Fransızca empathie olarak giren ad' diyerek tartışmalı geliş yolunu kesin bilgi gibi sunuyor.",
+      "story'nin ilk cümlesindeki 'Empatinin kökü Eski Yunanca pásχō hissetmek, acı duymak demektir' yapısı dil bilgisi bakımından bozuk."
+    ]
+  },
+  {
+    "id": "enerji",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "enginar",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "ense",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'ihtimal dahilindedir' yazımı yanlış; TDK yazımıyla 'ihtimal dâhilindedir' olmalı.",
+      "alternatives, kaynaktaki 'ETr/TTr eŋ' kısaltmasını 'Eski ve Orta Türkçe' diye okuyor; TTr Orta Türkçe değil Türkiye Türkçesidir."
+    ]
+  },
+  {
+    "id": "erik",
+    "verdict": "fix",
+    "objections": [
+      "funFact 'tüylü erük' ve 'sarı erük' biçimlerini Eski Türkçe gibi sunuyor; Kaşgarî'deki biçimler 'tülüg erük' ve 'sarıġ erük' olarak geçer."
+    ]
+  },
+  {
+    "id": "espresso",
+    "verdict": "fix",
+    "objections": [
+      "Nişanyan zincirinde Türkçeye veren halka İngilizce espresso; yayımdaki mango ve arketip örneklerinde olduğu gibi zincir Nişanyan'a göre kurulmalı, donorLanguage en olmalı ve TDK'nin İtalyanca kaydı alternatives alanına geçmeli.",
+      "Kaynaklar Türkçeye veren dilde ayrıştığı için confidence yüksek değil orta olmalı.",
+      "story 1954 ve 1989 tarihlerini art arda veren bir kronoloji içeriyor; standart tarih kronolojisine izin vermiyor."
+    ]
+  },
+  {
+    "id": "evren",
+    "verdict": "fix",
+    "objections": [
+      "donorLanguage tr verilmiş; evren Eski Türkçede türeyip sonradan canlandırıldığı için değer otk olmalı.",
+      "story'deki 'gök kubbe' kaynakta yok; kaynak 'kubbe' anlamını Kaşgarî'deki kubbe biçimli fırınla, gökle ilgili anlamı ise Kutadgu Bilig'deki 'felek' karşılığıyla ayrı ayrı verir."
+    ]
+  },
+  {
+    "id": "fanatik",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "fasulye",
+    "verdict": "fix",
+    "objections": [
+      "firstAttestation Hindoğlu 1831 gösteriliyor, oysa kaynaktaki 1816 tarihli İstanbul Mahkemesi 121 no. Şeriye Sicili kaydında sözcüğü içeren 'Fasulyaci' lakabı daha eski bir tanıklıktır.",
+      "story 'Arapçada lūbiya biçimleri görülür' diyerek kaynağı yanlış okuyor; Nişanyan 19. yüzyıldan önceki Türkçe metinlerde Türkçe börülce ile Arapça lūbiya adlarının görüldüğünü söyler.",
+      "funFact'teki 'Ortadoğu' TDK yazımıyla 'Orta Doğu', TDK'de özel ad olan çağa ilişkin 'antik çağda' ise 'Antik Çağ'da' olmalı."
+    ]
+  },
+  {
+    "id": "fatura",
+    "verdict": "fix",
+    "objections": [
+      "story 'Türkçeye bu belge anlamıyla geçen sözcük' diyor, oysa Nişanyan Türkçedeki ilk tanıklığı (Hindoğlu, 1831) 'ticari mal nümunesi, örnek' anlamıyla kaydeder."
+    ]
+  },
+  {
+    "id": "fener",
+    "verdict": "fix",
+    "objections": [
+      "Nişanyan Türkçeye veren dili Farsça, TDK Rumca gösterdiği için kaynaklar ayrışıyor; yayımdaki bukalemun örneğinde olduğu gibi confidence yüksek değil orta olmalı."
+    ]
+  },
+  {
+    "id": "fesleğen",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "fidan",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'Hint-Avrupa Anadili' yazımı yanlış; TDK'de kendisinden başka diller türeyen dil 'ana dil' diye ayrı yazılır, doğrusu 'Hint-Avrupa ana dili'dir.",
+      "story'deki 'yeniden kurulmuş olmak, yetişmek anlamındaki' dizimi 'yeniden kurulmuş olmak' diye okunabildiği için anlamı bulandırıyor."
+    ]
+  }
+]

@@ -1,0 +1,1181 @@
+[
+  {
+    "id": "bal",
+    "word": "bal",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "bal",
+        "meaning": "arıdan elde edilen şekerli madde",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "bal",
+        "meaning": "arıdan elde edilen şekerli madde",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Arıların çiçeklerden yaptığı tatlı, koyu madde.",
+    "currentMeaning": "Arıların bitki ve çiçeklerden topladığı özden yapıp petek gözlerine doldurduğu tatlı, koyu sıvı.",
+    "story": "Balın adı Eski Türkçeye uzanır ve arıdan elde edilen şekerli maddeyi anlatır. 1073 tarihli bir sözlükte sözcüğün Kıpçak ve Oğuz lehçelerinde kullanıldığı, öteki Türklerin ise aynı maddeye arı yağı dediği belirtilir. Latince mel ile benzerliği dikkat çekse de iki sözcüğü bağlayacak yeterli kanıt yoktur.",
+    "firstAttestation": {
+      "source": "Kaşgarî — Divan-i Lugati't-Türk",
+      "period": "1073",
+      "form": "bal"
+    },
+    "relatives": [],
+    "alternatives": [
+      "Nişanyan Sözlük, Clauson ve başkalarının sözcüğü Latince mel ile benzerliğinden dolayı Hint-Avrupa kökenli saydığını, ancak m ile b arasındaki eşdeğerlik için yeterli kanıt bulunmadığını belirtir."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "bal maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/bal"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "bal",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "banka",
+    "word": "banka",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "it",
+    "ultimateOrigin": "it",
+    "chain": [
+      {
+        "language": "it",
+        "form": "banco",
+        "meaning": "banko, seki, dar uzun oturak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "banka",
+        "meaning": "sarraflık işlemlerinin yapıldığı yer",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Para işlemleri yapan kuruluş.",
+    "currentMeaning": "Faizle para alıp veren, kredi ve kambiyo işlemleri yapan, değerli şeyleri saklayan kuruluş.",
+    "story": "Bankanın kökeninde İtalyancada seki ve dar uzun oturak anlamına gelen banco vardır. Sözcüğün, askeriyede maaş ödeyen görevlinin oturma yerinden türediği söylenir. Türkçede 1838'de banko biçimiyle, 1876'da ise sarraflık işlemlerinin yapıldığı yer olarak banka biçimiyle kaydedilir.",
+    "firstAttestation": {
+      "source": "Mustafa Sami Ef. — Avrupa Risalesi",
+      "period": "1838",
+      "form": "banko"
+    },
+    "relatives": [],
+    "alternatives": [
+      "Nişanyan Sözlük, sözcüğün Fransızca banque (sarraf tezgâhı, banka) aracılığıyla geçmiş olabileceğini de gösterir; TDK İtalyanca banca biçimini verir.",
+      "Sözcüğün askeriyede maaş ödeyen görevlinin oturma yerinden türediği yalnızca bir söylentidir."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "banka maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/banka"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "banka",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "bar",
+    "word": "bar",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "barra",
+        "meaning": "çubuk, engel",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "barre",
+        "meaning": "çubuk, engel, bariyer",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "en",
+        "form": "bar",
+        "meaning": "içki tezgâhı, ayakta içki içilen yer",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "bar",
+        "meaning": "içki içilen eğlence yeri",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "İçki servisi yapılan eğlence yeri.",
+    "currentMeaning": "İçkinin tezgâh başında ya da masalarda servis edildiği eğlence yeri.",
+    "story": "Barın kökü, Latincede çubuk ve engel anlamındaki barra sözcüğüdür. Fransızcada barre biçimiyle bariyeri de anlatan sözcük, İngilizcede bar olarak içki tezgâhına ve ayakta içki içilen yere ad oldu. Türkçe de bu yer anlamını doğrudan İngilizceden almış, sözcük minibar gibi birleşiklerde de görülmüştür.",
+    "firstAttestation": null,
+    "relatives": [
+      {
+        "word": "minibar",
+        "relation": "birleşik"
+      }
+    ],
+    "alternatives": null,
+    "funFact": "Doğu Anadolu'daki halk oyunu bar ise Ermeniceden gelir ve içki barıyla hiçbir ilgisi yoktur.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "bar maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/bar"
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "basketbol",
+    "word": "basketbol",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "en",
+    "chain": [
+      {
+        "language": "en",
+        "form": "basketball",
+        "meaning": "sepete top atılan takım oyunu",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "basketbol",
+        "meaning": "iki takımın topu sepete atarak oynadığı oyun",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Topun sepete atıldığı takım oyunu.",
+    "currentMeaning": "İki takımın topu karşılıklı duran iki sepetten birine sokarak sayı kazanmaya çalıştığı oyun.",
+    "story": "Basketbolun adı, sepet anlamındaki basket ile top anlamındaki ball sözcüklerinin birleştiği İngilizce basketball sözcüğünden gelir. Oyunun adı, topun atıldığı sepete gönderme yapar. Türkçedeki ilk kayıt 1919'dadır ve oyunun bir Amerikalı öğretmenin gözetiminde başlatıldığını anlatır.",
+    "firstAttestation": {
+      "source": "Fenerbağçe (dergi)",
+      "period": "1919",
+      "form": "basketbol"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "basketbol maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/basketbol"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "basketbol",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "bellek",
+    "word": "bellek",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "tr",
+    "chain": [
+      {
+        "language": "tr",
+        "form": "belle-",
+        "meaning": "bilmek, sanmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "bellek",
+        "meaning": "hafıza, öğrenme yeteneği",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Yaşananları zihinde saklama gücü.",
+    "currentMeaning": "Yaşananları ve öğrenilenleri bilinçli olarak zihinde saklama gücü.",
+    "story": "Bellek, bilmek ve sanmak anlamındaki belle- eyleminden türemiştir. Anadolu ağızlarında çoğunlukla işaretli, belirlenmiş anlamında kullanılırdı. Kayseri ağzından derlendiği ileri sürülen bir örneğe dayanılarak Dil Devrimi döneminde hafıza karşılığı olarak yazı diline aktarılmıştır.",
+    "firstAttestation": {
+      "source": "Anadilden Derlemeler",
+      "period": "1932",
+      "form": "bellek"
+    },
+    "relatives": [
+      {
+        "word": "bellemek",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": [
+      "Nişanyan Sözlük, hafıza anlamının Kayseri ağzından derlendiği ileri sürülen bir örneğe dayandığını belirtir; örneğin doğruluğu kesin değildir."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "bellek maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/bellek"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "bellek",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "benzin",
+    "word": "benzin",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "labenzoe",
+        "meaning": "benzoe reçinesi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "de",
+        "form": "Benzoesäure",
+        "meaning": "benzoik asit",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "de",
+        "form": "Benzin",
+        "meaning": "hidrokarbür karışımı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "benzine",
+        "meaning": "benzol içeren hidrokarbür karışımı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "benzin",
+        "meaning": "motor yakıtı olarak kullanılan petrol ürünü",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Motorlarda yakıt olan petrol ürünü.",
+    "currentMeaning": "Petrolün damıtılmasıyla elde edilen, uçucu, renksiz ve motor yakıtı olarak kullanılan sıvı.",
+    "story": "Benzinin adı Geç Latince labenzoe sözcüğüne dayanır. Bundan türeyen Almanca Benzoesäure benzoik asidi anlatırken aynı kökten Benzin sözcüğü de Almancada doğdu. Fransızca benzine aracılığıyla Türkçeye geçen ad, bugün motorlarda yakıt olan petrol ürününü adlandırır.",
+    "firstAttestation": {
+      "source": "Lugat-i Tıbbiye",
+      "period": "1873",
+      "form": "benzin"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "benzin maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/benzin"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "benzin",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "biber",
+    "word": "biber",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "el",
+    "ultimateOrigin": "sa",
+    "chain": [
+      {
+        "language": "sa",
+        "form": "pippalī",
+        "meaning": "karabiber bitkisi ve meyvesi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "grc",
+        "form": "péperi",
+        "meaning": "karabiber bitkisi ve meyvesi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "pipéri",
+        "meaning": "Güney Asya kökenli bir baharat, karabiber",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "biber",
+        "meaning": "karabiber ve acı ya da tatlı biber bitkisi",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Baharat ve sebze olarak kullanılan bitki.",
+    "currentMeaning": "Patlıcangillerden, bir yıllık, otsu bir bitki ya da bu bitkinin sebze olarak yenen meyvesi.",
+    "story": "Biberin adı, Sanskritçede karabiber bitkisini ve meyvesini anlatan pippalī sözcüğüne uzanır. Eski Yunanca péperi ve Yunanca pipéri aşamalarından geçen sözcük, Türkçede önce Güney Asya kökenli baharatı karşıladı. Amerika kökenli yeşil ve kırmızı biber Türkiye'de 19. yüzyılda yaygınlaşınca ad bu sebzeyi de kapsar oldu.",
+    "firstAttestation": {
+      "source": "Müntehab-ı Şifa",
+      "period": "1400 öncesi",
+      "form": "büber"
+    },
+    "relatives": [
+      {
+        "word": "karabiber",
+        "relation": "birleşik"
+      },
+      {
+        "word": "pepper",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": null,
+    "funFact": "İngilizce pepper, Almanca Pfeffer ve Fransızca poivre de aynı Yunanca sözcükten Latince yoluyla gelmiştir.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "biber maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/biber"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "biber",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "bilanço",
+    "word": "bilanço",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "it",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "bilanx",
+        "meaning": "terazi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "it",
+        "form": "bilancio",
+        "meaning": "terazi, denge; borç ve alacak dengesi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "bilanço",
+        "meaning": "muhasebede borç ve alacak dengesini gösteren çizelge",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Varlık ve borçları dengeli gösteren çizelge.",
+    "currentMeaning": "Bir kuruluşun belirli bir tarihteki varlıklarını ve kaynaklarını dengeli biçimde gösteren çizelge.",
+    "story": "Bilançonun kökü, iki anlamındaki bi- ile kefe anlamındaki lanx sözcüklerinden oluşan Latince bilanx, yani terazidir. İtalyanca bilancio hem terazi ve denge demekti hem de muhasebede borç ile alacağın dengesini adlandırdı. Türkçeye bu muhasebe anlamıyla girdi.",
+    "firstAttestation": {
+      "source": "Manuel terminologique français-turque",
+      "period": "1870",
+      "form": "Bilanço"
+    },
+    "relatives": [
+      {
+        "word": "balance",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": null,
+    "funFact": "Fransızca ve İngilizce balance sözcükleri de aynı Latince bilanx sözcüğünden gelir.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "bilanço maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/bilan%C3%A7o"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "bilanço",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "bilek",
+    "word": "bilek",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "otk",
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "bél",
+        "meaning": "bel",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "otk",
+        "form": "bilek",
+        "meaning": "el eklemi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "bilek",
+        "meaning": "elle kolun, ayakla bacağın birleştiği bölüm",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Elle kolun birleştiği eklem.",
+    "currentMeaning": "Elle kolun, ayakla bacağın birleştiği bölüm.",
+    "story": "Bilek, Eski Türkçede el eklemini adlandıran bilek sözcüğüne dayanır. Sözcüğün büyük olasılıkla bel sözcüğünden türediği ve belcik anlamına geldiği düşünülür. Önceleri yalnızca elin eklemini anlatan ad, bugün ayakla bacağın birleştiği bölümü de kapsar ve mecazen fiziksel gücü anlatır.",
+    "firstAttestation": {
+      "source": "Uigurica I-IV",
+      "period": "1000 öncesi",
+      "form": "bilekindin"
+    },
+    "relatives": [
+      {
+        "word": "kelepçe",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": [
+      "Nişanyan Sözlük, sözcüğün bile bağlacıyla anlamca ilgili görünse de son sesteki +k nedeniyle bununla açıklanamayacağını, belcik gibi bir bel kökenli biçim olmasının daha olası olduğunu belirtir."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "bilek maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/bilek"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "bilek",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "bilet",
+    "word": "bilet",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "billa",
+        "meaning": "kısa yazı, not",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "billette",
+        "meaning": "kısa not, fiş, pusula",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "bilet",
+        "meaning": "giriş ya da yolculuk hakkı veren belge",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Giriş ya da yolculuk hakkı veren kâğıt.",
+    "currentMeaning": "Para karşılığında alınan ve sinema, ulaşım gibi yerlere girmeyi sağlayan belge.",
+    "story": "Biletin kökü, Geç Latincede kısa yazı ve not anlamındaki billa sözcüğüdür. Fransızcada billette kısa not, fiş ve pusula demekti. Türkçede ise sözcük 19. yüzyılın başında bilyeto biçimiyle, tiyatroya giriş kâğıdı anlamında görülür; bu biçim İtalyanca biglietto ile uyumludur.",
+    "firstAttestation": {
+      "source": "Sefaret Mektupları",
+      "period": "1802",
+      "form": "bilyeto"
+    },
+    "relatives": [],
+    "alternatives": [
+      "Nişanyan Sözlük, sözcüğün Fransızca billette ile birlikte İtalyanca biglietto yoluyla da geçmiş olabileceğini gösterir; TDK Fransızca billet biçimini verir."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "bilet maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/bilet"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "bilet",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "bilgisayar",
+    "word": "bilgisayar",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "birleşik",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "tr",
+    "chain": [
+      {
+        "language": "tr",
+        "form": "say-",
+        "meaning": "saymak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "bilgi",
+        "meaning": "bilinen şey",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "bilgisayar",
+        "meaning": "programa göre işlem yapan elektronik aygıt",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Programa göre işlem yapan elektronik aygıt.",
+    "currentMeaning": "Yüklenen program uyarınca aritmetik ve mantık işlemleri yapabilen, verileri belleğinde tutan aygıt.",
+    "story": "Bilgisayar, bilgi ile say- kökünün birleşiminden kurulmuş bir Dil Devrimi türetmesidir. Öneri 1969'da Hacettepe Üniversitesi'nde Aydın Köksal'dan gelmiş, 1970'te computer karşılığı olarak bir dergide yer almıştır. Sözcük bugün programlı işlem yapan aygıtı adlandırır.",
+    "firstAttestation": {
+      "source": "Türk Dili (dergi)",
+      "period": "1970",
+      "form": "Bilgisayar"
+    },
+    "relatives": [
+      {
+        "word": "bilişim",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "bilgisayar maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/bilgisayar"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "bilgisayar",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "bilim",
+    "word": "bilim",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "bil-",
+        "meaning": "bilmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "bilim",
+        "meaning": "deneye dayanan düzenli bilgi",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Deneye dayanan düzenli bilgi.",
+    "currentMeaning": "Olayların bir bölümünü konu seçen, deneye ve gerçeklere dayanan düzenli bilgi.",
+    "story": "Bilim, Eski Türkçedeki bil- eyleminden türetilmiş bir sözcüktür. 1934'te ilim karşılığı olarak önerilen bilgi, bili, bilik, biliş gibi adaylar arasında yer almıştır. İlim sözcüğünden serbest çağrışımla benimsendiği anlaşılan ad, bugün deneye dayalı düzenli bilgiyi anlatır.",
+    "firstAttestation": {
+      "source": "Hakimiyet-i Milliye",
+      "period": "1932",
+      "form": "bilim"
+    },
+    "relatives": [
+      {
+        "word": "bilimsel",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "bilim maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/bilim"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "bilim",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "bilinç",
+    "word": "bilinç",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "tr",
+    "chain": [
+      {
+        "language": "tr",
+        "form": "bil-",
+        "meaning": "bilmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "bilinç",
+        "meaning": "insanın kendini ve çevresini tanıma yeteneği",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Kendini ve çevresini tanıma yeteneği.",
+    "currentMeaning": "İnsanın kendisini ve çevresini tanıma yeteneği.",
+    "story": "Bilinç, bilmek anlamındaki bil- kökünden Türkiye Türkçesinde türetilmiştir. 1934'te Arapça mikyas, yani ölçek karşılığı olarak kaydedilen sözcük, 1942'de şuur ve conscience karşılığı olarak görülür. Bugün insanın kendini ve çevresini tanıma yeteneğini anlatır.",
+    "firstAttestation": {
+      "source": "Tarama Dergisi",
+      "period": "1934",
+      "form": "Bilinç"
+    },
+    "relatives": [
+      {
+        "word": "bilinçaltı",
+        "relation": "birleşik"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "bilinç maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/bilin%C3%A7"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "bilinç",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "bilişim",
+    "word": "bilişim",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "tr",
+    "chain": [
+      {
+        "language": "tr",
+        "form": "biliş-",
+        "meaning": "bilmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "bilişim",
+        "meaning": "bilginin elektronik araçlarla işlenmesi bilimi",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Bilginin elektronik araçlarla işlenmesi bilimi.",
+    "currentMeaning": "Bilginin özellikle elektronik makinelerle düzenli ve akla uygun biçimde işlenmesi bilimi.",
+    "story": "Bilişim, bilmek eyleminden türeyen biliş- kökünden kurulmuş bir Dil Devrimi sözcüğüdür. 1971 dolayında Hacettepe Üniversitesi'nde Aydın Köksal tarafından önerilmiştir. Sözcük 1973'te bir şirketin iş ilanında bilişim sistemleri analisti aranırken görülür.",
+    "firstAttestation": {
+      "source": "Milliyet (gazete)",
+      "period": "1973",
+      "form": "bilişim"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "bilişim maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/bili%C5%9Fim"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "bilişim",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "birey",
+    "word": "birey",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "bir",
+        "meaning": "bir",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "otk",
+        "form": "biregü",
+        "meaning": "bir kişi, birisi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "birey",
+        "meaning": "bölünemeyen tek varlık",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Bölünemeyen tek varlık; fert.",
+    "currentMeaning": "Kendine özgü nitelikleri yitirmeden bölünemeyen tek varlık.",
+    "story": "Birey, Eski Türkçede bir sayısına +AgU ekinin eklenmesiyle kurulan biregü sözcüğüne, yani bir kişi ve birisi anlamına dayanır. 16. yüzyıldan sonra nadiren görülen bu sözcük, Yeni Türkçede +Ay ekiyle keyfi olarak düzeltilerek yeniden dolaşıma sokulmuştur.",
+    "firstAttestation": {
+      "source": "Kutadgu Bilig",
+      "period": "1069",
+      "form": "biregü"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "birey maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/birey"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "birey",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "bisiklet",
+    "word": "bisiklet",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "fr",
+    "chain": [
+      {
+        "language": "fr",
+        "form": "bicycle",
+        "meaning": "iki tekerli, bir velosiped modelinin adı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "bicyclette",
+        "meaning": "küçük iki tekerli",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "bisiklet",
+        "meaning": "pedalla sürülen iki tekerlekli taşıt",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Pedalla sürülen iki tekerlekli taşıt.",
+    "currentMeaning": "Tekerlekleri pedal aracılığıyla ayakla döndürülen iki tekerlekli binek aracı.",
+    "story": "Bisikletin adı, Fransızcada iki tekerli anlamına gelen ve bir velosiped modelini adlandıran bicycle sözcüğüne dayanır. Bunun küçültme biçimi olan bicyclette, küçük iki tekerli demekti. Türkçeye bu biçimden geçen sözcük, Fransızcada 1880'de, Türkçede ise 1898'de kaydedilmiştir.",
+    "firstAttestation": {
+      "source": "Şehir Mektupları",
+      "period": "1898",
+      "form": "Bisiklete"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "bisiklet maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/bisiklet"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "bisiklet",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "bisküvi",
+    "word": "bisküvi",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "coquere",
+        "meaning": "pişirmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "cuit",
+        "meaning": "pişmiş",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "biscuit",
+        "meaning": "çifte kavrulmuş, iki kez pişmiş kurabiye",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "bisküvi",
+        "meaning": "ince, gevrek kuru pasta",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "İnce, gevrek bir tür kuru pasta.",
+    "currentMeaning": "Un, süt, şeker veya tuzla yapılan ince, gevrek bir tür kuru pasta.",
+    "story": "Bisküvinin adı, Fransızca biscuit sözcüğünde iki kez anlamındaki bis ile pişmiş anlamındaki cuit parçalarının birleşmesinden doğar. Bu yüzden ad, çifte kavrulmuş, yani iki kez pişmiş kurabiye demektir. Cuit ise Latince coquere fiilinden gelen cuire eylemine bağlanır.",
+    "firstAttestation": {
+      "source": "Felatun Bey ile Rakım Efendi",
+      "period": "1876",
+      "form": "bisküvi"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "bisküvi maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/bisk%C3%BCvi"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "bisküvi",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "blender",
+    "word": "blender",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "en",
+    "chain": [
+      {
+        "language": "en",
+        "form": "blend",
+        "meaning": "karıştırmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "en",
+        "form": "blender",
+        "meaning": "karıştırıcı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "blender",
+        "meaning": "karıştırıcı mutfak aygıtı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Gıdaları karıştırıp ezen mutfak aygıtı.",
+    "currentMeaning": "Meyve, sebze gibi gıdaları karıştırıp ezmeye yarayan elektrikli mutfak aygıtı.",
+    "story": "Blender, İngilizcede karıştırmak anlamındaki blend eyleminden karıştırıcı anlamıyla türetilmiş bir sözcüktür. Türkçeye alıntı olarak giren ad, 1961'de kıyma makinesi, rende ve mikser gibi mutfak aygıtlarıyla birlikte sayılırken görülür. Bugün gıdaları karıştırıp ezen aygıtı adlandırır.",
+    "firstAttestation": {
+      "source": "Milliyet (gazete)",
+      "period": "1961",
+      "form": "blender"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": "İngilizce blend eylemi de Vikinglerin diline, yani Norscaya dayanır.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "blender maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/blender"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "blender",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "blog",
+    "word": "blog",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "en",
+    "chain": [
+      {
+        "language": "en",
+        "form": "log",
+        "meaning": "gemi güncesi, seyir defteri",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "en",
+        "form": "weblog",
+        "meaning": "ağ üzerinde tutulan günce",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "en",
+        "form": "blog",
+        "meaning": "internette yayımlanan günce",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "blog",
+        "meaning": "internette yayımlanan günce",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "İnternette yayımlanan kişisel günce.",
+    "currentMeaning": "İnternet üzerinde yayımlanan, günlük biçiminde tutulan yazıların bulunduğu site.",
+    "story": "Blogun adı, ağ anlamındaki web ile gemi güncesi anlamına da gelen log sözcüklerinin birleştiği İngilizce weblog sözcüğünden türemiştir. Gemide kaydedilen seyir günceliği anlatan ad, internetteki günceye geçmiştir. Türkçede 2004'te blog açıp yazmak, hatta blog'lamak biçiminde görülür.",
+    "firstAttestation": {
+      "source": "Cumhuriyet (gazete)",
+      "period": "2004",
+      "form": "blog"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "blog maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/blog"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "blog",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "boks",
+    "word": "boks",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "en",
+    "chain": [
+      {
+        "language": "en",
+        "form": "box",
+        "meaning": "dövüşmek, yumruk atmak; boks sporu",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "boks",
+        "meaning": "yumruk vurularak yapılan spor karşılaşması",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Eldivenli iki kişinin yumrukla yaptığı spor.",
+    "currentMeaning": "Özel eldiven takmış iki kişinin birbirine yumruk vurarak yaptığı spor karşılaşması.",
+    "story": "Boksun kaynağı, dövüşmek ve yumruk atmak anlamlarının yanında yumruk sporunu da adlandıran İngilizce box sözcüğüdür. Türkçede 1877'de bir romanda boks, İngilizlerin yumruk müdarebesi diye açıklanarak geçer. Bugün eldiven takmış iki kişinin yumrukla yaptığı spor karşılaşmasını anlatır.",
+    "firstAttestation": {
+      "source": "Paris'te Bir Türk",
+      "period": "1877",
+      "form": "boks"
+    },
+    "relatives": [
+      {
+        "word": "boksör",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": [
+      "TDK Güncel Türkçe Sözlük sözcüğün kökenini Fransızca boxe olarak verir; Nişanyan Sözlük İngilizce box biçimini gösterir."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "boks maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/boks"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "boks",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  }
+]

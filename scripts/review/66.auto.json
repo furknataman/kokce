@@ -1,0 +1,113 @@
+[
+  {
+    "id": "eter",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "eşofman",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "fagot",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "filika",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "fisto",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "gondol",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "ilik",
+    "verdict": "check",
+    "reasons": [
+      "donorLanguage tr kaynakla uyuşmuyor (kaynak: otk)",
+      "firstAttestation.period 1312, kaynaktaki en eski tanıklık 1073 ve o kayıt madde başını içeriyor",
+      "firstAttestation.source \"Ebu Hayyan — Kitabu'l-İdrak\" kaynaktaki eserlerle eşleşmiyor (Kaşgarî, Divan-i Lugati't-Türk, Osman Cemal Kaygılı, Argo Lugatı)",
+      "Nişanyan bağlantısı kaynakla farklı: https://www.nisanyansozluk.com/kelime/ilik2 (beklenen https://www.nisanyansozluk.com/kelime/ilik)"
+    ]
+  },
+  {
+    "id": "iskarpela",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: vec"
+    ]
+  },
+  {
+    "id": "iskele",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "ispanyolet",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "jarse",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "kamuflaj",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "kantar",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "kaolin",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "katamaran",
+    "verdict": "check",
+    "reasons": [
+      "Maddede olup kaynak zincirinde olmayan halka: dra"
+    ]
+  },
+  {
+    "id": "katarakt",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "kiler",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "kobalt",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "kreozot",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: de"
+    ]
+  },
+  {
+    "id": "kuver",
+    "verdict": "ok",
+    "reasons": []
+  }
+]

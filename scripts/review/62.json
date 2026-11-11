@@ -1,0 +1,152 @@
+[
+  {
+    "id": "solo",
+    "verdict": "fix",
+    "objections": [
+      "Story'deki 'Hintavrupa Anadilinde' yazımı TDK'ye aykırıdır; doğrusu 'Hint-Avrupa ana dilinde' olmalıdır.",
+      "İlk cümledeki 'Solonun kökü ... Latince sōlus, yani yalnızdır' yapısı kökün kendisini 'yalnız' diye niteliyormuş gibi okunuyor; 'yalnız anlamına gelen Latince sōlus sözcüğüdür' denmelidir.",
+      "TDK veren dili İtalyanca, Nişanyan Fransızca gösterdiği için kaynaklar ayrıntıda ayrışıyor; yayımdaki uygulamaya göre confidence 'yüksek' değil 'orta' olmalıdır."
+    ]
+  },
+  {
+    "id": "sorun",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "sos",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "soğan",
+    "verdict": "fix",
+    "objections": [
+      "Story'nin ilk cümlesi sözcüğün 'soġun ve soġan biçimlerinin ses değişimiyle' doğduğunu söylüyor; kaynakta böyle bir ses değişimi yok, iki biçim Kaşgarî'deki iki okunuştur.",
+      "funFact relatives alanındaki Moğolca songgin bilgisini tekrarlıyor ve kaynağın Orta Farsça sōχ için söylediği 'muhtemelen aynı kaynaktan gelir' notunu Moğolcaya bağlıyor."
+    ]
+  },
+  {
+    "id": "stres",
+    "verdict": "fix",
+    "objections": [
+      "Kaynak zincirinin başındaki Hint-Avrupa ana dili *streng- 'sıkmak' halkası atlanmış; kaynak zinciri Hint-Avrupa halkasıyla başlayan 59 yayımlanmış maddenin 57'si bu halkayı taşıdığından zincire eklenmeli ve ultimateOrigin 'ine' olmalıdır.",
+      "Story'deki 'ilk kayıtlar 1950'lerin gazetelerine uzanır' ifadesi çoğul konuşuyor; kaynakta 1950'lerden yalnızca 1957 tarihli tek bir gazete kaydı var ve o kayıt sözcüğü tıp terimi olarak kullanıyor."
+    ]
+  },
+  {
+    "id": "sünger",
+    "verdict": "fix",
+    "objections": [
+      "Story'deki 'On beşinci yüzyıl metinlerinde kan silmeye yarayan bir şey olarak anılır' genellemesi yanlış; bunu yalnızca 1468 tarihli cerrahi çevirisi söyler, 1477 tarihli Lugat-i Halimi süngeri deniz kıyısında bulunan bir ot diye anar.",
+      "Story'deki 'spóngos ya da sphóngos' ifadesi standardın istemediği aday biçim listesidir; zincirdeki tek biçim yeterlidir."
+    ]
+  },
+  {
+    "id": "sürpriz",
+    "verdict": "fix",
+    "objections": [
+      "Story'nin ikinci cümlesi 'Çıkan surprise' diye neyden çıktığı belirtilmeden başlıyor; anlatım bozuktur.",
+      "Üçüncü cümledeki 'Türkçede önce baskın anlamı açıklanır' ifadesi belirsiz; kaynaktaki ilk kayıt sözcüğü 'baskın' ya da herkesi hayrete düşürecek olay diye açıklar."
+    ]
+  },
+  {
+    "id": "sürüm",
+    "verdict": "fix",
+    "objections": [
+      "Story'deki 'bilgisayar ürünlerinin beta sürümleri' ayrıntısı kaynakta yok; 1995 kaydı yalnızca bir şirketin ürünlerinin beta sürümlerinden söz eder ve Nişanyan bu anlamı 'teknik bir ürünün piyasaya sürülen versiyonları' diye tanımlar.",
+      "Story revaç anlamını 'eski kullanımında ... anlatıyordu' diye geçmişte bırakıyor; oysa TDK bu anlamı bugünkü ilk anlam olarak verir ve maddenin currentMeaning alanı da onu güncel sayar."
+    ]
+  },
+  {
+    "id": "taban",
+    "verdict": "fix",
+    "objections": [
+      "funFact'teki 'bir zamanlar ayçiçeği olarak da bilinen Heliotropium' iddiası kaynakta yok; Meninski yalnızca deve tabanını Heliotropium diye karşılar, [ay çiçeği] yalnızca Nişanyan'ın açıklamasıdır.",
+      "Story'deki 'ses değişimi açıklanmış değildir' ifadesi kaynağı sertleştiriyor; Nişanyan ses değişimini açıklamanın güç olduğunu söyler."
+    ]
+  },
+  {
+    "id": "tank",
+    "verdict": "fix",
+    "objections": [
+      "Story'deki '1924 tarihli sözlük sözcüğü' dizisinde özneden sonra virgül yok; 'sözlük sözcüğü' tamlama gibi okunuyor, TDK kuralı gereği 'bir sözlük, sözcüğü' yazılmalıdır.",
+      "Story Hintçe su deposundan doğrudan kod adına atlıyor; kaynaktaki İngilizce tank 'su deposu, sarnıç' anlamı, kod adının neden seçildiğini anlatan köprü olarak eksik."
+    ]
+  },
+  {
+    "id": "tebeşir",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "temel",
+    "verdict": "fix",
+    "objections": [
+      "Story'nin son cümlesindeki 'Türkçe sözcüğü Yunancadan alarak' dizisinde özneden sonra virgül yok; 'Türkçe sözcük' tamlaması gibi okunuyor, TDK kuralı gereği 'Türkçe, sözcüğü' yazılmalıdır."
+    ]
+  },
+  {
+    "id": "tempo",
+    "verdict": "fix",
+    "objections": [
+      "Story'deki 'Hintavrupa Anadilinde' yazımı TDK'ye aykırıdır; doğrusu 'Hint-Avrupa ana dilinde' olmalıdır.",
+      "İlk cümle 'Tempo, ... bir kökten Latincedeki tempus ... sözcüğüne uzanır' diyerek yönü karıştırıyor; sözcük tempus'a, tempus da Hint-Avrupa köküne dayanır.",
+      "Son cümledeki 'havaların' tek başına hava durumu gibi okunabiliyor; kaynaktaki 'musıkî havaları' karşılığı 'müzik havalarının' yazılmalıdır."
+    ]
+  },
+  {
+    "id": "tenis",
+    "verdict": "fix",
+    "objections": [
+      "Story'deki 'lawn tennis geçer' ifadesi yanlış; 1898 metnindeki biçim 'lavn tenis'tir, köşeli ayraçtaki lawn tennis Nişanyan'ın açıklamasıdır ve firstAttestation.form da 'lavn tenis' der.",
+      "Son cümlenin ikinci yarısı 'bugün raket oyununu anlatır' öznesiz kalıyor; özne 'lawn tennis' gibi okunuyor."
+    ]
+  },
+  {
+    "id": "tereyağı",
+    "verdict": "fix",
+    "objections": [
+      "Story ve alternatives Nişanyan'ın 'fonolojik açıdan imkânsız' notunu tara sözcüğüne bağlıyor; notta imkânsız bulunan, tereyağı karşılığı olan Farsça kara adının tere'ye dönüşmesidir, tara ise zincirin kabul edilen kaynağıdır.",
+      "Story'deki 'Eski kayıtlarda tere yağ taze yağ diye açıklanır' ifadesi hem çoğul konuşuyor hem biçimi bozuyor; kaynakta bu açıklama yalnızca 1876 tarihli Lehce-i Osmani'de ve 'tere yağı' biçimiyle geçer.",
+      "Sözcük Türkçede kurulmuş bir birleşik olduğundan donorLanguage 'tr' olamaz; yayımdaki Türkçe kurulmuş birleşiklerde (bihaber, dilbaz) olduğu gibi null olmalıdır."
+    ]
+  },
+  {
+    "id": "tişört",
+    "verdict": "fix",
+    "objections": [
+      "Story tee-shirt sözcüğünün yarılarını ters veriyor; ilk yarı tee, ikinci yarı shirt'tür, story ise shirt'e ilk yarı, tee'ye ikinci yarı diyor.",
+      "Story'deki 'Hintavrupa Anadilinde' yazımı TDK'ye aykırıdır; doğrusu 'Hint-Avrupa ana dilinde' olmalıdır.",
+      "Kaynak zincirindeki Germence *skeran 'kesmek' halkası Hint-Avrupa ile Eski İngilizce arasında atlanmış."
+    ]
+  },
+  {
+    "id": "toplum",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "topuk",
+    "verdict": "fix",
+    "objections": [
+      "Story'deki 'Kısalarak top biçimine de dönen sözcük' ifadesi Kaşgarî'nin görüşünü olgu gibi sunuyor; Nişanyan'ın zinciri ters yönde, topığı top sözcüğünden türetir.",
+      "Kaşgarî ile Nişanyan'ın türeme yönündeki ayrılığı alternatives alanına yazılmamış."
+    ]
+  },
+  {
+    "id": "tost",
+    "verdict": "fix",
+    "objections": [
+      "Kaynak zincirinin başındaki Hint-Avrupa ana dili *ters- 'kurumak' ve *tors-éi̯e- 'kurutmak' halkaları atlanmış; kaynak zinciri Hint-Avrupa halkasıyla başlayan 59 yayımlanmış maddenin 57'si bu halkaları taşıdığından zincire eklenmeli ve ultimateOrigin 'ine' olmalıdır."
+    ]
+  },
+  {
+    "id": "trafik",
+    "verdict": "fix",
+    "objections": [
+      "Story'deki 'Türkçe sözcüğü bu anlamıyla aldı' dizisinde özneden sonra virgül yok ve iddia dayanaksız; Türkçedeki ilk kayıt (1932) rıhtımın metre uzunluğuna düşen ortalama trafik miktarından söz eder, yollardaki araç seyrüseferinden değil.",
+      "funFact sözcüğün kendisinin 1243'te kaydedildiğini söylüyor; kaynağa göre o belgede geçen biçimler 'kaçakçı' anlamındaki trafegator ve transfegator'dur."
+    ]
+  }
+]

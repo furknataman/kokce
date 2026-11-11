@@ -1,0 +1,129 @@
+[
+  {
+    "id": "tren",
+    "verdict": "check",
+    "reasons": [
+      "Zincir sırası kaynaktan farklı: madde la › fr › en › fr, kaynak la › fr › fr › en"
+    ]
+  },
+  {
+    "id": "tünel",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "tırnak",
+    "verdict": "check",
+    "reasons": [
+      "donorLanguage tr kaynakla uyuşmuyor (kaynak: otk)"
+    ]
+  },
+  {
+    "id": "ulus",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "un",
+    "verdict": "check",
+    "reasons": [
+      "donorLanguage tr kaynakla uyuşmuyor (kaynak: otk)"
+    ]
+  },
+  {
+    "id": "uskumru",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "uydu",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: tr"
+    ]
+  },
+  {
+    "id": "uzay",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: tr"
+    ]
+  },
+  {
+    "id": "uçak",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: tr"
+    ]
+  },
+  {
+    "id": "vagon",
+    "verdict": "check",
+    "reasons": [
+      "Maddede olup kaynak zincirinde olmayan halka: fr"
+    ]
+  },
+  {
+    "id": "veri",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: tr"
+    ]
+  },
+  {
+    "id": "veteriner",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "vişne",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: cu",
+      "Maddede olup kaynak zincirinde olmayan halka: sla"
+    ]
+  },
+  {
+    "id": "voleybol",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "votka",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "yanıt",
+    "verdict": "check",
+    "reasons": [
+      "donorLanguage tr kaynakla uyuşmuyor (kaynak: otk)"
+    ]
+  },
+  {
+    "id": "yavru",
+    "verdict": "check",
+    "reasons": [
+      "donorLanguage tr kaynakla uyuşmuyor (kaynak: otk)"
+    ]
+  },
+  {
+    "id": "yazılım",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: tr"
+    ]
+  },
+  {
+    "id": "yağmur",
+    "verdict": "check",
+    "reasons": [
+      "donorLanguage tr kaynakla uyuşmuyor (kaynak: otk)"
+    ]
+  },
+  {
+    "id": "yel",
+    "verdict": "ok",
+    "reasons": []
+  }
+]

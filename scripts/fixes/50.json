@@ -70,5 +70,662 @@
     ],
     "confidence": "orta",
     "reviewed": false
+  },
+  {
+    "id": "şoför",
+    "word": "şoför",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "calefacere",
+        "meaning": "ısıtmak, ateşlemek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "chauffeur",
+        "meaning": "buharlı araçlarda ateşçi; motorlu araç sürücüsü",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "şoför",
+        "meaning": "motorlu araç sürücüsü",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Motorlu taşıt süren kişi.",
+    "currentMeaning": "Otomobil, otobüs ve kamyon gibi motorlu taşıtları sürmeyi iş edinmiş kişi.",
+    "story": "Şoförün atası, ısı anlamındaki calor ile yapmak anlamındaki facere sözcüklerinden kurulan Latince calefacere, yani ısıtmak fiilidir. Fransızcada chauffeur önce buharlı gemi ve lokomotiflerde kazanın ateşini yakan kişiyi anlatırdı. Türkçede önce makine mühendisi anlamında kullanılan sözcük, sonra sürücünün adı oldu.",
+    "firstAttestation": {
+      "source": "Ahmed Hamdi — Lugat-i Ecnebiye",
+      "period": "1909",
+      "form": "şoför"
+    },
+    "relatives": [
+      {
+        "word": "şofben",
+        "relation": "akraba"
+      },
+      {
+        "word": "eşofman",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "şoför maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/%C5%9Fof%C3%B6r"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "şoför",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "şofben",
+    "word": "şofben",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "balneum",
+        "meaning": "banyo",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "chauffe-bain",
+        "meaning": "banyo ısıtıcısı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "şofben",
+        "meaning": "suyu ısıtan banyo cihazı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Gazla veya elektrikle su ısıtan cihaz.",
+    "currentMeaning": "Gaz veya elektrikle çalışarak sıcak su sağlayan araç.",
+    "story": "Şofbenin adı Fransızca chauffe-bain bileşiğinden gelir; chauffer ısıtmak, bain ise Latince balneum kökünden doğan banyo demektir. Bileşiğin tam karşılığı banyo ısıtıcısıdır. Türkçede şofben biçimini alan sözcük, bugün gazla ya da elektrikle çalışarak sıcak su sağlayan aleti anlatır.",
+    "firstAttestation": {
+      "source": "Cumhuriyet - gazete",
+      "period": "1930",
+      "form": "şofben"
+    },
+    "relatives": [
+      {
+        "word": "şoför",
+        "relation": "akraba"
+      },
+      {
+        "word": "eşofman",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "şofben maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/%C5%9Fofben"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "şofben",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "çay",
+    "word": "çay",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fa",
+    "ultimateOrigin": "zh",
+    "chain": [
+      {
+        "language": "zh",
+        "form": "ça'",
+        "meaning": "çay bitkisi ve içeceği",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fa",
+        "form": "çāy",
+        "meaning": "çay bitkisi ve ondan yapılan içecek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "çay",
+        "meaning": "çay bitkisi ve ondan yapılan içecek",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Çay bitkisinden demlenen sıcak içecek.",
+    "currentMeaning": "Çay bitkisinin kurutulmuş yapraklarından demlenen, sıcak içilen koyu renkli içecek.",
+    "story": "Çayın adı, Kanton lehçesinde ça' diye söylenen Çince sözcüğe dayanır. Bitki 17. yüzyılda Yakın Doğu'da tanındı; Asya ve Doğu Avrupa dillerinde yaygın olan bu biçim, Türkçeye Farsça çây yoluyla geçmiş olabilir. Batı Avrupa dilleri ise aynı sözcüğün Hollandalı tüccarlar aracılığıyla gelen tê biçimini benimsedi.",
+    "firstAttestation": {
+      "source": "Evliya Çelebi — Seyahatname",
+      "period": "1665",
+      "form": "çāy"
+    },
+    "relatives": [
+      {
+        "word": "çaydanlık",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": [
+      "Nişanyan, sözcüğün Türkçeye doğrudan Portekizlilerden alınmış olabileceğini de belirtir."
+    ],
+    "funFact": "Ada çayı, çay bitkisiyle ilgisi olmayan ve Salvia cinsinden sayılan başka bir bitkiye verilen addır.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "çay maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/%C3%A7ay"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "çay",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "taksi",
+    "word": "taksi",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "tassō",
+        "meaning": "dizmek, tertip etmek, vergi tayin etmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "la",
+        "form": "taxare",
+        "meaning": "vergilendirmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "taxi",
+        "meaning": "ücret sayacı olan kiralık otomobil",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "taksi",
+        "meaning": "ücretle yolcu taşıyan otomobil",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Ücret karşılığı yolcu taşıyan otomobil.",
+    "currentMeaning": "Belirli bir ücret karşılığında yolcu taşıyan, taksimetreli kiralık otomobil.",
+    "story": "Taksinin kökünde, Eski Yunancada dizmek, düzenlemek ve vergi koymak anlamlarını taşıyan tassō fiili durur. Latince taxare ile vergilendirmeye, Fransızca taxe ile ücrete uzanan bu kök, taximètre denen sayaca da ad oldu. Sayaçlı kiralık arabalara verilen voiture à taximètre adı taxi diye kısaldı ve Türkçeye böyle girdi.",
+    "firstAttestation": {
+      "source": "Ali Seydi — Yeni Türkçe Lugat, Resimli",
+      "period": "1929",
+      "form": "taksi"
+    },
+    "relatives": [
+      {
+        "word": "taksimetre",
+        "relation": "akraba"
+      },
+      {
+        "word": "taksici",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "taksi maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/taksi"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "taksi",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "okul",
+    "word": "okul",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "tr",
+    "chain": [
+      {
+        "language": "tr",
+        "form": "oku-",
+        "meaning": "okumak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "okul",
+        "meaning": "eğitim ve öğretimin toplu yapıldığı yer",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Eğitim ve öğretim yapılan kurum.",
+    "currentMeaning": "Her türlü eğitim ve öğretimin toplu olarak yapıldığı yer.",
+    "story": "Okul, Dil Devrimi'nin mektep sözcüğüne karşılık aradığı yıllarda okumak fiilinin kökünden türetildi. Fransızca école sözcüğünden serbest çağrışımla esinlendiği açıktır. 1935'e doğru benimsenen ad, bugün eğitimin toplu biçimde verildiği her yeri anlatır.",
+    "firstAttestation": {
+      "source": "Osmanlıcadan Türkçeye Cep Kılavuzu",
+      "period": "1935",
+      "form": "okul"
+    },
+    "relatives": [
+      {
+        "word": "okumak",
+        "relation": "akraba"
+      },
+      {
+        "word": "anaokulu",
+        "relation": "birleşik"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "okul maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/okul"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "okul",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "süt",
+    "word": "süt",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "otk",
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "süd-",
+        "meaning": "sıvı sızdırmak, damlatmak",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "otk",
+        "form": "sǖt",
+        "meaning": "süt",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "süt",
+        "meaning": "memeli dişilerin salgıladığı beyaz sıvı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Memeli dişilerin salgıladığı besleyici beyaz sıvı.",
+    "currentMeaning": "Kadınların ve memeli dişi hayvanların yavrularını besleyen, besin değeri yüksek beyaz sıvı.",
+    "story": "Sütün kökünde, Eski Türkçe için yeniden kurulan ve sıvı sızdırmak ya da damlatmak anlamına gelen süd- eylemi bulunur. Bu eylemden türeyen süt, memeden damlayan beyaz sıvının adı oldu. Eski Türkçeden bu yana sesi ve anlamı pek değişmeyen sözcük, bulunmaz şey demek olan kuş sütü deyiminde de yaşar.",
+    "firstAttestation": {
+      "source": "Kaşgarî — Divan-i Lugati't-Türk",
+      "period": "1073",
+      "form": "sǖt"
+    },
+    "relatives": [
+      {
+        "word": "sütçü",
+        "relation": "türev"
+      },
+      {
+        "word": "sütlaç",
+        "relation": "birleşik"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "süt maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/s%C3%BCt"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "süt",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "masa",
+    "word": "masa",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "it",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "mēnsa",
+        "meaning": "sofra, masa",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "it",
+        "form": "mensa",
+        "meaning": "sofra, masa",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "masa",
+        "meaning": "ayaklı tabla biçiminde mobilya",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Üstünde yemek yenen veya çalışılan mobilya.",
+    "currentMeaning": "Ayaklar veya bir destek üzerine oturtulmuş tabladan oluşan mobilya.",
+    "story": "Masanın atası, sofra ve masa anlamındaki Latince mensa sözcüğüdür. İtalyanca mensa biçimiyle yaşayan ad Türkçeye ulaştı; Balkan dilleri aracılığıyla da gelmiş olabilir. Sözcük, Osmanlı toplumunda masada yemek yeme âdetinin yaygınlaştığı 19. yüzyılda yerleşti; bugün ayaklar üzerine oturtulmuş tablalı mobilyayı anlatır.",
+    "firstAttestation": {
+      "source": "Seyâhatnâme-i Londra",
+      "period": "1853",
+      "form": "masa"
+    },
+    "relatives": [
+      {
+        "word": "masaüstü",
+        "relation": "birleşik"
+      }
+    ],
+    "alternatives": [
+      "TDK sözcüğü Rumcadan açıklar.",
+      "Nişanyan, Türkçe biçimin Balkan dilleri vasıtasıyla alınmış olabileceğini belirtir."
+    ],
+    "funFact": "İflas masası deyimindeki masa, sofra anlamındaki masadan ayrı bir sözcüktür; kütle anlamındaki Latince massa kökünden gelir.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "masa maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/masa"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "masa",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "fırtına",
+    "word": "fırtına",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "el",
+    "ultimateOrigin": "ine",
+    "chain": [
+      {
+        "language": "ine",
+        "form": "bʰer-",
+        "meaning": "taşımak, getirmek",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "la",
+        "form": "fortuna",
+        "meaning": "kader, kısmet, kaza",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "fortúna",
+        "meaning": "denizde şiddetli hava",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "fırtına",
+        "meaning": "güçlü, yıkıcı rüzgâr",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Şiddetli rüzgâr ve kötü hava olayı.",
+    "currentMeaning": "Genellikle yağmurla birlikte gelen, kuvveti yüksek ve yıkıcı olabilen güçlü rüzgâr.",
+    "story": "Fırtınanın uzak atası, taşımak ve getirmek anlamlı Hint-Avrupa kökü bʰer- idi. Bu kökten türeyen Latince fortuna kader demekti; Yunancada ise denizdeki şiddetli havanın adı oldu. Türkçeye denizci diliyle giren sözcük, zamanla karada esen sert rüzgârı da anlatmaya başladı.",
+    "firstAttestation": {
+      "source": "Piri Reis — Kitab-ı Bahriye",
+      "period": "1521",
+      "form": "furtuna"
+    },
+    "relatives": [
+      {
+        "word": "fortune",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": [
+      "TDK sözcüğü İtalyanca fortunale biçiminden açıklar.",
+      "Nişanyan, Kahane ve Tietze'nin İtalyancadan doğrudan alıntı görüşünü anar; kendisi geç Bizans dönemi Yunanca örneklere dayanarak anlam kaymasının Yunancada oluştuğunu savunur."
+    ],
+    "funFact": "Kader anlamındaki Fransızca ve İngilizce fortune da fırtına ile aynı Latince sözcükten gelir.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "fırtına maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/f%C4%B1rt%C4%B1na"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "fırtına",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "liman",
+    "word": "liman",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "el",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "limḗn",
+        "meaning": "liman",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "limáni",
+        "meaning": "liman, gemi sığınağı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "liman",
+        "meaning": "gemilerin barındığı sığınak",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Gemilerin barındığı ve yük aldığı sığınak.",
+    "currentMeaning": "Gemilerin barınmasına, yük alıp boşaltmasına ve yolcu indirip bindirmesine yarayan sığınak.",
+    "story": "Limanın kökü, Eski Yunancadaki limḗn sözcüğüdür; gemilerin sığındığı yer bu adla anılırdı. Türkçedeki en erken Yunanca alıntılardan biri olan sözcük, 1303 dolaylarında Farsçada da aynı anlamda kullanılıyordu. Bugün doğal ya da yapay her gemi sığınağını anlatır; havalimanı da bu adla kurulmuş bir birleşiktir.",
+    "firstAttestation": {
+      "source": "Codex Cumanicus",
+      "period": "1303",
+      "form": "limen"
+    },
+    "relatives": [
+      {
+        "word": "havalimanı",
+        "relation": "birleşik"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "liman maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/liman"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "liman",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "ekmek",
+    "word": "ekmek",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "otk",
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "üt-",
+        "meaning": "ateşte kızartmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "otk",
+        "form": "etmek",
+        "meaning": "ekmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "ekmek",
+        "meaning": "unla yapılan temel yiyecek",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Unla yapılan ve fırında pişen temel yiyecek.",
+    "currentMeaning": "Tahıl unundan yapılan hamurun fırında, sacda veya tandırda pişirilmesiyle elde edilen yiyecek.",
+    "story": "Ekmeğin kökü, ateşte kızartmayı anlatan Eski Türkçe üt- eylemi olabilir. Bu kökten türeyen ötmek ya da etmek, tahılın ateşte pişen ürününü adlandırıyordu. Sözcük sonraki yüzyıllarda etmek biçiminde sürdü, ardından ekmeğe dönüştü; bu ses değişiminin nedeni belli değildir.",
+    "firstAttestation": {
+      "source": "Türkische Manichäica aus Chotscho 1-3",
+      "period": "900 öncesi",
+      "form": "ötmek"
+    },
+    "relatives": [
+      {
+        "word": "ekmekçi",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": [
+      "Nişanyan Sözlük, ekmeğin Eski Türkçe üt- fiilinden türediğini kesin değil, muhtemel olarak verir."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "ekmek maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/ekmek"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "ekmek",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
   }
 ]

@@ -28,5 +28,83 @@
     "id": "fiyasko",
     "verdict": "ok",
     "reasons": []
+  },
+  {
+    "id": "şoför",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "şofben",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "çay",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "ekmek",
+    "verdict": "check",
+    "reasons": [
+      "donorLanguage otk zincirde var ama en yakın dil değil (kaynak: tr)",
+      "Kaynak zincirinde olup maddede olmayan halka: tr",
+      "firstAttestation.period 1073, kaynaktaki en eski tanıklık 900 ve o kayıt madde başını içeriyor"
+    ]
+  },
+  {
+    "id": "otobüs",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "taksi",
+    "verdict": "check",
+    "reasons": [
+      "firstAttestation.period 1929, kaynaktaki en eski tanıklık 1924 ve o kayıt madde başını içeriyor"
+    ]
+  },
+  {
+    "id": "okul",
+    "verdict": "check",
+    "reasons": [
+      "Maddede olup kaynak zincirinde olmayan halka: tr-new"
+    ]
+  },
+  {
+    "id": "süt",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "masa",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "yoğurt",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "fırtına",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "anahtar",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "kiraz",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "liman",
+    "verdict": "ok",
+    "reasons": []
   }
 ]

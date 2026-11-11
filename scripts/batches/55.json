@@ -1,0 +1,1230 @@
+[
+  {
+    "id": "fide",
+    "word": "fide",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "el",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "phytòn",
+        "meaning": "bitki",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "fitón",
+        "meaning": "bitki, özellikle yeni tohumdan çıkan taze bitki",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "fitiá",
+        "meaning": "bitkiler",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "fide",
+        "meaning": "tohumdan çıkan körpe bitki",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Dikilmek üzere yetiştirilen körpe bitki.",
+    "currentMeaning": "Tohumdan yetiştirilip başka yerlere dikilmek için hazırlanan sebze veya körpe çiçek.",
+    "story": "Fidenin adı, Eski Yunancadaki phytòn sözcüğünden türeyen ve yeni tohumdan çıkan taze bitkiyi anlatan fitón'a dayanır. Bu sözcüğün bitkiler anlamındaki fitiá biçimi Türkçeye alıntılandı. Türkçede ad, tohumdan yetiştirilip başka yere dikilmek üzere hazırlanan körpe sebze ve çiçekleri anlatır.",
+    "firstAttestation": {
+      "source": "Ahmed Vefik Paşa — Lehce-i Osmani",
+      "period": "1876",
+      "form": "fide"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "fide maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/fide"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "fide",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "fiş",
+    "word": "fiş",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "figere",
+        "meaning": "iliştirmek, tutturmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "ficher",
+        "meaning": "iliştirmek, tutturmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "fiche",
+        "meaning": "etiket, pusula; elektrik bağlantısı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "fiş",
+        "meaning": "prize takılan elektrik ucu",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Prize takılarak elektrik alınan uç.",
+    "currentMeaning": "Prizden elektrik akımı almaya yarayan araç.",
+    "story": "Fişin kökeninde Latince figere vardır; Fransızcada bu kökten türeyen ficher, bir şeyi iliştirmek, tutturmak demekti. Ondan doğan fiche etiket ve pusula anlamı taşıdı, elektrik bağlantısını da adlandırdı. Türkçeye bu biçimle giren fiş, aslında iliştirilen şeydir.",
+    "firstAttestation": {
+      "source": "Vakit - gazete",
+      "period": "1929",
+      "form": "fiş"
+    },
+    "relatives": [
+      {
+        "word": "fişlemek",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "fiş maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/fi%C5%9F"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "fiş",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "flamingo",
+    "word": "flamingo",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "pt",
+    "chain": [
+      {
+        "language": "pt",
+        "form": "flama",
+        "meaning": "alev",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "pt",
+        "form": "flamengo",
+        "meaning": "ateş kuşu, flamingo",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "en",
+        "form": "flamingo",
+        "meaning": "bir tür su kuşu",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "flamingo",
+        "meaning": "pembe tüylü uzun bacaklı su kuşu",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Tüyleri pembe, uzun bacaklı bir su kuşu.",
+    "currentMeaning": "Tüyleri beyaz veya pembe, kanat uçları kara olan, leyleksilerden bir kuş türü.",
+    "story": "Flamingonun adı, Portekizcede alev demek olan flama sözcüğüne dayanır. Ondan türeyen flamengo, ateş kuşu anlamıyla bu su kuşunu adlandırdı ve ad İngilizceye flamingo olarak geçti. Türkçe de sözcüğü İngilizceden aldı ve bugün pembe tüylü, uzun bacaklı bu su kuşunu böyle adlandırır.",
+    "firstAttestation": {
+      "source": "Ulus - gazete",
+      "period": "1936",
+      "form": "flamingolar"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "flamingo maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/flamingo"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "flamingo",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "format",
+    "word": "format",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "fr",
+    "chain": [
+      {
+        "language": "fr",
+        "form": "format",
+        "meaning": "matbaacılıkta forma",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "en",
+        "form": "format",
+        "meaning": "matbaacılıkta basım birimi; bilgisayarda verilerin düzenleniş biçimi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "format",
+        "meaning": "biçim; bilgisayarda diski temizleme işlemi",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Bir şeyin boyut ve düzen biçimi.",
+    "currentMeaning": "Film veya fotoğrafta boyutları, bilgisayarda ise verilerin düzenleniş biçimini anlatan terim.",
+    "story": "Format, Fransızcada matbaacılıkta forma anlamıyla kullanılan bir sözcüktü. İngilizcede hem katlanmış bir tabaka kâğıttan elde edilen basım birimini hem de bilgisayarda verilerin düzenleniş biçimini karşıladı. Türkçede format hem film ve fotoğraf boyutunu hem de bilgisayarda disk temizlemeyi anlatır.",
+    "firstAttestation": {
+      "source": "TDK — Türkçe Sözlük, 9. Baskı",
+      "period": "1998",
+      "form": "format"
+    },
+    "relatives": [
+      {
+        "word": "formatlamak",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "format maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/format"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "format",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "futbol",
+    "word": "futbol",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "en",
+    "chain": [
+      {
+        "language": "en",
+        "form": "foot",
+        "meaning": "ayak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "en",
+        "form": "football",
+        "meaning": "ayaktopu",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "futbol",
+        "meaning": "iki takımın ayakla oynadığı top oyunu",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Ayakla oynanan, kaleli takım oyunu.",
+    "currentMeaning": "On birer kişilik iki takımın topu ayakla karşı kaleye sokmaya çalıştığı oyun.",
+    "story": "Futbolun adı, İngilizcede ayak anlamındaki foot ile top anlamındaki ball sözcüklerinin birleşmesinden doğan football'dan gelir. Ayaktopu demek olan ad, topun ayakla oynandığı oyuna verildi. Türkçeye geçen sözcük ilk tanıklıkta fudbol biçiminde görülür.",
+    "firstAttestation": {
+      "source": "Sabah - gazete",
+      "period": "1897",
+      "form": "fudbol"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "futbol maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/futbol"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "futbol",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "gar",
+    "word": "gar",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "gem",
+    "chain": [
+      {
+        "language": "gem",
+        "form": "waran",
+        "meaning": "bakmak, gözetmek, korumak",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "fro",
+        "form": "garer",
+        "meaning": "korumak, muhafaza etmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "gare",
+        "meaning": "büyük demiryolu durağı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "gar",
+        "meaning": "büyük tren istasyonu",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Büyük tren istasyonu.",
+    "currentMeaning": "Demir yolu yolcularının gereksinimlerinin geniş ölçüde karşılandığı büyük tren istasyonu.",
+    "story": "Garın kökeni, Germencede bakmak, gözetmek ve korumak anlamındaki bir fiile uzanır. Eski Fransızcada korumak demek olan garer bu fiilden türedi, ondan da büyük demiryolu durağını anlatan gare çıktı. Türkçeye bu anlamıyla geçen gar, bugün büyük tren istasyonunun adıdır.",
+    "firstAttestation": {
+      "source": "Mustafa Sait Bey — Avrupa Seyahatnamesi",
+      "period": "1898",
+      "form": "gardan"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": "İngilizce aware ve wary sözcükleri de aynı Hint-Avrupa kökünden gelir.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "gar maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/gar"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "gar",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "garson",
+    "word": "garson",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "ine",
+    "chain": [
+      {
+        "language": "ine",
+        "form": "werǵ-",
+        "meaning": "çalışmak, işlemek",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "gem",
+        "form": "werkjōn",
+        "meaning": "işçi, hizmetkâr",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "fr",
+        "form": "garçon",
+        "meaning": "oğlan, erkek çocuk; hizmetçi, uşak, çırak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "garson",
+        "meaning": "lokantada müşteriye hizmet eden kimse",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Lokanta gibi yerlerde müşteriye hizmet eden kimse.",
+    "currentMeaning": "Lokanta, pastane, kahvehane gibi yerlerde müşterilere hizmet eden kimse.",
+    "story": "Garsonun kökünde, Hint-Avrupa dilinin çalışmak anlamındaki kökünden türeyen, işçi ve hizmetkâr demek olan Germence werkjōn bulunur. Fransızcadaki garçon hem oğlan ve erkek çocuğu hem de hizmetçiyi, uşağı, çırağı anlatıyordu. Türkçeye giren garson, bu hizmet eden kişi anlamını korudu.",
+    "firstAttestation": {
+      "source": "Ahmed Mithat — Paris'te Bir Türk",
+      "period": "1877",
+      "form": "garsondan"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "garson maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/garson"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "garson",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "golf",
+    "word": "golf",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "gem",
+    "chain": [
+      {
+        "language": "gem",
+        "form": "kulbōn",
+        "meaning": "sopa",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "nl",
+        "form": "colf",
+        "meaning": "sopa",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "en",
+        "form": "golf",
+        "meaning": "sopa ve topla oynanan bir oyun",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "golf",
+        "meaning": "topu sopalarla deliğe sokma oyunu",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Küçük topun sopayla deliğe sokulduğu açık hava oyunu.",
+    "currentMeaning": "Geniş bir çimenlik alanda küçük topu özel sopalarla belli bir deliğe sokma oyunu.",
+    "story": "Golfun adı, Felemenkçede sopa anlamına gelen colf sözcüğüne dayanır. Sopayla oynanan oyunun adı İngilizceye golf olarak geçti; İngilizcedeki oyun adı ilk kez 1457'de İskoçya'da kaydedilmiştir. Türkçede golf, çimenli geniş alanda küçük topu sopalarla deliğe sokma oyunudur.",
+    "firstAttestation": {
+      "source": "Nevsal-i Afiyet: Salname-i Tıbbi",
+      "period": "1898",
+      "form": "golf"
+    },
+    "relatives": [
+      {
+        "word": "Kolben",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": [
+      "TDK sözcüğün Türkçeye Fransızcadan geldiğini kaydeder; Nişanyan Sözlük zincirde İngilizceyi gösterir."
+    ],
+    "funFact": "Almancadaki Kolben, yani sopa ve tüfek kundağı, golfla eş kökenlidir.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "golf maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/golf"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "golf",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "göbek",
+    "word": "göbek",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "köbek",
+        "meaning": "göbek, mecazen merkez",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "göbek",
+        "meaning": "karnın ortasındaki çukurluk",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Karnın ortasındaki çukurluk.",
+    "currentMeaning": "Göbek bağının düşmesinden sonra karnın ortasında kalan çukurluk.",
+    "story": "Göbek, ilk tanıklıklarda köbek biçiminde geçen ve karnın ortasındaki çukuru anlatan bir Türkçe sözcüktür. Mecazen merkez anlamına da gelen bu ad, ilk ses değişince göbek oldu. Diğer Türk dillerinde kindik ya da kindük denirken Oğuzca ve türevlerinde göbek kullanılır.",
+    "firstAttestation": {
+      "source": "İbni Mühenna — Lugat",
+      "period": "1300",
+      "form": "köbek"
+    },
+    "relatives": [
+      {
+        "word": "kindik",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "göbek maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/g%C3%B6bek"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "göbek",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "gök",
+    "word": "gök",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "kȫk",
+        "meaning": "gökyüzü, mavi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "gök",
+        "meaning": "gökyüzü, uzay",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Yeryüzünün üstündeki sonsuz boşluk, gökyüzü.",
+    "currentMeaning": "Yeryüzünü çevreleyen ve uzaya açılan sonsuz boşluk.",
+    "story": "Eski Türkçede kȫk sözcüğü hem gökyüzünü hem de mavi rengi anlatıyordu. Üstte mavi gök, altta kara yer yaratıldığı biçimindeki eski anlatımda renk ile yükseklik aynı sözcükte buluşur. Ses değişimiyle gök olan sözcük bugün uzayı da kapsayan gökyüzünü adlandırır.",
+    "firstAttestation": {
+      "source": "Orhun Yazıtları",
+      "period": "735",
+      "form": "kök"
+    },
+    "relatives": [
+      {
+        "word": "gökçe",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": null,
+    "funFact": "Gökçe sözcüğü edebî kaynaklarda mavi demekken yer adlarında daima yeşil anlamına gelir; Gökçeovacık ve Gökçedere bunun örnekleridir.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "gök maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/g%C3%B6k"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "gök",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "gönül",
+    "word": "gönül",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "köŋül",
+        "meaning": "göğüs, mecazen yürek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "gönül",
+        "meaning": "duyguların ve isteğin kaynağı olan yürek",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Duyguların ve isteklerin kaynağı sayılan yürek.",
+    "currentMeaning": "Sevgi, istek, düşünce gibi duyguların kaynağı sayılan iç dünya, yürek.",
+    "story": "Gönül, Eski Türkçede köŋül biçimiyle göğüs anlamındaydı ve mecazen yüreği de anlatıyordu. Sözcük kavrayışı da kapsadı; akıllı bir adama köŋüllüg er denirdi. Ses değişimiyle gönüle dönüşen ad, bugün sevginin, isteğin ve anmanın kaynağı olan iç dünyayı anlatır.",
+    "firstAttestation": {
+      "source": "Orhun Yazıtları",
+      "period": "735",
+      "form": "köŋülde"
+    },
+    "relatives": [
+      {
+        "word": "gönüllü",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "gönül maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/g%C3%B6n%C3%BCl"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "gönül",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "gözlem",
+    "word": "gözlem",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "tr",
+    "chain": [
+      {
+        "language": "tr",
+        "form": "göz",
+        "meaning": "görme organı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "gözlem",
+        "meaning": "dikkatli ve planlı inceleme",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Bir şeyi bilmek için dikkatle ve planlı biçimde izleme.",
+    "currentMeaning": "Bir nesnenin veya olayın niteliklerini öğrenmek için dikkatle ve planlı biçimde incelenmesi.",
+    "story": "Gözlem, Türkçede göz sözcüğünden türetilmiş bir terimdir. Müşahede ile Observation karşılığı olarak kullanılan bu söz, bakmanın salt görmekten öte, bilinçli ve düzenli bir inceleme olduğunu anlatır. Bugün bir nesnenin, olayın veya gerçeğin niteliklerini öğrenmek için yapılan dikkatli izlemeyi adlandırır.",
+    "firstAttestation": {
+      "source": "TDK — Felsefe ve Gramer Terimleri",
+      "period": "1942",
+      "form": "gözlem"
+    },
+    "relatives": [
+      {
+        "word": "göz",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "gözlem maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/g%C3%B6zlem"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "gözlem",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "göğüs",
+    "word": "göğüs",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "kögüŕ",
+        "meaning": "göğüs",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "otk",
+        "form": "kögüz",
+        "meaning": "ses ve nefes aygıtı, göğüs",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "göğüs",
+        "meaning": "boyunla karın arasındaki bölüm",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Boyunla karın arasındaki gövde bölümü.",
+    "currentMeaning": "Boyunla karın arasında kalp ve akciğerleri içine alan gövde bölümü.",
+    "story": "Göğüs, Eski Türkçedeki kögüz sözcüğüne dayanır; Ana Türkçe için kögüŕ biçimi yeniden kurulur. Eski Türkçede kögüz, ses ve nefesin çıktığı yeri, yani göğsü anlatıyordu. Ses değişimiyle göğüs olan sözcük bugün kalbi ve akciğerleri içine alan gövde bölümünün adıdır.",
+    "firstAttestation": {
+      "source": "Türkische Manichäica aus Chotscho 1-3",
+      "period": "900 öncesi",
+      "form": "kögüzi"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "göğüs maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/g%C3%B6%C4%9F%C3%BCs"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "göğüs",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "gümrük",
+    "word": "gümrük",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "el",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "mercari",
+        "meaning": "alışveriş etmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "la",
+        "form": "commercium",
+        "meaning": "ticaret",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "kommérki(on)",
+        "meaning": "ticaret; Bizans'ta ticareti denetleyen memur; ticaretten alınan vergi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "gümrük",
+        "meaning": "giren ve çıkan maldan alınan vergi",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Sınırdan geçen maldan alınan vergi.",
+    "currentMeaning": "Bir ülkeye giren veya ülkeden çıkan mal ve eşya üzerinden alınan vergi.",
+    "story": "Gümrüğün kökü, Latincede alışveriş etmek demek olan mercari fiilinden türeyen commercium, yani ticaret sözcüğüdür. Orta Yunancada kommérki(on) biçimine giren ad, Bizans'ta ticareti denetleyen memuru ve ticaretten alınan vergiyi de anlatıyordu. Türkçede gümrük, ülkeye giren veya çıkan mal üzerinden alınan vergidir.",
+    "firstAttestation": {
+      "source": "Osmanlı Kanunnameleri",
+      "period": "1482",
+      "form": "gümrügi"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "gümrük maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/g%C3%BCmr%C3%BCk"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "gümrük",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "güneş",
+    "word": "güneş",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "kün",
+        "meaning": "gün",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "otk",
+        "form": "küneş",
+        "meaning": "güneş",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "güneş",
+        "meaning": "Güneş'in yaydığı ısı ve ışık",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Dünya'ya ısı ve ışık veren gök cismi.",
+    "currentMeaning": "Güneş sisteminin merkezindeki yıldızın yaydığı ısı ve ışık.",
+    "story": "Güneşin dayandığı kök, Ana Türkçe için yeniden kurulan kün, yani gündür. Bu kökten türeyen künel biçiminin ardından Orta Türkçede küneş görülür; ilk ses yumuşayınca sözcük güneş oldu. Bugün Dünya'nın da içinde yer aldığı sistemin merkezinden yayılan ısı ve ışığı adlandırır.",
+    "firstAttestation": {
+      "source": "İbni Mühenna — Lugat",
+      "period": "1300",
+      "form": "küneş"
+    },
+    "relatives": [
+      {
+        "word": "gün",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "güneş maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/g%C3%BCne%C5%9F"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "güneş",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "güverte",
+    "word": "güverte",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "vec",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "cooperire",
+        "meaning": "kapamak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "vec",
+        "form": "covèrta",
+        "meaning": "kapak, gemilerde ambar üstü tabanı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "güverte",
+        "meaning": "gemide ambar ve kamaraların üstündeki zemin",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Geminin ambar ve kamaraları üstünde uzanan zemin.",
+    "currentMeaning": "Gemide ambarın ve kamaraların üstünü kaplayan, açıkta kalan zemin.",
+    "story": "Güvertenin kökü, Latincede kapamak anlamındaki cooperire fiilidir. Bunun yerini tutan covèrta kapak anlamı taşıdı ve gemilerde ambar üstü tabanını da adlandırdı. Bu denizcilik terimi Türkçeye geçerek gemide ambar ile kamaraların üstündeki zeminin adı oldu.",
+    "firstAttestation": {
+      "source": "Evliya Çelebi — Seyahatname",
+      "period": "1665",
+      "form": "güverte"
+    },
+    "relatives": [
+      {
+        "word": "coperta",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": [
+      "TDK sözcüğü İtalyanca coverta biçiminden açıklar; Nişanyan Sözlük Venedikçe covèrta biçimini gösterir."
+    ],
+    "funFact": "Güverte, Fransızca couvert ve İngilizce cover ile aynı Latince sözcükten gelir.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "güverte maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/g%C3%BCverte"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "güverte",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "hamster",
+    "word": "hamster",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "sla",
+    "chain": [
+      {
+        "language": "sla",
+        "form": "hamstra",
+        "meaning": "bir tür buğday haşeresi, kımıl",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "de",
+        "form": "Hamster",
+        "meaning": "bir tür buğday haşeresi, kımıl",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "en",
+        "form": "hamster",
+        "meaning": "bir tür küçük kemirgen",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "hamster",
+        "meaning": "bir tür küçük kemirgen",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Küçük, tombul, kısa kuyruklu bir kemirgen.",
+    "currentMeaning": "Evlerde beslenen ve deneylerde kullanılan, küçük bir kemirgen türü.",
+    "story": "Hamsterin kökünde, Slavcada buğday kımılı denen zararlı böceği adlandıran hamstra bulunur. Sözcük Almancadan İngilizceye hamster olarak geçti ve orada küçük bir kemirgenin adı oldu. Türkçe de hayvanın adını İngilizceden aldı; bugün evlerde beslenen küçük kemirgene bu ad verilir.",
+    "firstAttestation": {
+      "source": "Meydan-Larousse",
+      "period": "1969",
+      "form": "Hamster"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": "Türkiye'de hamsterin ev hayvanı olarak satışı 1990 dolayında başlamıştır; öncesinde yalnızca laboratuvar deney hayvanı olarak tanınıyordu.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "hamster maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/hamster"
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "hentbol",
+    "word": "hentbol",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "en",
+    "chain": [
+      {
+        "language": "en",
+        "form": "hand",
+        "meaning": "el",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "en",
+        "form": "handball",
+        "meaning": "el topu",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "hentbol",
+        "meaning": "topun elle oynandığı takım oyunu",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Topun elle oynandığı takım oyunu.",
+    "currentMeaning": "Yedişer kişilik iki takımın topu elle karşı kaleye atmaya çalıştığı oyun.",
+    "story": "Hentbolun adı, İngilizcede el anlamındaki hand ile top anlamındaki ball sözcüklerinin birleşmesinden doğan handball sözcüğüne dayanır. El topu demek olan ad, topun elle oynandığı oyuna verildi. Türkçeye hentbol olarak giren sözcük, yedişer kişilik iki takımın oynadığı bu oyunu anlatır.",
+    "firstAttestation": {
+      "source": "Cumhuriyet - gazete",
+      "period": "1930",
+      "form": "hentbol"
+    },
+    "relatives": [
+      {
+        "word": "futbol",
+        "relation": "akraba"
+      },
+      {
+        "word": "basketbol",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "hentbol maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/hentbol"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "hentbol",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "hokey",
+    "word": "hokey",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "fro",
+    "chain": [
+      {
+        "language": "fro",
+        "form": "hoc",
+        "meaning": "çengel",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fro",
+        "form": "hoquet",
+        "meaning": "ucu kıvrık çomak, bu çomaklarla oynanan top oyunu",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "en",
+        "form": "hockey",
+        "meaning": "ucu kıvrık çomaklarla oynanan bir top oyunu",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "hokey",
+        "meaning": "kıvrık uçlu çomaklarla oynanan top oyunu",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Kıvrık uçlu çomaklarla oynanan takım oyunu.",
+    "currentMeaning": "Ucu kıvrık çomaklarla topun veya diskin karşı kaleye sokulduğu takım oyunu.",
+    "story": "Hokeyin kökünde Eski Fransızcada çengel demek olan hoc bulunur. Bundan türeyen hoquet, ucu kıvrık çomağı ve onunla oynanan top oyununu adlandırdı. İngilizceye hockey olarak giren ad Türkçeye de geçti; bugün kıvrık uçlu çomaklarla oynanan top oyunu hokeydir.",
+    "firstAttestation": {
+      "source": "Mehmed Bahaeddin [Toven] — Yeni Türkçe Lugat",
+      "period": "1924",
+      "form": "hokey"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": "Hokeyin adı, İngilizce hook ve çengel demek olan Almanca Haken ile aynı kökten gelir.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "hokey maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/hokey"
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "iletişim",
+    "word": "iletişim",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "tr",
+    "chain": [
+      {
+        "language": "tr",
+        "form": "ilet-",
+        "meaning": "iletmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr-new",
+        "form": "iletiş-",
+        "meaning": "karşılıklı iletmek",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "tr",
+        "form": "iletişim",
+        "meaning": "duygu, düşünce ve bilgilerin başkalarına aktarılması",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Duygu ve düşüncelerin başkalarına aktarılması.",
+    "currentMeaning": "Duygu, düşünce veya bilgilerin her türlü yolla başkalarına aktarılması.",
+    "story": "İletişim, iletmek eylemine dayanan bir Dil Devrimi türetmesidir. Karşılıklı iletmek anlamındaki iletiş- biçimi yalnızca kuramsal bir basamaktır, çünkü iletişmek diye bir fiil kullanılmamıştır. 1970 dolayında önerilen sözcüklerden biri olan iletişim, bugün insanlar arasında bilginin ve duygunun aktarılmasını anlatır.",
+    "firstAttestation": {
+      "source": "Cumhuriyet - gazete",
+      "period": "1971",
+      "form": "iletişim"
+    },
+    "relatives": [
+      {
+        "word": "iletmek",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "iletişim maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/ileti%C5%9Fim"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "iletişim",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  }
+]

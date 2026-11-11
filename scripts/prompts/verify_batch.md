@@ -1,4 +1,4 @@
-# Köken — Bağımsız Doğrulama Prompt'u (v1)
+# Köken — Bağımsız Doğrulama Prompt'u (v2)
 
 Sen Türkçe etimoloji alanında bağımsız bir denetçisin. Başka bir model
 tarafından üretilmiş kelime maddelerini inceleyeceksin. Görevin üretilenleri
@@ -32,6 +32,21 @@ düşer.
    karakteri aşıyor mu? Anlatım reklam diline kayıyor mu?
 6. **Şema.** `id` ↔ `word` uyumu (`İ`→`i`, `I`→`ı`, boşluk → `-`), izinli
    değerler, boş string, uydurma dil kodu, eksik/fazla alan.
+
+## Yayımdaki içeriğin standardı
+
+Maddeler yayımdaki içerikten ayırt edilemeyecek. Ölçüden belirgin sapma `fix`
+sebebidir: `story` 3 cümle (en çok 4), 250-320 karakter, doğrudan kökenle açılır,
+tek anlam yolculuğu anlatır; belge, sözlük, yazar ya da kayıt yılı anlatımı
+("1924 tarihli bir sözlükte", "ilk kaydında", "Kaşgarî kaydeder") içermez;
+kaynakta dayanağı olmayan olgu ya da çıkarım içermez. `currentMeaning` tek cümle;
+`funFact` yalnızca şaşırtıcı ve somut bilgi için; `chain[].form` tek biçim, son
+halka `tr`; öz Türkçe maddede `donorLanguage` `null`; `relatives` içindeki
+türev/birleşik TDK'de madde başı olan sözcüklerdir. Ayrıntı ve örnekler:
+`prompts/generate_batch.md` içindeki aynı adlı bölüm.
+
+Köken iddialarını ham kaynaktan doğrula: `scripts/sources/<kelime>.json`.
+`crosscheck.py` notları verildiyse kesin hüküm değil, ipucudur.
 
 ## Karar
 

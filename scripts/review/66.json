@@ -1,0 +1,121 @@
+[
+  {
+    "id": "eter",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "eşofman",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "fagot",
+    "verdict": "fix",
+    "objections": [
+      "chain[1].meaning yalnızca 'demet' anlamını veriyor; kaynakta İtalyanca fagotto ikinci anlam olarak ('a.a.') nefesli çalgıyı da taşır.",
+      "story 'Fransızca fagot ise aynı adı nefesli bir çalgı için kullandı' diyerek çalgı anlamını Fransızcada doğmuş gibi gösteriyor."
+    ]
+  },
+  {
+    "id": "filika",
+    "verdict": "fix",
+    "objections": [
+      "donorLanguage 'grc' verilmiş; Türkçe 17. yüzyılda Eski Yunancadan doğrudan alıntı yapmaz, Nişanyan Rumca veya İtalyanca yolunu, TDK İtalyanca feluca'yı gösterir ve ilk tanıklıktaki feluka biçimi de İtalyancaya uyar.",
+      "chain[1].meaning 'ardından çekmek, sürüklemek' fiilin anlamıdır; kaynakta ephólkion 'a.a.' ile tekne adı olarak verilir.",
+      "story 'hangi dil yoluyla ulaştığı belirsizdir' derken donorLanguage Eski Yunancadan doğrudan alıntıyı kesin gösteriyor.",
+      "Düzeltmede İtalyanca feluca halkası TDK'nin köken kaydına ve Nişanyan'ın İtalyanca yolu notuna dayanarak zincire konmuştur; Nişanyan zincirinde feluca eş kökenli geçtiği ve ephólkion ile feluca arasındaki doğrudan geçişi iki kaynak da açıkça söylemediği için bu tercih alternatives'te kayıtlıdır."
+    ]
+  },
+  {
+    "id": "fisto",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "gondol",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "ilik",
+    "verdict": "fix",
+    "objections": [
+      "donorLanguage 'tr' verilmiş, oysa ilkik/ilik biçimi Orta Türkçede türemiştir ve zincirde Türkçeye veren halka otk olduğundan değer 'otk' olmalı."
+    ]
+  },
+  {
+    "id": "iskarpela",
+    "verdict": "fix",
+    "objections": [
+      "chain[1].meaning ve chain[2].meaning 'yontmak' yazılmış; scalpellum ve scalpello ad olup kaynakta 'a.a.' ile 'ağaç yontma bıçağı, kalemtıraş' anlamında verilir."
+    ]
+  },
+  {
+    "id": "iskele",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "ispanyolet",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "jarse",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'Jersey adasından' yazımı yanlış; yer adında tür bildiren sözcük de büyük harfle başlar ve ek kesmeyle ayrılır: 'Jersey Adası'ndan'."
+    ]
+  },
+  {
+    "id": "kamuflaj",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "kantar",
+    "verdict": "fix",
+    "objections": [
+      "chain[0].meaning 'yüz' centenarium için yanlış; kaynaktaki 'a.a.' bir sonraki halkanın anlamını, yani yüz librelik tartı birimini gösterir.",
+      "story centum sözcüğünü kök olarak anıyor, ama chain'de kaynakta bulunan Latince centum halkası yok."
+    ]
+  },
+  {
+    "id": "kaolin",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "katamaran",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "katarakt",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "kiler",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "kobalt",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "kreozot",
+    "verdict": "fix",
+    "objections": [
+      "Kaynak zincirindeki Almanca Kreosot halkası atlanmış; sözcük Fransızcaya Almancadan geçmiştir ve story bu aşamayı anmıyor."
+    ]
+  },
+  {
+    "id": "kuver",
+    "verdict": "ok",
+    "objections": []
+  }
+]

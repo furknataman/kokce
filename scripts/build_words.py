@@ -31,7 +31,7 @@ import sys
 
 from normalize_translit import normalize_item
 from validate_words import (
-    LANGUAGES, RARITY, SCHEMA_VERSION, collect_languages, nfc, slugify_id,
+    LANGUAGES, MAX_BYTES, RARITY, SCHEMA_VERSION, collect_languages, nfc, slugify_id,
     validate_words_file,
 )
 
@@ -364,9 +364,19 @@ def main(argv=None):
     out_dir = os.path.dirname(os.path.abspath(args.out))
     if out_dir:
         os.makedirs(out_dir, exist_ok=True)
+    # ponytail: sıkışık yazım + satır başına bir kelime. Uygulama uzak katalogda
+    # 2 MB üstünü reddeder (WordRepository.maximumBytes); satırlar diff'i okunur tutar.
+    compact = lambda value: json.dumps(value, ensure_ascii=False, separators=(",", ":"))
+    head = ",".join("%s:%s" % (compact(k), compact(v))
+                    for k, v in document.items() if k != "words")
+    text = "{%s,\"words\":[\n%s\n]}\n" % (head, ",\n".join(compact(w) for w in words))
+    size = len(text.encode("utf-8"))
+    if size > MAX_BYTES:
+        raise SystemExit("words.json %d bayt; uygulama sınırı %d bayt. Dosya yazılmadı."
+                         % (size, MAX_BYTES))
     with open(args.out, "w", encoding="utf-8") as handle:
-        json.dump(document, handle, ensure_ascii=False, indent=2, sort_keys=False)
-        handle.write("\n")
+        handle.write(text)
+    print("boyut: %d bayt (sınır %d, kalan %d)" % (size, MAX_BYTES, MAX_BYTES - size))
 
     print("Parti dosyası: %d · madde: %d" % (len(batch_paths), len(items)))
     print("ok: %d · fix: %d · drop: %d · otomatik: %d · kararsız: %d · "

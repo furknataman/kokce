@@ -1,0 +1,115 @@
+[
+  {
+    "id": "boyun",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "boyut",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: tr"
+    ]
+  },
+  {
+    "id": "boğaz",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "burun",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "buğday",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "böbrek",
+    "verdict": "check",
+    "reasons": [
+      "donorLanguage otk zincirde var ama en yakın dil değil (kaynak: tr)",
+      "Kaynak zincirinde olup maddede olmayan halka: tr"
+    ]
+  },
+  {
+    "id": "büro",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "cacık",
+    "verdict": "check",
+    "reasons": [
+      "formationType tartışmalı ama Nişanyan ilişkisinde tartışma kaydı yok; veren dil belirsizse alıntı + alternatives kullanılmalı"
+    ]
+  },
+  {
+    "id": "cips",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "daktilo",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "damak",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "dantel",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "darı",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "demet",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "deney",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: tr"
+    ]
+  },
+  {
+    "id": "deniz",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: trk"
+    ]
+  },
+  {
+    "id": "dirsek",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "diz",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "dizin",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: tr"
+    ]
+  },
+  {
+    "id": "diş",
+    "verdict": "ok",
+    "reasons": []
+  }
+]

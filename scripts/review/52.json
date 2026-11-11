@@ -1,0 +1,148 @@
+[
+  {
+    "id": "bal",
+    "verdict": "fix",
+    "objections": [
+      "alternatives'te 'eşdeğerlik' bitişik yazılmış; TDK yazımı ayrı 'eş değerlik'tir."
+    ]
+  },
+  {
+    "id": "banka",
+    "verdict": "fix",
+    "objections": [
+      "Zincirde Türkçeye veren halka atlanmış: kaynakta banco'dan türeyen ve Türkçe biçime denk düşen İtalyanca banca (sarraf tezgâhı, banka) doğrudan verendir, TDK de banca biçimini verir.",
+      "story sözcüğün kendisinin askeriyede maaş ödeyen görevlinin oturma yerinden türediğini yazıyor; kaynak bu söylentiyi seki anlamlı sözcüğün değil İtalyancadaki para anlamının kaynağı olarak verir.",
+      "story'nin son cümlesi 1838 ve 1876 tanıklıklarını tarih tarih sıralayarak standardın yasakladığı kronolojiye kayıyor."
+    ]
+  },
+  {
+    "id": "bar",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "basketbol",
+    "verdict": "fix",
+    "objections": [
+      "story 1919 kaydının oyunun bir Amerikalı öğretmenin gözetiminde başlatıldığını anlattığını yazıyor; kaynaktaki 'memleketimizde ilk defa' kaydı düşünce cümle oyunun icadını anlatıyormuş gibi okunuyor."
+    ]
+  },
+  {
+    "id": "bellek",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "benzin",
+    "verdict": "fix",
+    "objections": [
+      "story Benzin sözcüğünün Benzoesäure ile 'aynı kökten' ayrıca doğduğunu yazıyor; kaynak ve zincir Benzin'in Benzoesäure'den türetildiğini gösterir."
+    ]
+  },
+  {
+    "id": "biber",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "bilanço",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "bilek",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "bilet",
+    "verdict": "fix",
+    "objections": [
+      "story 19. yüzyıl başındaki bilyeto kaydına tiyatroya giriş kâğıdı anlamını yüklüyor; kaynakta 1802 kaydı kartvizit anlamındadır, tiyatro anlamı ancak 1860 kaydında görülür."
+    ]
+  },
+  {
+    "id": "bilgisayar",
+    "verdict": "fix",
+    "objections": [
+      "story'de 'Hacettepe Üniversitesi'nde' yazılmış; TDK kuralına göre kurum adlarına gelen ekler kesmeyle ayrılmaz, doğrusu 'Hacettepe Üniversitesinde'dir.",
+      "story sözcüğü 'Dil Devrimi türetmesi' diye niteliyor; kaynak sözcüğü Türkiye Türkçesine bağlar ve yalnızca 1969'da Aydın Köksal'ın önerdiğini söyler, Dil Devrimi bağlantısının dayanağı yok.",
+      "story 1969 önerisini ve 1970 dergi kaydını art arda tarihleyerek tarih tarih kronolojiye kayıyor."
+    ]
+  },
+  {
+    "id": "bilim",
+    "verdict": "fix",
+    "objections": [
+      "story 'bilgi, bili, bilik, biliş gibi adaylar' diyerek standardın yasakladığı aday biçim listesini veriyor.",
+      "donorLanguage tr verilmiş; zincirde Türkçeye veren halka Eski Türkçe bil- ve kaynak da sözcüğü bu eyleme bağlıyor, değer otk olmalı.",
+      "firstAttestation.form 'bilim' yazılmış; 1932 tanıklığında sözcük 'ses bilimi' içinde 'bilimi' biçiminde geçer (1930 kaydı madde başı değil bilimsel türevidir)."
+    ]
+  },
+  {
+    "id": "bilinç",
+    "verdict": "fix",
+    "objections": [
+      "story mikyas sözcüğünü 'Arapça' diye niteleyip 'yani ölçek' diye açıklıyor; kaynakta yalnızca 'Bilinç = Mikyas' kaydı var, dil ve anlam bilgisinin dayanağı yok.",
+      "story 1934 ve 1942 tanıklıklarını tarih tarih sıralayarak standardın yasakladığı kronolojiye kayıyor."
+    ]
+  },
+  {
+    "id": "bilişim",
+    "verdict": "fix",
+    "objections": [
+      "story'de 'Hacettepe Üniversitesi'nde' yazılmış; kurum adlarına gelen ekler kesmeyle ayrılmaz, doğrusu 'Hacettepe Üniversitesinde'dir.",
+      "story 1971 önerisini ve 1973 iş ilanını tarih tarih sıralayarak anlam yolculuğu yerine tanıklık kronolojisi veriyor.",
+      "chain[0] biliş- için 'bilmek' anlamı verilmiş; bu bil- eyleminin anlamıdır, TDK'de bilişmek 'birbirini tanımak' demektir."
+    ]
+  },
+  {
+    "id": "birey",
+    "verdict": "fix",
+    "objections": [
+      "story'de 'keyfi olarak' yazılmış; TDK yazımı 'keyfî'dir.",
+      "story iki cümleden oluşuyor ve '+AgU', '+Ay' gibi okura kapalı ek gösterimleri içeriyor; standart üç cümlelik, açık bir anlatım ister.",
+      "story'deki 'biregü sözcüğüne, yani bir kişi ve birisi anlamına dayanır' yapısı anlamı sözcüğün yerine koyarak cümleyi bozuyor.",
+      "donorLanguage tr verilmiş; biregü Eski Türkçede kurulmuştur ve kaynak sözcüğü Eski Türkçeye bağlar, değer otk olmalı."
+    ]
+  },
+  {
+    "id": "bisiklet",
+    "verdict": "fix",
+    "objections": [
+      "story ve chain[0].meaning 'velosiped' yazıyor; bu biçim TDK sözlüğünde yok, TDK yazımı 'velespit'tir.",
+      "story'nin son cümlesi Fransızca 1880 ve Türkçe 1898 kayıt tarihlerini art arda vererek tarih tarih kronolojiye kayıyor."
+    ]
+  },
+  {
+    "id": "bisküvi",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "blender",
+    "verdict": "fix",
+    "objections": [
+      "funFact'te 'Norscaya' yazılmış; ünsüz benzeşmesi gereği doğru yazım 'Norsçaya'dır.",
+      "Nişanyan ve TDK aynı kökeni (İngilizce blender) verdiği hâlde confidence 'orta' yazılmış; 'yüksek' olmalı."
+    ]
+  },
+  {
+    "id": "blog",
+    "verdict": "fix",
+    "objections": [
+      "story'de 'seyir günceliği' yazılmış; böyle bir sözcük yok, doğrusu 'seyir güncesini'dir.",
+      "story'de 'blog'lamak' kesmeyle yazılmış; özel ad olmayan sözcüğe gelen ek kesmeyle ayrılmaz, doğrusu 'bloglamak'tır.",
+      "Nişanyan ve TDK aynı kökeni (İngilizce blog) verdiği hâlde confidence 'orta' yazılmış; 'yüksek' olmalı."
+    ]
+  },
+  {
+    "id": "boks",
+    "verdict": "fix",
+    "objections": [
+      "Nişanyan İngilizce box, TDK Fransızca boxe verdiği için kaynaklar veren dilde ayrışıyor; confidence 'yüksek' değil 'orta' olmalı.",
+      "relatives'te boksör 'türev' gösterilmiş; boksör Türkçede ek alarak türememiş, TDK'ye göre Fransızca boxeur alıntısıdır, ilişki 'akraba' olmalı.",
+      "story'de tanıklıktaki 'yumruk müdarebesi' sözü açıklamasız aktarılmış; güncel sözlükte bulunmayan bu söz okura anlaşılmaz."
+    ]
+  }
+]

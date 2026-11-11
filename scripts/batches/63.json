@@ -1,0 +1,1189 @@
+[
+  {
+    "id": "tren",
+    "word": "tren",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "trahere",
+        "meaning": "çekmek, sürmek, sürüklemek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "traîner",
+        "meaning": "sürüklemek, çekerek götürmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "en",
+        "form": "train",
+        "meaning": "dizi, kuyruk, katar",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "train",
+        "meaning": "demiryolu katarı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "tren",
+        "meaning": "lokomotifin çektiği vagonlar dizisi",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Lokomotifin çektiği vagonlar dizisi.",
+    "currentMeaning": "Demir yolunda yolcu ve yük taşımak için lokomotifin çektiği vagonlar dizisi.",
+    "story": "Trenin kökünde, Latincede çekmek ve sürüklemek demek olan trahere fiili vardır. Fransızca traîner olarak sürüklemek anlamını korurken, İngilizce train biçiminde dizi, kuyruk ve katar anlamları kazandı. Demiryolu katarı anlamıyla yeniden Fransızcaya aktarılan sözcük, Türkçeye tren olarak girdi.",
+    "firstAttestation": {
+      "source": "Basiretçi Ali Bey — İstanbul Mektupları",
+      "period": "1873",
+      "form": "trenin"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "tren maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/tren"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "tren",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "tünel",
+    "word": "tünel",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "tonna",
+        "meaning": "fıçı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "tonnelle",
+        "meaning": "dar ve uzun şarap fıçısı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "tunnel",
+        "meaning": "yeraltı geçidi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "tünel",
+        "meaning": "yer altında açılan yol",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Yer altında veya dağın içinde açılan yol.",
+    "currentMeaning": "Yer altında, çoğunlukla dağların içinde taşıtların geçmesi için açılan yol.",
+    "story": "Tünelin kökünde, Geç Latincede fıçı demek olan tonna sözcüğü yatar. Fransızcada bundan türeyen tonnelle, dar ve uzun bir şarap fıçısının adıydı. Sözcük tunnel biçimiyle yeraltı geçidini adlandırdı ve Türkçeye demiryolunun dağlara çattığı yerlerdeki yer altı yolu olarak girdi.",
+    "firstAttestation": {
+      "source": "Ahmed Vefik Paşa — Lehce-i Osmani",
+      "period": "1876",
+      "form": "tünel"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "tünel maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/t%C3%BCnel"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "tünel",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "tırnak",
+    "word": "tırnak",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "tırŋa-",
+        "meaning": "tırmalamak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "otk",
+        "form": "tırŋak",
+        "meaning": "insan veya yırtıcı hayvan tırnağı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "tırnak",
+        "meaning": "parmak uçlarını örten boynuzsu tabaka",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Parmak uçlarını örten boynuzsu tabaka.",
+    "currentMeaning": "İnsanda ve birçok omurgalı hayvanda parmak uçlarının dış bölümünü örten boynuzsu tabaka.",
+    "story": "Tırnağın kökü, Eski Türkçede tırmalamak demek olan tırŋa- fiiline uzanır. Bundan türeyen tırŋak, hem insanın hem de yırtıcı hayvanın tırnağının adıydı; en eski örneklerden biri bir doğan kuşunun tırnağını anar. Eski Türkçedeki ŋ sesi Türkiye Türkçesinde n ve m varyantlarını doğurdu; tırnak bunlardan n'li olanıdır.",
+    "firstAttestation": {
+      "source": "Irk Bitig",
+      "period": "900 öncesi",
+      "form": "tırŋakı"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "tırnak maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/t%C4%B1rnak"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "tırnak",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "ulus",
+    "word": "ulus",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "mn",
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "ül-",
+        "meaning": "pay etmek",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "mn",
+        "form": "ulus",
+        "meaning": "pay, kağan ailesinin her üyesine ayrılan ülke",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "ulus",
+        "meaning": "millet",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Aynı topluluğu oluşturan insanların bütünü.",
+    "currentMeaning": "Ortak bir tarih, dil ve yurt çevresinde birleşmiş insan topluluğu, millet.",
+    "story": "Ulusun kökü, Eski Türkçe için yeniden kurulan, pay etmek anlamındaki ül- fiilidir. Bu kökten gelen ad Moğolcada ulus biçimini aldı ve hem pay hem de kağan ailesinin her üyesine ayrılan ülke anlamlarıyla Türkçeye döndü. Uzun süre göçebe Türkmenlerde büyük aşireti anlatan ulus, 20. yüzyılda millet anlamını kazandı.",
+    "firstAttestation": {
+      "source": "Codex Cumanicus",
+      "period": "1303",
+      "form": "ulus"
+    },
+    "relatives": [
+      {
+        "word": "ülüş",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "ulus maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/ulus"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "ulus",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "un",
+    "word": "un",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "uv-",
+        "meaning": "ezerek öğütmek, kırıntı hâline getirmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "otk",
+        "form": "ūn",
+        "meaning": "öğütülmüş tahıl, kırıntı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "un",
+        "meaning": "öğütülerek toz hâline getirilmiş tahıl",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Öğütülerek toz hâline getirilmiş tahıl.",
+    "currentMeaning": "Öğütülerek toz durumuna getirilmiş tahıl ve başka besin maddeleri.",
+    "story": "Unun kökü, Eski Türkçede ezerek öğütmek demek olan uv- fiilidir. Bu eylemden, uzun ünlülü ūn adı doğdu; ūn, öğütülüp toza çevrilen her şeyi, özellikle tahılı anlatıyordu. Bugün un, tahılın yanında başka besin maddelerinin öğütülüp toz durumuna getirilmişini de kapsar.",
+    "firstAttestation": {
+      "source": "Kaşgarî — Divan-i Lugati't-Türk",
+      "period": "1073",
+      "form": "ūn"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "un maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/un"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "un",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "uskumru",
+    "word": "uskumru",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "el",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "skómbros",
+        "meaning": "uskumru balığı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "skúmbrion",
+        "meaning": "bir balık türü",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "uskumru",
+        "meaning": "çizgili bir deniz balığı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Sürüler hâlinde yaşayan çizgili deniz balığı.",
+    "currentMeaning": "Sıcak ve ılık denizlerde sürüler hâlinde yaşayan, çizgili bir deniz balığı.",
+    "story": "Uskumrunun adı, Eski Yunancadaki skómbros sözcüğüne dayanır. Yunancada skúmbrion biçimiyle bir balık türünün adı olarak yaşayan sözcük, Türkçeye bu yoldan uskumru olarak ulaştı. Bugün sıcak ve ılık denizlerde sürüler hâlinde yaşayan çizgili deniz balığını adlandırır.",
+    "firstAttestation": {
+      "source": "Amrdovlat Amasyatsi — Ankidats Anbed",
+      "period": "1481 öncesi",
+      "form": "uskumri"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "uskumru maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/uskumru"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "uskumru",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "uydu",
+    "word": "uydu",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "tr",
+    "chain": [
+      {
+        "language": "tr",
+        "form": "uy-",
+        "meaning": "tabi olmak, ardından gitmek, takip etmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "uydu",
+        "meaning": "gezegenin çevresinde dolanan küçük gök cismi",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Gezegenin çevresinde dolanan küçük gök cismi.",
+    "currentMeaning": "Bir gezegenin çekiminde kalarak onun çevresinde dolanan daha küçük gök cismi.",
+    "story": "Uydunun kökünde, eskiden tabi olmayı, birinin ardından gitmeyi ve onu takip etmeyi anlatan uymak fiili vardır. Bir gezegenin çekiminde kalıp çevresinde dolanan gök cismi, peykin karşılığı olarak bu fiilden adını aldı. Bugün uydu, yer çevresinde dolanan araçları ve güçlü bir devletin isteğine uyan devletleri de anlatır.",
+    "firstAttestation": {
+      "source": "TDK — Türkçe Sözlük, 1. Baskı",
+      "period": "1945",
+      "form": "uydu"
+    },
+    "relatives": [
+      {
+        "word": "uymak",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "uydu maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/uydu"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "uydu",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "uzay",
+    "word": "uzay",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "tr",
+    "chain": [
+      {
+        "language": "tr",
+        "form": "uzay",
+        "meaning": "cisimlerin içinde bulunduğu sonsuz boşluk",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Bütün varlıkların içinde bulunduğu sonsuz boşluk.",
+    "currentMeaning": "Gök cisimleri de dâhil bütün varlıkların içinde bulunduğu sonsuz boşluk.",
+    "story": "Uzay, Türkiye Türkçesinde uz kökünden türetilmiş bir sözcüktür. 1937 tarihli bir geometri derlemesinde, bir cismin içinde yer kapladığı açıklığı anlatır. 1962'de gazetelerde Mariner-2 uzay aracının gönderildiği boşluk için kullanılmış; bugün gök cisimlerinin de içinde bulunduğu sonsuz boşluğu adlandırır.",
+    "firstAttestation": {
+      "source": "Geometri Terimleri",
+      "period": "1937",
+      "form": "uzay"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "uzay maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/uzay"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "uzay",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "uçak",
+    "word": "uçak",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "tr",
+    "chain": [
+      {
+        "language": "tr",
+        "form": "uç-",
+        "meaning": "havada ilerlemek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "uçak",
+        "meaning": "motorlu hava taşıtı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Havada ilerleyen motorlu taşıt.",
+    "currentMeaning": "Kanatlarının altındaki havanın basıncıyla yükselip ilerleyebilen motorlu hava taşıtı.",
+    "story": "Uçak, uçmak fiilinden türetilmiş bir sözcüktür. 1920'lerin sonunda tayyare yerine önerilen adaylardan biriydi; 1932 tarihli bir yazıda ise durak gibi bir yer ismi olduğu hatırlatılarak tutmadığı söylenir. Bugün sözcük, havada ilerleyen motorlu taşıtın yerleşik adıdır.",
+    "firstAttestation": {
+      "source": "Mahmut Afif — Dilimizi Nasıl Türkçeleştireceğiz",
+      "period": "1928",
+      "form": "uçak"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": "1928'de tayyare karşılığı olarak uçak yanında uçku, uçan, uçguç ve uçgun gibi adaylar da sayılıyordu.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "uçak maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/u%C3%A7ak"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "uçak",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "vagon",
+    "word": "vagon",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "ine",
+    "chain": [
+      {
+        "language": "ine",
+        "form": "weǵʰ-",
+        "meaning": "gitmek, yol almak; götürmek, iletmek",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "gem",
+        "form": "wagnaz",
+        "meaning": "araba",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "en",
+        "form": "wagon",
+        "meaning": "üstü kapalı at veya öküz arabası, demiryolu arabası",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "wagon",
+        "meaning": "demiryolu arabası",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "vagon",
+        "meaning": "lokomotifin çektiği demir yolu aracı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Lokomotifin çektiği demir yolu aracı.",
+    "currentMeaning": "Yük ve yolcu taşımakta kullanılan, lokomotifin çektiği demir yolu aracı.",
+    "story": "Vagonun uzak atası, gitmek ve yol almak anlamlı bir Hint-Avrupa köküdür. Bu kökten Germencede araba demek olan bir sözcük türedi. İngilizcede wagon önce üstü kapalı at ya da öküz arabasını, sonra demiryolu arabasını adlandırdı; Türkçede ise lokomotifin çektiği demir yolu aracını anlatır.",
+    "firstAttestation": {
+      "source": "Basiretçi Ali Bey — İstanbul Mektupları",
+      "period": "1873",
+      "form": "vagon"
+    },
+    "relatives": [],
+    "alternatives": [
+      "Nişanyan zincirinde Türkçeye geçişten önceki son halka İngilizcedir; TDK ise sözcüğün Fransızca wagon olduğunu kaydeder."
+    ],
+    "funFact": "Vagon, İngilizce way, Almanca Weg ve Latince via ile aynı Hint-Avrupa kökünden gelir.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "vagon maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/vagon"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "vagon",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "veri",
+    "word": "veri",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "tr",
+    "chain": [
+      {
+        "language": "tr",
+        "form": "ver-",
+        "meaning": "vermek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "veri",
+        "meaning": "araştırmanın ve tartışmanın temelini oluşturan ana öge",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Bir araştırmanın temelini oluşturan ana öge.",
+    "currentMeaning": "Bir araştırmanın, tartışmanın ya da muhakemenin temelini oluşturan ana öge.",
+    "story": "Veri, Türkiye Türkçesinde vermek fiilinden türetilmiş bir sözcüktür. 1937'de bir dergide Fransızca donnée ve muta ile eşitlenerek yazılmış, 1995'te ise veri tabanı sistemleri bağlamında kullanılmıştır. Bugün bir araştırmanın ya da tartışmanın temelini oluşturan ana ögeyi adlandırır.",
+    "firstAttestation": {
+      "source": "TDK — Belleten - dergi",
+      "period": "1937",
+      "form": "Veri"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "veri maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/veri"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "veri",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "veteriner",
+    "word": "veteriner",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "vetus",
+        "meaning": "yaş, yaşlı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "la",
+        "form": "veterinus",
+        "meaning": "ordu dilinde at",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "vétérinaire",
+        "meaning": "hayvan tabibi, baytar",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "veteriner",
+        "meaning": "hayvan hastalıklarını tedavi eden uzman",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Hayvan hastalıklarını tedavi eden hekim.",
+    "currentMeaning": "Hayvan hastalıklarını tedavi eden uzman, veteriner hekim.",
+    "story": "Veterinerin kökünde, Latincede yaş ve yaşlılığı anlatan vetus vardır. Bundan türeyen veterinus, ordu dilinde at demekti. Fransızcaya geçen vétérinaire hayvan hekiminin adı oldu; Türkçede 1934'te veteriner fakültesinin baytar mektebi yerine geçeceği söylenirken görülür.",
+    "firstAttestation": {
+      "source": "TBMM Zabıt Ceridesi",
+      "period": "1934",
+      "form": "Veteriner"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "veteriner maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/veteriner"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "veteriner",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "vişne",
+    "word": "vişne",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "bg",
+    "ultimateOrigin": "ine",
+    "chain": [
+      {
+        "language": "ine",
+        "form": "weiks-",
+        "meaning": "ökse otu",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "sla",
+        "form": "vişnya",
+        "meaning": "ökse otu",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "bg",
+        "form": "vişna",
+        "meaning": "ekşi kiraz",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "vişne",
+        "meaning": "ekşi kiraz ağacı ve meyvesi",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Kiraza benzeyen ekşi meyve ve ağacı.",
+    "currentMeaning": "Gülgillerden, kiraza benzeyen bir ağaç ve ekşi meyvesi.",
+    "story": "Vişnenin uzak kökü, ökse otunu anlatan bir Hint-Avrupa biçimidir. Eski Slavcada vişnya olarak yaşayan sözcük Bulgarcada vişna adıyla ekşi kirazı anlattı. Türkçeye Bulgarcadan giren vişne, 1665'te kiraz, muşmula ve üvezle birlikte sayılan meyveler arasında geçer.",
+    "firstAttestation": {
+      "source": "Evliya Çelebi — Seyahatname",
+      "period": "1665",
+      "form": "vişne"
+    },
+    "relatives": [
+      {
+        "word": "víşnya",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "vişne maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/vi%C5%9Fne"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "vişne",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "voleybol",
+    "word": "voleybol",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "fr",
+    "chain": [
+      {
+        "language": "fr",
+        "form": "volée",
+        "meaning": "uçar top",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "en",
+        "form": "volley",
+        "meaning": "vole, uçar top, salvo",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "en",
+        "form": "volleyball",
+        "meaning": "bir top oyunu",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "voleybol",
+        "meaning": "ağ üzerinden topun elle oynandığı takım oyunu",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Ağ üzerinden topun elle oynandığı takım oyunu.",
+    "currentMeaning": "Altışar kişilik iki takımın, gerilmiş bir ağ üzerinden topu elle oynadığı oyun.",
+    "story": "Voleybolun kökünde, Fransızca volée sözcüğü vardır. İngilizcede volley olarak vole, uçar top ve salvo anlamlarında kullanılan sözcük, topla birleşip bir top oyununun adı oldu. Türkçeye voleybol olarak giren ad, bugün ağ üzerinden topun elle karşılıklı oynandığı takım oyununu anlatır.",
+    "firstAttestation": {
+      "source": "Cumhuriyet - gazete",
+      "period": "1930",
+      "form": "voleybol"
+    },
+    "relatives": [
+      {
+        "word": "voleybolcu",
+        "relation": "türev"
+      },
+      {
+        "word": "vole",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "voleybol maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/voleybol"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "voleybol",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "votka",
+    "word": "votka",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "ru",
+    "ultimateOrigin": "ine",
+    "chain": [
+      {
+        "language": "ine",
+        "form": "wódr̥",
+        "meaning": "su",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "ru",
+        "form": "vodá",
+        "meaning": "su",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "ru",
+        "form": "vódka",
+        "meaning": "özsuyu, usare; bir alkollü içki",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "votka",
+        "meaning": "tahıl damıtılarak elde edilen alkollü içki",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Tahıl damıtılarak elde edilen alkollü içki.",
+    "currentMeaning": "Tahıl tanelerinin damıtılmasıyla elde edilen alkollü içki.",
+    "story": "Votkanın uzak atası, Hint-Avrupa Anadilinde su demek olan bir sözcüktür. Rusçada su vodá diye sürdü; ondan türeyen vódka hem özsuyunu, usareyi hem de bir alkollü içkiyi adlandırdı. Türkçeye votka olarak giren ad, tahıl tanelerinin damıtılmasıyla elde edilen içkiyi anlatır.",
+    "firstAttestation": {
+      "source": "Abdülhak Hamid — Mektuplar",
+      "period": "1881",
+      "form": "votka"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "votka maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/votka"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "votka",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "yanıt",
+    "word": "yanıt",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "yan-",
+        "meaning": "geri dönmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "otk",
+        "form": "yanut",
+        "meaning": "karşılık, bedel, cevap",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "yanıt",
+        "meaning": "cevap",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Bir soruya veya isteğe verilen karşılık.",
+    "currentMeaning": "Bir soru, çağrı ya da isteğe karşılık olarak verilen söz veya davranış, cevap.",
+    "story": "Yanıtın kökü, Eski Türkçede geri dönmek demek olan yan- fiilidir. Bundan türeyen yanut karşılık, bedel ve cevap anlamlarını taşıyordu. Türkiye Türkçesinde kıyıda kalmış bir sözcük olan yanıt, Dil Devrimi döneminde yazı diline alındı; 1935'te bir kılavuzda cevabın karşılığı olarak yer aldı.",
+    "firstAttestation": {
+      "source": "Yusuf Hacib — Kutadgu Bilig",
+      "period": "1069",
+      "form": "yanut"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "yanıt maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/yan%C4%B1t"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "yanıt",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "yavru",
+    "word": "yavru",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "yabıŕ",
+        "meaning": "kötü",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "otk",
+        "form": "yabrı-",
+        "meaning": "kötüleşmek, güçten düşmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "yavru",
+        "meaning": "hayvanın küçüğü",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Yeni doğmuş hayvan veya insan çocuğu.",
+    "currentMeaning": "Yeni doğmuş ya da henüz küçük olan hayvan veya insan.",
+    "story": "Yavrunun uzak kökü, Ana Türkçe için yeniden kurulan ve kötü anlamı taşıyan bir biçimdir. Eski Türkçede bu kökten gelen fiil kötüleşmek ve güçten düşmek demekti. Orta Türkçede yavrıġ biçimiyle hayvanın küçüğünü adlandıran sözcük, muhtemelen zavallı ve garip gibi bir anlamdan bu yola evrilmiştir.",
+    "firstAttestation": {
+      "source": "anon. — Kitab-ı Mecmu-ı Tercüman-ı Türkî",
+      "period": "1343",
+      "form": "yavrı"
+    },
+    "relatives": [],
+    "alternatives": [
+      "Nişanyan anlam gelişiminin muhtemelen zavallı, garip gibi bir anlamdan evrildiğini belirtir."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "yavru maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/yavru"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "yavru",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "yazılım",
+    "word": "yazılım",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "tr",
+    "chain": [
+      {
+        "language": "tr",
+        "form": "yazıl-",
+        "meaning": "yazılmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "yazılım",
+        "meaning": "bilgisayarı çalıştıran programların tümü",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Bilgisayarı çalıştıran programların tümü.",
+    "currentMeaning": "Bir bilgisayarda donanıma hayat veren programlar, yordamlar ve programlama dillerinin tümü.",
+    "story": "Yazılım, yazılmak eyleminden türetilmiş bir addır ve İngilizce software karşılığı olarak ortaya çıkmıştır. Sözcük, 20. yüzyılın ikinci yarısında programlama ve bilgi işlem diliyle birlikte yerleşti. Bugün bir bilgisayarda donanıma hayat veren programların ve yordamların tümünü adlandırır.",
+    "firstAttestation": {
+      "source": "Milliyet - gazete",
+      "period": "1976",
+      "form": "yazılım"
+    },
+    "relatives": [
+      {
+        "word": "yazmak",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "yazılım maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/yaz%C4%B1l%C4%B1m"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "yazılım",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "yağmur",
+    "word": "yağmur",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "yaġ-",
+        "meaning": "yağmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "otk",
+        "form": "yaġmur",
+        "meaning": "yağmur",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "yağmur",
+        "meaning": "yeryüzüne düşen sıvı yağış",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Yeryüzüne damla hâlinde düşen sıvı yağış.",
+    "currentMeaning": "Atmosferdeki su buharının yoğunlaşmasıyla oluşan ve yeryüzüne düşen yağışın sıvı durumdaki hâli.",
+    "story": "Yağmur, Eski Türkçede yağmak anlamlı yaġ- fiilinden türemiştir. Fiilden ad yapan arkaik +mIr eki aynı zamanda kömür ve yumur sözcüklerinde de görülür. Eski bir metinde yağmur yağmış gibi denir; ad ile eylem daha o zaman yan yana durur. Bugün yeryüzüne düşen sıvı yağışı adlandırır.",
+    "firstAttestation": {
+      "source": "Türkische Turfantexte 1-9",
+      "period": "1000 öncesi",
+      "form": "yaġmur"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "yağmur maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/ya%C4%9Fmur"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "yağmur",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "yel",
+    "word": "yel",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "yḗl",
+        "meaning": "rüzgâr",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "yel",
+        "meaning": "rüzgâr",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Havanın yatay yönde esen hareketi.",
+    "currentMeaning": "Havanın yeryüzüne koşut olarak esen hareketi, rüzgâr.",
+    "story": "Yel, Eski Türkçede rüzgâr demekti. Uygurca bir öyküde korkunç bir yel çıkıp gemiyi devirir; aynı dönemin bir sözlüğü ise sözcüğü esinti diye açıklar. Sözcük bugün de aynı rüzgâr anlamıyla yaşar ve sözlüklerde rüzgâr maddesine gönderme yapar.",
+    "firstAttestation": {
+      "source": "Uygurca İyi ve Kötü Prens Öyküsü",
+      "period": "1000 öncesi",
+      "form": "yel"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "yel maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/yel"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "yel",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  }
+]

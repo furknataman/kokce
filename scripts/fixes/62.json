@@ -1,0 +1,1047 @@
+[
+  {
+    "id": "solo",
+    "word": "solo",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "ine",
+    "chain": [
+      {
+        "language": "ine",
+        "form": "swé",
+        "meaning": "kendi",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "la",
+        "form": "sōlus",
+        "meaning": "yalnız",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "it",
+        "form": "solo",
+        "meaning": "yalnız",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "solo",
+        "meaning": "tek ses veya tek çalgı için müzik",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "solo",
+        "meaning": "tek kişinin söylediği veya çaldığı müzik parçası",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Tek kişinin söylediği ya da çaldığı müzik parçası.",
+    "currentMeaning": "Bir müzik parçasının tek bir kişi tarafından söylenmesi veya çalınması.",
+    "story": "Solonun kökü, yalnız anlamına gelen Latince sōlus sözcüğüdür; bu biçim de Hint-Avrupa ana dilinde kendi demek olan bir köke dayanır. İtalyancada solo olarak süren ad, Fransızcada tek ses veya tek çalgı için yazılmış müziği de anlattı. Türkçede bugün tek kişinin söylediği ya da çaldığı müzik parçasını adlandırır.",
+    "firstAttestation": {
+      "source": "Vartan Paşa — Akabi Hikâyesi",
+      "period": "1851",
+      "form": "solo"
+    },
+    "relatives": [],
+    "alternatives": [
+      "TDK sözcüğün köken kaydında İtalyancayı gösterir; Nişanyan Sözlük zincirini İtalyancadan Fransızcaya taşır."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "solo maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/solo"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "solo",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "soğan",
+    "word": "soğan",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "soġan",
+        "meaning": "soğan",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "soğan",
+        "meaning": "yemeklere tat veren acımsı yumrulu bitki",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Yemeklere tat veren acımsı, keskin kokulu yumrulu bitki.",
+    "currentMeaning": "Yumrusu ve yeşil yaprakları yemeklere ve salatalara tat vermek için kullanılan keskin kokulu bitki.",
+    "story": "Soğan, Eski Türkçeden gelen ve Moğolcadaki songgin ile eş kökenli bir addır; daha uzak kökeni belirsizdir. Eski Türkçede ad hem soğun hem soğan diye söylenebiliyordu; soğun yılan da büyük ve zararsız bir yılanın adıydı. Bugün yerleşen soğan biçimi, yemeklere tat veren keskin kokulu yumrulu bitkiyi adlandırır.",
+    "firstAttestation": {
+      "source": "Kaşgarî — Divan-i Lugati't-Türk",
+      "period": "1073",
+      "form": "soġun"
+    },
+    "relatives": [
+      {
+        "word": "songgin",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": [
+      "Nişanyan Sözlük sözcüğün nihai kökenini belirsiz bırakır."
+    ],
+    "funFact": "Orta Farsçada soğanın adı olan soh sözcüğü de muhtemelen aynı kaynaktan gelir.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "soğan maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/so%C4%9Fan"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "soğan",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "stres",
+    "word": "stres",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "ine",
+    "chain": [
+      {
+        "language": "ine",
+        "form": "streng-",
+        "meaning": "sıkmak",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "la",
+        "form": "stringere",
+        "meaning": "sıkmak, daraltmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fro",
+        "form": "estresse",
+        "meaning": "darlık",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "en",
+        "form": "stress",
+        "meaning": "sıkıntı, hafakan",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "stres",
+        "meaning": "ruhsal gerilim",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Zorlayıcı durumlarda duyulan ruhsal gerilim.",
+    "currentMeaning": "İnsanda ruhsal gerginlik ve sıkıntı yaratan baskı durumu.",
+    "story": "Stresin atası, Latincede sıkmak ve daraltmak anlamına gelen stringere eylemidir. Eski Fransızcada estresse darlık demekti; İngilizcede stress biçimiyle sıkıntıyı ve hafakanı anlattı. Türkçeye 20. yüzyılda tıp terimi olarak giren sözcük, sonra modern yaşamın sıkıntısını anlatır oldu; bugün ruhsal gerilimin adıdır.",
+    "firstAttestation": {
+      "source": "Milliyet - gazete",
+      "period": "1957",
+      "form": "stress"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "stres maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/stres"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "stres",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "sünger",
+    "word": "sünger",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "el",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "spóngos",
+        "meaning": "sünger",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "sfungári",
+        "meaning": "bir deniz canlısı, sünger",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "sünger",
+        "meaning": "denizde yaşayan ilkel hayvan",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Denizde yaşayan, gözenekli bedenli ilkel hayvan.",
+    "currentMeaning": "Denizlerde bir yere tutunarak koloni durumunda yaşayan, çok hücreli ilkel hayvan.",
+    "story": "Sünger, Eski Yunancadaki spóngos sözcüğünden gelir; Batı dillerindeki sponge ve éponge ile Arapça isfanc da aynı sözcükten alınmıştır. Türkçeye Yunanca sfungári biçimiyle girdi ve eskiden de kan silmeye yarayan gereci anlattı. Bugün denizlerde yaşayan ilkel hayvanı ve onun suyu çeken iskeletini adlandırır.",
+    "firstAttestation": {
+      "source": "Şerefeddin — Cerrāḥiyyetü'l-Ḫāniyye terc.",
+      "period": "1468",
+      "form": "sünger"
+    },
+    "relatives": [
+      {
+        "word": "sponge",
+        "relation": "eş köken"
+      },
+      {
+        "word": "sünger taşı",
+        "relation": "birleşik"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "sünger maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/s%C3%BCnger"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "sünger",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "sürpriz",
+    "word": "sürpriz",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "fr",
+    "chain": [
+      {
+        "language": "fr",
+        "form": "surprendre",
+        "meaning": "üstüne gelme, uğrama",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "surprise",
+        "meaning": "baskın, beklenmedik rastlantı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "sürpriz",
+        "meaning": "beklenmedik olay veya sevinç",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Beklenmedik, şaşırtıcı olay veya durum.",
+    "currentMeaning": "Beklenmeyen ve insanı şaşırtarak sevindiren veya üzen olay.",
+    "story": "Sürprizin kökünde Fransızca prendre, yani tutmak eylemi vardır; ondan türeyen surprendre üstüne gelmek demekti. Bundan doğan surprise, 19. yüzyıl sonlarına dek çoğunlukla baskın gibi olumsuz olayları anlatıyordu. Türkçeye de önce baskın anlamıyla giren sözcük, 20. yüzyıl başlarında hiç beklenmeyen sevinci anlatır oldu.",
+    "firstAttestation": {
+      "source": "Ahmed Midhat Ef. — çeşitli yazıları",
+      "period": "<1900",
+      "form": "sürpriz"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": "Fransızcada surprise bir zamanlar olağanüstü vergi ve epilepsi krizi anlamına da gelirdi.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "sürpriz maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/s%C3%BCrpriz"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "sürpriz",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "sürüm",
+    "word": "sürüm",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "tr",
+    "chain": [
+      {
+        "language": "tr",
+        "form": "sür-",
+        "meaning": "sürmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "sürüm",
+        "meaning": "malın satılır olması, revaç",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Malın satılır olması; bir ürünün yayımlanmış biçimi.",
+    "currentMeaning": "Bir ticaret malının satılır olması veya bir ürünün belirli yayımlanmış biçimi.",
+    "story": "Sürüm, sürmek eyleminden türetilmiş bir addır; bir malın piyasada sürülüp satılır olmasını, yani revacını anlatır. Eskiden bir malın sürümü, ne kadar hızlı satıldığı demekti. 20. yüzyılın sonlarında sözcük, teknik bir ürünün piyasaya sürülen her biçimine de ad oldu; bir programın beta sürümü böyle doğdu.",
+    "firstAttestation": {
+      "source": "Ahmed Vefik Paşa — Lehce-i Osmani",
+      "period": "1876",
+      "form": "sürüm"
+    },
+    "relatives": [
+      {
+        "word": "sürmek",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "sürüm maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/s%C3%BCr%C3%BCm"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "sürüm",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "taban",
+    "word": "taban",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "taban",
+        "meaning": "ayağın altı, özellikle deve ve ayının ayak altı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "taban",
+        "meaning": "ayağın alt yüzü",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Ayağın alt yüzü.",
+    "currentMeaning": "İnsan ve hayvan ayağının yere basan alt yüzü.",
+    "story": "Taban, Eski Türkçeden gelen bir sözcüktür ve ayağın altını, özellikle deve ve ayının ayak altını anlatırdı. Zamanla bir nesnenin dayandığı alt yüzü de adlandırdı; direk tabanı, sütunun ayağı demektir. Ayak basmak anlamındaki tep- eylemiyle anlamca yakınlığı belirgindir, ancak ses değişimini açıklamak güçtür.",
+    "firstAttestation": {
+      "source": "Kaşgarî — Divan-i Lugati't-Türk",
+      "period": "1073",
+      "form": "taban"
+    },
+    "relatives": [
+      {
+        "word": "düztaban",
+        "relation": "birleşik"
+      },
+      {
+        "word": "veri tabanı",
+        "relation": "birleşik"
+      }
+    ],
+    "alternatives": [
+      "Nişanyan Sözlük, taban ile Eski Türkçe tep- eylemi arasındaki anlam ilişkisini belirgin bulur; ancak ses değişimini açıklamayı güç görür."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "taban maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/taban"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "taban",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "tank",
+    "word": "tank",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "hi",
+    "chain": [
+      {
+        "language": "hi",
+        "form": "tanku",
+        "meaning": "su deposu, rezervuar, yapay göl",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "en",
+        "form": "tank",
+        "meaning": "zırhlı savaş aracı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "tank",
+        "meaning": "zırhlı ve paletli savaş taşıtı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Zırhlı, paletli ve motorlu savaş taşıtı.",
+    "currentMeaning": "Zırhlı ve silahlı, tekerlekleri paletli, motorlu savaş taşıtı.",
+    "story": "Tankın adı, Modern Hintçede su deposu ve yapay göl demek olan tanku sözcüğüne uzanır. İngilizcede su deposu anlamındaki tank, Birinci Dünya Savaşı'nda geliştirilen zırhlı araca güvenlik gerekçesiyle kod adı olarak verildi. Türkçede sözcük bugün iki anlamı birlikte taşır: sıvı deposu ve paletli savaş aracı.",
+    "firstAttestation": {
+      "source": "Mehmed Bahaeddin [Toven] — Yeni Türkçe Lugat",
+      "period": "1924",
+      "form": "tank"
+    },
+    "relatives": [
+      {
+        "word": "tanksavar",
+        "relation": "birleşik"
+      },
+      {
+        "word": "tanker",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": [
+      "TDK sözcüğün köken kaydında Fransızcayı gösterir; Nişanyan Sözlük sözcüğü İngilizceden alıntı sayar."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "tank maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/tank"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "tank",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "temel",
+    "word": "temel",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "el",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "títhemi",
+        "meaning": "koymak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "themélio",
+        "meaning": "temel taşı, heykel veya sütun kaidesi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "temel",
+        "meaning": "yapının toprak altındaki dayanak duvarı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Yapının toprak altında kalan dayanak bölümü.",
+    "currentMeaning": "Bir yapının toprak altında kalan ve yapıya dayanak olan duvar, taban gibi bölümlerinin tümü.",
+    "story": "Temelin köküne inildiğinde Eski Yunancadaki títhemi, yani koymak eylemi bulunur. Bu eylemden türeyen themélios líthos ifadesi, Yunancada themélio biçimiyle temel taşını ve heykel ya da sütun kaidesini adlandırdı. Türkçe, sözcüğü Yunancadan alarak bir yapının toprak altında kalıp onu taşıyan bölümleri için kullanır.",
+    "firstAttestation": {
+      "source": "Pîr Mehmed b. Yusuf — Terceman",
+      "period": "<1461",
+      "form": "temel"
+    },
+    "relatives": [
+      {
+        "word": "temelsiz",
+        "relation": "türev"
+      },
+      {
+        "word": "temel taşı",
+        "relation": "birleşik"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "temel maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/temel"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "temel",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "tempo",
+    "word": "tempo",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "it",
+    "ultimateOrigin": "ine",
+    "chain": [
+      {
+        "language": "ine",
+        "form": "temp-",
+        "meaning": "sürme, germe, yayma",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "la",
+        "form": "tempus",
+        "meaning": "zaman",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "it",
+        "form": "tempo",
+        "meaning": "zaman, müzikte icra hızı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "tempo",
+        "meaning": "müzik parçasının hızı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Bir müzik parçasının çalınış hızı.",
+    "currentMeaning": "Bir müzik parçasındaki bölümlerin hızı.",
+    "story": "Tempo, Latincede zaman anlamına gelen tempus sözcüğüne dayanır; kökü Hint-Avrupa ana dilinde germek anlamındaki bir fiile uzanır. İtalyancada tempo hem zamanı hem müzikte icranın hızını adlandırdı. Türkçeye müzik terimi olarak giren sözcük, bugün bir parçanın hızını ve spor hareketlerinin tekrarlanma hızını anlatır.",
+    "firstAttestation": {
+      "source": "Mehmed Bahaeddin [Toven] — Yeni Türkçe Lugat",
+      "period": "1924",
+      "form": "tempo"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "tempo maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/tempo"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "tempo",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "tenis",
+    "word": "tenis",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "tenēre",
+        "meaning": "tutmak, sürdürmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "tenez",
+        "meaning": "tutunuz, servis sırasında söylenen uyarı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "en",
+        "form": "tennis",
+        "meaning": "raketlerle oynanan bir oyun",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "tenis",
+        "meaning": "raketle oynanan top oyunu",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Raketle karşılıklı oynanan, ağlı sahada top oyunu.",
+    "currentMeaning": "Ağ ile ikiye bölünen alanda oyuncuların raketle topu karşı alana düşürmeye çalıştığı oyun.",
+    "story": "Tenisin adı, Latince tenere eyleminden Fransızca tenir yoluyla çıkan tenez, yani tutunuz sözcüğüne dayanır. Servis atılırken söylenen bu uyarı, İngilizcede raket oyununun adı olan tennis oldu. Türkçeye 19. yüzyıl sonlarında lavn tenis, yani çim tenisi adıyla giren sözcük, bugün raketle oynanan oyunu anlatır.",
+    "firstAttestation": {
+      "source": "Nevsal-i Afiyet: Salname-i Tıbbi",
+      "period": "1898",
+      "form": "lavn tenis"
+    },
+    "relatives": [
+      {
+        "word": "tenisçi",
+        "relation": "türev"
+      },
+      {
+        "word": "masa tenisi",
+        "relation": "birleşik"
+      }
+    ],
+    "alternatives": [
+      "TDK sözcüğün köken kaydında Fransızca tennis biçimini gösterir; Nişanyan Sözlük zinciri İngilizce tennis ile bitirir."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "tenis maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/tenis"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "tenis",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "tereyağı",
+    "word": "tereyağı",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "birleşik",
+    "donorLanguage": null,
+    "ultimateOrigin": "fa",
+    "chain": [
+      {
+        "language": "fa",
+        "form": "tara",
+        "meaning": "taze, yaş",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "tereyağı",
+        "meaning": "taze yağ, sütten çıkarılan yağ",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Sütten çıkarılan yemeklik yağ.",
+    "currentMeaning": "Sütten çıkarılan, yemeklerde ve kahvaltıda kullanılan yağ.",
+    "story": "Tereyağındaki tere, Farsçada taze ve yaş anlamına gelen tara sözcüğüne dayanır; ad, kelimesi kelimesine taze yağ demektir. Buzdolabından önceki dönemde bu yağ ancak taze olarak tüketilebilen bir üründü. Bugün tereyağı, sütten çıkarılan yemeklik yağı adlandırır.",
+    "firstAttestation": {
+      "source": "Hızır Paşa — Müntehab-ı Şifa",
+      "period": "<1400",
+      "form": "tere yağı"
+    },
+    "relatives": [],
+    "alternatives": [
+      "Nişanyan Sözlük, tereyağı karşılığı olan Farsça kara adının Türkçede tere biçimine dönüşmesini fonolojik açıdan imkânsız bulur."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "tereyağı maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/tereya%C4%9F%C4%B1"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "tereyağı",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "tişört",
+    "word": "tişört",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "ine",
+    "chain": [
+      {
+        "language": "ine",
+        "form": "(s)ker-",
+        "meaning": "kesmek",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "gem",
+        "form": "skeran",
+        "meaning": "kesmek",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "ang",
+        "form": "scyrte",
+        "meaning": "biçilmiş giysi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "en",
+        "form": "tee-shirt",
+        "meaning": "T harfi şeklinde kesilmiş kısa kollu bluz",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "tişört",
+        "meaning": "kısa kollu pamuklu spor giysi",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Kısa kollu, genellikle pamuklu spor giysi.",
+    "currentMeaning": "Genellikle kısa kollu, pamuklu spor giysi.",
+    "story": "Tişörtün ilk yarısı, İngilizcede T harfinin adı olan tee'dir. İkinci yarıdaki shirt, gömlek demektir ve Hint-Avrupa ana dilinde kesmek anlamındaki köke, Eski İngilizcedeki scyrte, yani biçilmiş giysi sözcüğüne dayanır. T harfi şeklinde kesilmiş kısa kollu bluza verilen tee-shirt adı Türkçeye tişört biçiminde girdi.",
+    "firstAttestation": {
+      "source": "Milliyet - gazete",
+      "period": "1965",
+      "form": "tişortları"
+    },
+    "relatives": [
+      {
+        "word": "şort",
+        "relation": "akraba"
+      },
+      {
+        "word": "skor",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "tişört maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/ti%C5%9F%C3%B6rt"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "tişört",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "topuk",
+    "word": "topuk",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "topık",
+        "meaning": "küçük top, ayağın arkası, topuk",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "topuk",
+        "meaning": "ayağın toparlak alt arka bölümü",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Ayağın yuvarlakça alt arka bölümü.",
+    "currentMeaning": "İnsan ayağının toparlakça olan alt arka bölümü.",
+    "story": "Topuğun atası, Eski Türkçede top sözcüğünden türetilen topıktır; topık, çevgen oyununda değnekle vurulan topun adıydı. Aynı sözcük topuk kemiğini de anlatıyordu, yani oyun topu ile ayağın arkası aynı adı taşıyordu. Bugün topuk, insan ayağının toparlakça olan alt arka bölümünü adlandırır.",
+    "firstAttestation": {
+      "source": "Kaşgarî — Divan-i Lugati't-Türk",
+      "period": "1073",
+      "form": "topık"
+    },
+    "relatives": [
+      {
+        "word": "topuklu",
+        "relation": "türev"
+      },
+      {
+        "word": "top",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": [
+      "Kaşgarî top sözcüğünü topığın kısaltılmış biçimi sayar; Nişanyan Sözlük ise topığı top sözcüğünden türetir."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "topuk maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/topuk"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "topuk",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "tost",
+    "word": "tost",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "ine",
+    "chain": [
+      {
+        "language": "ine",
+        "form": "ters-",
+        "meaning": "kurumak",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "ine",
+        "form": "tors-éi̯e-",
+        "meaning": "kurutmak",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "la",
+        "form": "torrere",
+        "meaning": "yakmak, kavurmak, kurutmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "la",
+        "form": "tostare",
+        "meaning": "kızartmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "en",
+        "form": "toast",
+        "meaning": "her çeşit kızartma, özellikle kızartılmış ekmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "tost",
+        "meaning": "makinede kızartılmış, içli ekmek",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Peynir, sucuk gibi iç konup kızartılan ekmek.",
+    "currentMeaning": "İçine peynir, sucuk gibi şeyler konularak özel makinesiyle kızartılmış ekmek.",
+    "story": "Tostun ardında, kurumak anlamındaki Hint-Avrupa kökünden gelen ve yakmak, kavurmak, kurutmak demek olan Latince torrere eylemi vardır. Geç Latincede tostare kızartmak demekti, İngilizcede toast ise özellikle kızartılmış ekmeği adlandırdı. Türkçede tost, bugün içine peynir ya da sucuk konup kızartılan ekmektir.",
+    "firstAttestation": {
+      "source": "Cumhuriyet - gazete",
+      "period": "1958",
+      "form": "tost"
+    },
+    "relatives": [],
+    "alternatives": [
+      "Nişanyan Sözlük, Geç Latince tostare için Latince tostus (yanmış, kızartılmış) biçimini de olası bir ara halka olarak gösterir."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "tost maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/tost"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "tost",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "trafik",
+    "word": "trafik",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "it",
+    "chain": [
+      {
+        "language": "it",
+        "form": "traffico",
+        "meaning": "alışveriş, ticaret",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "trafic",
+        "meaning": "alışveriş, kaçakçılık; araç seyrüseferi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "trafik",
+        "meaning": "yolda araçların gidiş gelişi",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Yollarda araçların ve yayaların gidiş gelişi.",
+    "currentMeaning": "Ulaşım yollarının yayalar ve her türlü taşıt tarafından kullanılması; seyrüsefer.",
+    "story": "Trafiğin kökeni kesin değildir; Geç Latince transfegar biçimine bağlanması muhtemel görülür. İtalyancadaki traffico ile Fransızcadaki trafic alışveriş ve ticaret, özellikle kaçakçılık anlamı taşırdı. Fransızcada araç seyrüseferini de anlatan sözcük, Türkçede bugün yollardaki gidiş gelişin adıdır.",
+    "firstAttestation": {
+      "source": "Cumhuriyet - gazete",
+      "period": "1932",
+      "form": "trafik"
+    },
+    "relatives": [],
+    "alternatives": [
+      "Nişanyan Sözlük kökeni Geç Latince transfegar biçimine muhtemel türeme olarak bağlar; Du Cange sözcüğün Arapça kaynaklı olduğunu belirtir, ancak Arapça aslı belli değildir."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "trafik maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/trafik"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "trafik",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  }
+]

@@ -8,8 +8,8 @@ kökünden (`koken/`) çalıştırılır.
 | Yol | İşi |
 |---|---|
 | `schema.md` | Kelime veri şeması. Tek doğruluk kaynağı. |
-| `prompts/generate_batch.md` | Codex üretim prompt'u (sürüm başlıkta, şu an **v13**). `{{WORDS}}` ve `{{SOURCES}}` yer tutucuları. |
-| `prompts/verify_batch.md` | Bağımsız doğrulayıcı prompt'u (v1). `{{ITEMS}}` yer tutucusu. |
+| `prompts/generate_batch.md` | Codex üretim prompt'u (sürüm başlıkta, şu an **v14**). `{{WORDS}}` ve `{{SOURCES}}` yer tutucuları. |
+| `prompts/verify_batch.md` | Bağımsız doğrulayıcı prompt'u (v2). `{{ITEMS}}` yer tutucusu. |
 | `fetch_sources.py` | Nişanyan ve TDK kayıtlarını indirir. |
 | `generate_batch.py` | Kelime listesinden parti üretir (`codex exec`). |
 | `crosscheck.py` | Üretilmiş partiyi kaynaklarla programatik karşılaştırır. |
@@ -129,6 +129,10 @@ Prompt `codex exec ... -` ile **stdin'den** verilir, son mesaj `-o` ile
 (kod bloğu sarmalayıcısını soyar), `batches/NN.json` yazar, künyeyi
 `log/NN.meta.json` dosyasına koyar.
 
+`--from-raw` codex'i çağırmaz: `batches/NN.raw.txt` başka yerde (ör. Claude alt
+ajanında) üretilmiş hazır ham çıktıdır; ayıklama, `rarity` ve künye adımları
+aynen uygulanır. Üreteni `--model` ile yaz.
+
 Diğer seçenekler: `--size` (varsayılan 20), `--model` (varsayılan
 `gpt-6-astra`), `--timeout` (varsayılan 1800 sn), `--wordlist`.
 
@@ -148,6 +152,8 @@ python3 scripts/validate_words.py --words yol/words.json
 ```
 
 Hatalar `dosya:id:alan: mesaj` biçiminde basılır, çıkış kodu `1` olur.
+`words.json` 2 MB'ı (`MAX_BYTES`, uygulamadaki `WordRepository.maximumBytes`)
+aşarsa da hata verir: uygulama daha büyük uzak kataloğu reddeder.
 Parti dosyası çıplak dizi, `words.json` kök nesne olarak ele alınır; kelime
 kuralları ikisinde de aynıdır.
 
@@ -245,6 +251,9 @@ Karar işleyişi:
 gelir**. Bu, yayınlanan dosyadaki `reviewed: true` değerinin anlamını
 genişletir: madde ya insan/LLM incelemesinden ya da programatik çapraz
 denetimden geçmiştir.
+
+Dosya sıkışık yazılır, her kelime ayrı satırdadır (diff okunur kalır). Boyut
+2 MB'ı aşarsa dosya yazılmaz; kalan pay her yazımda basılır.
 
 `schedule.ids` mevcut `words.json` sırasını korur, düşen id'leri atar, yeni
 id'leri sabit tohumla (`random.Random(2026)`) karıştırıp **sona** ekler. Var

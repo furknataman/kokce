@@ -1,0 +1,139 @@
+[
+  {
+    "id": "radar",
+    "verdict": "fix",
+    "objections": [
+      "Hikâyedeki \"Türkçe cihazı ve adını İngilizceden aldı\" cümlesi mantık hatası taşıyor; bir dil cihaz almaz, yalnızca adı alır."
+    ]
+  },
+  {
+    "id": "ragbi",
+    "verdict": "fix",
+    "objections": [
+      "Hikâyenin ikinci cümlesinde \"oyun\" sözcüğü üç kez yinelenmiş ve \"bir takım oyunu olarak\" ifadesi gereksiz tekrar oluşturuyor."
+    ]
+  },
+  {
+    "id": "rakun",
+    "verdict": "fix",
+    "objections": [
+      "Kaynak yalnızca sözcüğün İngilizcede ilk kez 1608'de kaydedildiğini söylüyor; o tarihteki biçimin racoon olduğu iddiası dayanaksız."
+    ]
+  },
+  {
+    "id": "rampa",
+    "verdict": "fix",
+    "objections": [
+      "Hikâyede uzak kaynak olarak anılan ve kaynak zincirinde bulunan Germence hrampan halkası zincirde yok; reconstructed: true olarak eklenmeli ve ultimateOrigin gem olmalı."
+    ]
+  },
+  {
+    "id": "ranza",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "restoran",
+    "verdict": "fix",
+    "objections": [
+      "Hikâyenin ikinci cümlesi \"üretilmiştir\" yüklemini tonik anlamındaki restaurant sözcüğüne bağlıyor; kaynağa göre reklam sözünden alay yoluyla doğan, sözcüğün lokanta anlamıdır."
+    ]
+  },
+  {
+    "id": "risotto",
+    "verdict": "fix",
+    "objections": [
+      "Uygarlık bölgesi anlamındaki Batı özel ad olduğundan \"Batıya\" yerine \"Batı'ya\" yazılmalı.",
+      "\"Türkçe yemeği ve adını İtalyancadan olduğu gibi aldı\" cümlesi mantık hatası taşıyor; bir dil yemek almaz, yalnızca adı alır."
+    ]
+  },
+  {
+    "id": "rota",
+    "verdict": "fix",
+    "objections": [
+      "Kaynaktaki 1899 tarihli Ahmed Rasim kaydında alıntı bulunmadığından tanıklıktaki yazım belgelenmemiş; firstAttestation şemaya göre null olmalı.",
+      "funFact alanındaki \"Fransızca route, yani yol da\" ifadesinde ara söz kapanmadığı için Türkçe yol sözcüğünün Latinceden geldiği gibi yanlış bir okuma doğuyor."
+    ]
+  },
+  {
+    "id": "salam",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "salata",
+    "verdict": "fix",
+    "objections": [
+      "Zincirde herba salata halkasına önceki halkanın \"tuzlamak\" anlamı yinelenmiş; kaynaktaki a.a. sonraki İtalyanca halkayı gösterdiği için anlam \"tuzlanmış sebze, turşu\" olmalı."
+    ]
+  },
+  {
+    "id": "salça",
+    "verdict": "fix",
+    "objections": [
+      "Hikâyedeki \"Hintavrupa Anadilinde\" TDK yazımına aykırı; \"Hint-Avrupa ana dilinde\" olmalı."
+    ]
+  },
+  {
+    "id": "sandviç",
+    "verdict": "fix",
+    "objections": [
+      "Hikâyede ve zincirin ilk halkasında geçen \"asılzade\" TDK yazımına aykırı; doğrusu \"asilzade\"."
+    ]
+  },
+  {
+    "id": "sarımsak",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "saç",
+    "verdict": "fix",
+    "objections": [
+      "Hikâyedeki \"eşkökenli\" ve alternatives alanındaki \"eşkökenlilik\" TDK'nin eş birleşiklerini ayrı yazma kuralına göre \"eş kökenli\" ve \"eş kökenlilik\" olmalı.",
+      "Türkçe saç- eylemi başka dilden alınmış bir ikiz olmadığından ilişki \"eş köken\" değil \"akraba\" olmalı ve sözcük tütün maddesindeki gibi \"saçmak\" diye yazılmalı."
+    ]
+  },
+  {
+    "id": "semaver",
+    "verdict": "fix",
+    "objections": [
+      "Nişanyan Farsça aracılığını, TDK doğrudan Rusçayı gösterdiğinden veren dilde ayrışma var; confidence vida ve karantina örneklerindeki gibi orta olmalı."
+    ]
+  },
+  {
+    "id": "sempati",
+    "verdict": "fix",
+    "objections": [
+      "Kaynaktaki a.a. sonraki Fransızca halkanın anlamını gösterdiği hâlde zincirde sympátheia halkasına pásχō halkasının anlamı yinelenmiş ve aynı dilde anlamı değişmeyen ardışık halka oluşmuş.",
+      "Hikâyede sympátheia için pásχō ile aynı anlamın verilmesi ve duygusal yakınlık anlamının ancak Fransızcada doğduğunun söylenmesi kaynağa dayanmıyor; bu anlam Yunancada zaten vardır."
+    ]
+  },
+  {
+    "id": "servis",
+    "verdict": "fix",
+    "objections": [
+      "Latince servare sözlüklerde \"korumak, saklamak\" anlamıyla geçer ve servitium bu fiilden değil servus sözcüğünden türer; kaynaktaki \"servare: hizmet etmek\" eşleşmesi doğrulanamadığından bu halka zincirden ve hikâyeden çıkarılmalı."
+    ]
+  },
+  {
+    "id": "sigorta",
+    "verdict": "fix",
+    "objections": [
+      "Hikâyedeki \"gözkulak olma\" TDK yazımına aykırı; \"göz kulak olma\" ayrı yazılır.",
+      "TDK İtalyanca sicurta, Nişanyan Venedikçe sicurtà verdiğinden ayrıntıda fark var; confidence vida ve karantina örneklerindeki gibi orta olmalı."
+    ]
+  },
+  {
+    "id": "skor",
+    "verdict": "fix",
+    "objections": [
+      "Kaynak zincirinin başındaki, kesmek anlamındaki Hint-Avrupa (s)ker- halkası atlanmış; reconstructed: true olarak eklenmeli ve ultimateOrigin ine olmalı."
+    ]
+  },
+  {
+    "id": "soba",
+    "verdict": "ok",
+    "objections": []
+  }
+]

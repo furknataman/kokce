@@ -1,0 +1,992 @@
+[
+  {
+    "id": "alesta",
+    "word": "alesta",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "sıfat",
+    "formationType": "alıntı",
+    "donorLanguage": "it",
+    "ultimateOrigin": "it",
+    "chain": [
+      {
+        "language": "it",
+        "form": "lesto",
+        "meaning": "hazır",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "it",
+        "form": "allestire",
+        "meaning": "bir şeyi hazır etmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "it",
+        "form": "allesta",
+        "meaning": "hazır",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "alesta",
+        "meaning": "harekete hazır",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Harekete hazır, her an kalkmaya amade olan.",
+    "currentMeaning": "Harekete hazır durumda bulunan, her an iş görmeye amade olan.",
+    "story": "Alestanın kökeninde İtalyancada hazır anlamına gelen lesto sıfatı yatar. Bundan türeyen allestire bir şeyi hazır hâle getirmek demekti ve Türkçeye bu fiilin hazır anlamındaki allesta biçimi geçti. Yedekleriyle birlikte hazır bekleyen çektiriler için kullanılan alesta, bugün harekete hazır olanı nitelendirir.",
+    "firstAttestation": {
+      "source": "Evliya Çelebi — Seyahatname",
+      "period": "1665",
+      "form": "alesta"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "alesta maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/alesta"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "alesta",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "ametist",
+    "word": "ametist",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "methúō",
+        "meaning": "sarhoş olmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "grc",
+        "form": "améthystos",
+        "meaning": "sarhoş etmez",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "améthyste",
+        "meaning": "bir tür süs taşı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "ametist",
+        "meaning": "mor renkli süs taşı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Mor renkli, süs taşı olarak kullanılan kuvars.",
+    "currentMeaning": "Süs taşı olarak kullanılan, mor renkte bir kuvars türü.",
+    "story": "Ametistin adı, Eski Yunancada sarhoş olmak anlamına gelen methúō fiilinden türeyen améthystos, yani sarhoş etmez sözcüğüne dayanır. Bu mor taşın sarhoşluğa engel olduğuna inanıldığı için ona böyle bir ad verilmiştir. Sözcük Fransızca améthyste üzerinden Türkçeye geçti ve bugün mor kuvars türünün adı olarak yaşar.",
+    "firstAttestation": {
+      "source": "Derviş Mehmed Emin Paşa — Usul-i Kimya",
+      "period": "1848",
+      "form": "ametist"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "ametist maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/ametist"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "ametist",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "anorak",
+    "word": "anorak",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "en",
+    "chain": [
+      {
+        "language": "en",
+        "form": "anorak",
+        "meaning": "Eskimolara özgü içi kürklü, başlıklı ceket",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "anorak",
+        "meaning": "başlıklı, su geçirmez spor ceket",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Başlıklı, su geçirmez kumaştan spor mont.",
+    "currentMeaning": "Su geçirmez kumaştan yapılmış, genellikle başlıklı bir tür spor ceket veya mont.",
+    "story": "Anorak, Grönland'daki Eskimoların dilindeki anoraq sözcüğünden İngilizceye geçti. İngilizcede içi kürklü, başlıklı bir ceketi, yani parkayı adlandırıyordu. Türkçeye İngilizceden giren sözcük, bugün su geçirmez kumaştan yapılan başlıklı monta ad olmuştur.",
+    "firstAttestation": {
+      "source": "Milliyet - gazete",
+      "period": "1963",
+      "form": "anorak"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "anorak maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/anorak"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "anorak",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "apolet",
+    "word": "apolet",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "spatha",
+        "meaning": "kürek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "la",
+        "form": "spathula",
+        "meaning": "kürekçik, kürek kemiği",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "épaule",
+        "meaning": "omuz",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "épaulette",
+        "meaning": "omuzluk, rütbe belirten omuz işareti",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "apolet",
+        "meaning": "subay üniformasının omuz rütbe işareti",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Üniformanın omzuna takılan rütbe işareti.",
+    "currentMeaning": "Subay üniformalarının omzuna takılan, rütbeyi gösteren parça.",
+    "story": "Apoletin ataları Latincede kürek ve kürek kemiği anlamına gelen sözcüklerdir. Fransızcada bu kökten türeyen épaule omuzu, épaulette ise askerlikte rütbe belirten omuz işaretini adlandırdı. Türkçeye apolet biçiminde giren sözcük, bugün subay üniformalarının omzuna takılan rütbe parçasını anlatır.",
+    "firstAttestation": {
+      "source": "Ceride-i Askeriye - dergi",
+      "period": "1863",
+      "form": "apolet"
+    },
+    "relatives": [
+      {
+        "word": "épée",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": null,
+    "funFact": "Aynı Latince ve Eski Yunanca sözcükten İngilizce spade 'kürek' ve Fransızca épée 'enli kılıç' da türemiştir.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "apolet maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/apolet"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "apolet",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "arma",
+    "word": "arma",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "ine",
+    "chain": [
+      {
+        "language": "ine",
+        "form": "h₂er-",
+        "meaning": "uymak, eklenmek",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "la",
+        "form": "arma",
+        "meaning": "gereç, donanım, silah",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "arme",
+        "meaning": "gereç, donanım, silah, zırh",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "armes",
+        "meaning": "silahlar; askerî birliğin simgesi olan zırh şeklinde işaret",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "arma",
+        "meaning": "devletin, kentin veya kuruluşun simgesi olan resim",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Devlet, kent veya kuruluşun simgesi olan resim.",
+    "currentMeaning": "Bir devletin, hanedanın, kentin veya kuruluşun simgesi sayılan resim, harf ya da şekil.",
+    "story": "Armanın kökü, uymak ve eklenmek anlamlı bir Hint-Avrupa kökünden Latincedeki arma sözcüğüne uzanır. Fransızcada arme gereç ve silah demekti; çoğul armes ise bir askerî birliğin zırh biçimli simgesini de adlandırdı. Türkçe bu simge anlamını benimsedi ve arma bugün bir devletin veya kuruluşun resmî işaretine denir.",
+    "firstAttestation": {
+      "source": "Terakki - gazete",
+      "period": "1868",
+      "form": "arma"
+    },
+    "relatives": [
+      {
+        "word": "ars",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": [
+      "TDK sözcüğü doğrudan İtalyanca arma olarak gösterir; Nişanyan ise Latince arma'dan Fransızca armes yoluyla açıklar."
+    ],
+    "funFact": "Aynı Hint-Avrupa kökten Latince ars 'sanat, beceri' ve artus 'eklem' de gelir.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "arma maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/arma"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "arma",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "avarya",
+    "word": "avarya",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "it",
+    "ultimateOrigin": "ar",
+    "chain": [
+      {
+        "language": "ar",
+        "form": "ˁāra",
+        "meaning": "sakat ve kusurlu olmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "ar",
+        "form": "ˁawār",
+        "meaning": "kusur, hasar, çürük",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "ar",
+        "form": "ˁawāriyya",
+        "meaning": "hasarlılık, hasarlı şeyler",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "it",
+        "form": "avaria",
+        "meaning": "hasar, özellikle gemi taşımacılığında",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "avarya",
+        "meaning": "gemi veya yükün gördüğü zarar",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Geminin veya yükünün deniz yolculuğunda gördüğü zarar.",
+    "currentMeaning": "Bir deniz yolculuğunda geminin veya yükünün gördüğü zarar.",
+    "story": "Avaryanın kökünde, bir şeyin sakat ve kusurlu olmasını anlatan Arapça ˁāra fiili vardır. Buradan türeyen ˁawār kusur ve hasarı, ˁawāriyya ise hasarlılığı adlandırdı. İtalyancaya avaria olarak geçen sözcük, Türkçede geminin veya yükünün deniz yolculuğunda uğradığı zararı anlatır.",
+    "firstAttestation": {
+      "source": "Schlechta-Wssehrd — Manuel terminologique français-turque",
+      "period": "1870",
+      "form": "āvārya"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "avarya maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/avarya"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "avarya",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "balya",
+    "word": "balya",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "it",
+    "ultimateOrigin": "ine",
+    "chain": [
+      {
+        "language": "ine",
+        "form": "bʰel-",
+        "meaning": "şişmek, kabarmak",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "gem",
+        "form": "ballaz",
+        "meaning": "top",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "it",
+        "form": "balla",
+        "meaning": "top, bohça, denk",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "balya",
+        "meaning": "bağlanmış büyük ticaret dengi",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Tel veya çemberle bağlanmış büyük ticaret dengi.",
+    "currentMeaning": "Çember ve demir tellerle bağlanmış ticaret eşyası.",
+    "story": "Balyanın uzak kökü, şişmek ve kabarmak anlamlı bir Hint-Avrupa köküdür. Bundan yeniden kurulan Germence ballaz topu adlandırıyordu; İtalyancaya balla olarak geçince bohça ve denk anlamlarını da kazandı. Türkçedeki balya, çember ve tellerle sarılmış büyük ticaret dengini anlatır.",
+    "firstAttestation": {
+      "source": "Ahmed Vefik Paşa — Lehce-i Osmani",
+      "period": "1876",
+      "form": "balya"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "balya maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/balya"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "balya",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "barok",
+    "word": "barok",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "verruca",
+        "meaning": "siğil",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "pt",
+        "form": "barroco",
+        "meaning": "büyük ve tuhaf şekilli inci",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "baroque",
+        "meaning": "on yedinci ve on sekizinci yüzyıla özgü abartılı sanat akımı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "barok",
+        "meaning": "on yedinci ve on sekizinci yüzyıl sanat üslubu",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Gösterişli, abartılı resim ve mimarlık üslubu.",
+    "currentMeaning": "1600-1750 yılları arasında klasik sanatı izleyen resim ve mimarlık üslubu.",
+    "story": "Barokun kaynağı büyük ve tuhaf şekilli inciyi adlandıran Portekizce barroco sözcüğüdür; bunun Latince siğil anlamındaki verruca ile ilişkisi muhtemel görülür. Fransızcada baroque, abartılı sanat akımının adı oldu. Batı dillerinde aşağılayıcı anlamını yirminci yüzyıla dek taşıyan sözcük, Türkçeye akımın adıyla girdi.",
+    "firstAttestation": {
+      "source": "Cumhuriyet - gazete",
+      "period": "1935",
+      "form": "Barok"
+    },
+    "relatives": [],
+    "alternatives": [
+      "Nişanyan, Portekizce barroco'nun Latince verruca 'siğil' sözcüğüne bağlanmasını yalnızca muhtemel bir türeme olarak kaydeder."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "barok maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/barok"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "barok",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "bazilika",
+    "word": "bazilika",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "la",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "basileús",
+        "meaning": "kral",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "grc",
+        "form": "stoa basilikḗ",
+        "meaning": "kral revakı, Atina'da yüksek mahkeme olarak kullanılan revak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "la",
+        "form": "basilica",
+        "meaning": "Roma İmparatorluğu'nda bir tür kamu binası",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "bazilika",
+        "meaning": "sütunlarla üç salona ayrılmış büyük kilise",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Sütunlu üç salonlu, dikdörtgen planlı büyük kilise.",
+    "currentMeaning": "Ortası yüksek, yanları alçak iki sıra sütunla üç salona ayrılmış büyük kilise.",
+    "story": "Bazilikanın temelinde Eski Yunancada kral anlamına gelen basileús vardır. Atina'da yüksek mahkeme olarak kullanılan kral revakı, yani stoa basilikḗ bu sözcükten türedi; Latince basilica ise Roma'da bir tür kamu binasıydı. Türkçedeki bazilika, sütunlarla üç salona ayrılmış büyük kiliseyi anlatır.",
+    "firstAttestation": {
+      "source": "Hakimiyet-i Milliye - gazete",
+      "period": "1930",
+      "form": "Bazilika"
+    },
+    "relatives": [
+      {
+        "word": "fesleğen",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": [
+      "TDK sözcüğün kökenini İtalyanca basilica olarak gösterir; Nişanyan zinciri Latince basilica'da bitirir."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "bazilika maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/bazilika"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "bazilika",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "bağır",
+    "word": "bağır",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "baġır",
+        "meaning": "karın, gövdenin iç boşluğu; ak veya kara ciğer",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "bağır",
+        "meaning": "göğüs",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Göğüs.",
+    "currentMeaning": "İnsan gövdesinin ön yanında, boyunla karın arasında kalan bölüm; göğüs.",
+    "story": "Bağır, Eski Türkçede hem karnı ve gövdenin iç boşluğunu hem de akciğeri ya da karaciğeri adlandırıyordu. Gövdenin içini anlatan bu geniş anlam zamanla göğüste toplandı ve bugün bağır, göğüs demektir. Ok yayının orta bölümüne bağır denmesi Eski Türkçeden kalmadır; sözcük dağın orta bölümünü de anlatır.",
+    "firstAttestation": {
+      "source": "Chuastuanift: Ein Sündenbekenntnis der manichäisch",
+      "period": "900 öncesi",
+      "form": "baġrın"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": "Eski Türkçede 'büyük bağırlı' diye ciğeri büyük, kimseye boyun eğmez kişi anlatılırdı.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "bağır maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/ba%C4%9F%C4%B1r"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "bağır",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "dekan",
+    "word": "dekan",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "de",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "déka",
+        "meaning": "on",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "grc",
+        "form": "dekanós",
+        "meaning": "güvenlik görevlisi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "la",
+        "form": "decanus",
+        "meaning": "onbaşı; kilisede piskopos baş yardımcısı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "de",
+        "form": "Dekan",
+        "meaning": "üniversitede bölüm başkanı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "dekan",
+        "meaning": "fakültenin yönetiminden sorumlu profesör",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Fakültenin yönetiminden sorumlu profesör.",
+    "currentMeaning": "Üniversitelerde bir fakültenin yönetiminden sorumlu olan profesör.",
+    "story": "Dekanın kökünde Eski Yunancada on anlamına gelen déka vardır; ondan türeyen dekanós, Helenistik Mısır'da bir güvenlik görevlisinin adıydı. Geç Latincede decanus onbaşıyı ve kilisede piskoposun baş yardımcısını anlatıyordu. Almancada Dekan, üniversitede bölüm başkanı oldu ve Türkçeye oradan aktarıldı.",
+    "firstAttestation": {
+      "source": "Cumhuriyet - gazete",
+      "period": "1932",
+      "form": "dekanları"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "dekan maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/dekan"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "dekan",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "drahmi",
+    "word": "drahmi",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "el",
+    "ultimateOrigin": "ine",
+    "chain": [
+      {
+        "language": "ine",
+        "form": "dergh-",
+        "meaning": "avuçlamak, elle tutmak",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "grc",
+        "form": "drássomai",
+        "meaning": "avuçlamak, elle tutmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "grc",
+        "form": "dráχmē",
+        "meaning": "avuç, tutam; Eski Atina para birimi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "dráχmi",
+        "meaning": "Yunan para birimi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "drahmi",
+        "meaning": "Yunan para birimi",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Yunanistan'ın para birimi.",
+    "currentMeaning": "Yunanistan'da kullanılan para birimi.",
+    "story": "Drahminin kökünde Eski Yunancada avuçlamak, elle tutmak anlamına gelen drássomai fiili bulunur. Bundan türeyen dráχmē hem bir avuç ya da tutamı hem de Eski Atina'nın para birimini adlandırıyordu. Yunancada dráχmi biçimiyle Yunan para birimine ad olan sözcük, Türkçeye drahmi olarak girdi.",
+    "firstAttestation": {
+      "source": "Terakki - gazete",
+      "period": "1869",
+      "form": "drahmi"
+    },
+    "relatives": [],
+    "alternatives": [
+      "Nişanyan, Eski Yunanca drássomai fiilini Hint-Avrupa ana dilindeki dergh- köküne yalnızca muhtemel olarak bağlar."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "drahmi maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/drahmi"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "drahmi",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "dübel",
+    "word": "dübel",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "de",
+    "ultimateOrigin": "de",
+    "chain": [
+      {
+        "language": "de",
+        "form": "Dübel",
+        "meaning": "takoz",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "dübel",
+        "meaning": "vidayı duvarda tutan plastik yuva",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Vidayı duvarda tutan plastik yuva.",
+    "currentMeaning": "Vidanın daha sağlam yerleşmesi için duvardaki deliğe önceden çakılan plastik yuva.",
+    "story": "Dübelin adı, takoz anlamına gelen Almanca Dübel sözcüğüne dayanır. Almancadaki bu sözcük Germence bir biçimin devamıdır; İngilizce dowel sözcüğü de aynı kökten gelir. Türkçede ad, vidanın daha sağlam yerleşmesi için duvardaki deliğe önceden çakılan plastik yuvaya verilmiştir.",
+    "firstAttestation": {
+      "source": "Milliyet - gazete",
+      "period": "1973",
+      "form": "dubel"
+    },
+    "relatives": [
+      {
+        "word": "dowel",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "dübel maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/d%C3%BCbel"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "dübel",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "ekler",
+    "word": "ekler",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "clarus",
+        "meaning": "açık, aydınlık",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "la",
+        "form": "exclarare",
+        "meaning": "aydınlatmak, ışıtmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "éclairer",
+        "meaning": "aydınlatmak, ışıtmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "éclair",
+        "meaning": "şimşek, kıvılcım; bir tür pasta",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "ekler",
+        "meaning": "içi kremalı uzun pasta",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "İçi kremalı, üstü kaplamalı uzun pasta.",
+    "currentMeaning": "İçi krema ile doldurulmuş bir pasta türü.",
+    "story": "Eklerin atası, Latincede açık ve aydınlık anlamlı clarus kökünden türeyen exclarare fiilidir. Fransızcada éclairer aydınlatmak, éclair ise şimşek ve kıvılcım demekti. Hızlı yapıldığı ve hızla tüketildiği için pastaya da bu ad verildi; Türkçedeki ekler, içi krema dolu uzun pastayı anlatır.",
+    "firstAttestation": {
+      "source": "Özön — Türkçe-Yabancı Kelimeler Sözlüğü",
+      "period": "1961",
+      "form": "ekler"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "ekler maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/ekler"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "ekler",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "despot",
+    "word": "despot",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "el",
+    "ultimateOrigin": "ine",
+    "chain": [
+      {
+        "language": "ine",
+        "form": "déms-póti-s",
+        "meaning": "ev sahibi",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "grc",
+        "form": "despótēs",
+        "meaning": "ev sahibi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "despótis",
+        "meaning": "efendi, egemen, hükümdar",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "despot",
+        "meaning": "baskıyla yöneten hükümdar",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Ülkeyi zora ve baskıya dayanarak yöneten kimse.",
+    "currentMeaning": "Bir ülkeyi zora ve baskıya dayanarak yöneten kimse.",
+    "story": "Despotun uzak kökü, ev ve güçlü anlamlı iki Hint-Avrupa sözcüğünden yeniden kurulan bir birleşiktir. Eski Yunancada despótēs ev sahibi, Yunancada despótis efendi ve hükümdar demekti; Osmanlıcadaki ilk örnekte bir Rum hükümdarının unvanıdır. Baskıyla yöneten kimse anlamı ise sonradan Batı dillerinden geldi.",
+    "firstAttestation": {
+      "source": "Gazavat-ı Sultan Murad",
+      "period": "1444",
+      "form": "Despot"
+    },
+    "relatives": [],
+    "alternatives": [
+      "Nişanyan zinciri Yunanca despótis'te bitirir ve modern kullanımın hangi Batı dilinden alındığını belirtmez; TDK bu anlamı Fransızca despote'a bağlar."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "despot maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/despot"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "despot",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  }
+]

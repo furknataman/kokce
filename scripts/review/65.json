@@ -1,0 +1,141 @@
+[
+  {
+    "id": "alesta",
+    "verdict": "fix",
+    "objections": [
+      "chain'de Türkçeye geçen İtalyanca allesta 'hazır' halkası eksik; kaynakta alıntı ilişkisi allestire'ye değil allesta biçimine bağlanır ve TDK de allesta verir.",
+      "story'deki çekdiri tanıklıktaki eski yazımdır; TDK yazımı çektiri'dir.",
+      "story 'Evliya Çelebi ... anlatır' diyerek tanıklık kaynağını adıyla anıyor; kaynak adı story'de geçmez, tanıklık firstAttestation alanındadır."
+    ]
+  },
+  {
+    "id": "amber",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "ametist",
+    "verdict": "fix",
+    "objections": [
+      "chain[2].form ve story'deki Fransızca biçim amethyste yazılmış; doğru yazım améthyste'tir ve TDK kaydı da bu biçimi verir."
+    ]
+  },
+  {
+    "id": "anorak",
+    "verdict": "fix",
+    "objections": [
+      "story 'rüzgâra ve suya dayanıklı kumaş' diyor; kaynakta (TDK) yalnızca su geçirmeyen kumaş geçer, rüzgâra dayanıklılık dayanaksız."
+    ]
+  },
+  {
+    "id": "apolet",
+    "verdict": "fix",
+    "objections": [
+      "Kaynak zincirinin başındaki Latince spatha 'kürek' halkası atlanmış; story 'kürek ve kürek kemiği anlamına gelen sözcükler' diyerek bu halkayı da anıyor."
+    ]
+  },
+  {
+    "id": "arma",
+    "verdict": "fix",
+    "objections": [
+      "Kaynak zincirindeki Fransızca arme 'gereç, donanım, silah, zırh' türeme halkası atlanmış; story bu tekil biçimi armes'in kaynağı olarak anıyor."
+    ]
+  },
+  {
+    "id": "arya",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "avarya",
+    "verdict": "fix",
+    "objections": [
+      "Kaynak zincirinin başındaki Arapça ˁāra 'sakat ve kusurlu idi' türeme halkası atlanmış; story bu fiili kök olarak anıyor."
+    ]
+  },
+  {
+    "id": "balya",
+    "verdict": "fix",
+    "objections": [
+      "shortMeaning ve chain[3].meaning'deki 'denki', story'deki 'denkini' yanlış; TDK denk sözcüğünü -gi ile çekimler, 'dengi' ve 'dengini' olmalı."
+    ]
+  },
+  {
+    "id": "banko",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "barok",
+    "verdict": "fix",
+    "objections": [
+      "Zincirin ilk halkası ve ultimateOrigin'in dayanağı olan Latince verruca bağlantısı kaynakta 'muhtemel türeme' diye işaretli; köken kesin olmadığından confidence yüksek değil orta olmalı."
+    ]
+  },
+  {
+    "id": "bazilika",
+    "verdict": "fix",
+    "objections": [
+      "story'de «kral revakı» köşeli tırnakla yazılmış; şema Türkçe metinlerde yalnızca \" tırnağına izin verir.",
+      "chain[2].meaning'deki 'Roma imparatorluğunda' devlet adı olduğundan büyük harfle ve kesme işaretiyle 'Roma İmparatorluğu'nda' yazılmalı."
+    ]
+  },
+  {
+    "id": "bağır",
+    "verdict": "fix",
+    "objections": [
+      "firstAttestation 1073 Kaşgarî gösteriliyor, oysa kaynakta aynı sözcüğün daha eski tanıklığı var: Chuastuanift, 900 öncesi, 'baġrın' (karnı üstünde).",
+      "story'deki 'Yazıdaki ġ sesi' ifadesi çevriyazı işaretini yazıdaki bir ses gibi sunuyor ve anlam yolculuğuna bir şey katmıyor."
+    ]
+  },
+  {
+    "id": "berjer",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "branda",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "dekan",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'Hellenistik' yanlış; TDK yazımı Helenistik'tir.",
+      "Kaynak zincirinin başındaki Eski Yunanca déka 'on' türeme halkası atlanmış; story bu sözcüğü kök olarak anıyor."
+    ]
+  },
+  {
+    "id": "despot",
+    "verdict": "fix",
+    "objections": [
+      "donorLanguage el ve zincirin Yunanca despótis'ten Türkçeye inmesi, maddenin anlattığı baskıyla yöneten kimse anlamıyla çelişiyor; Nişanyan bu modern kullanımın Batı dillerinden alındığını, TDK ise Fransızca despote'tan geldiğini kaydeder.",
+      "alternatives iki kaynağı çelişiyormuş gibi sunuyor; oysa ikisi de modern anlamı Batı dillerine bağlar, Yunanca yol yalnızca 1444 tanıklığındaki Rum hükümdarı unvanını açıklar."
+    ]
+  },
+  {
+    "id": "drahmi",
+    "verdict": "fix",
+    "objections": [
+      "Kaynak zincirinin başındaki Hint-Avrupa ana dili dergh- halkası atlanmış; yayımdaki uygulamaya göre eklenmeli ve ultimateOrigin ine olmalı.",
+      "Kaynak bu halkayı 'muhtemel türeme' diye işaretliyor; belirsizlik alternatives alanına yazılmalı ve köken kesin olmadığından confidence orta olmalı."
+    ]
+  },
+  {
+    "id": "dübel",
+    "verdict": "fix",
+    "objections": [
+      "story 'Germence kök belirsizdir' diyor; kaynak Germence halkanın biçimini vermez ama belirsizlik bildirmez, ayrıca aynı cümlede Germence ile Germanik karışık kullanılmış.",
+      "alternatives'teki cümle kaynaklar arasında çelişen bir köken açıklaması değil, kaynakta dayanağı olmayan bir belirsizlik notu; null olmalı."
+    ]
+  },
+  {
+    "id": "ekler",
+    "verdict": "fix",
+    "objections": [
+      "chain'de exclarare 'açık, aydınlık' anlamıyla verilmiş; kaynakta exclarare 'a.a.' ile sonraki halka éclairer'in 'aydınlatmak, ışıtmak' anlamını alır, 'açık, aydınlık' clarus'undur.",
+      "Kaynak zincirinin başındaki Latince clarus türeme halkası atlanmış; story bu sözcüğü kök olarak anıyor."
+    ]
+  }
+]

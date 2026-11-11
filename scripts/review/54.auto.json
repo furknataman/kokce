@@ -1,0 +1,120 @@
+[
+  {
+    "id": "dolu",
+    "verdict": "check",
+    "reasons": [
+      "firstAttestation.period 1070 kaynaktaki en eski tanıklıktan (1073) eski",
+      "Nişanyan bağlantısı kaynakla farklı: https://www.nisanyansozluk.com/kelime/dolu2 (beklenen https://www.nisanyansozluk.com/kelime/dolu)"
+    ]
+  },
+  {
+    "id": "donanım",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: tr"
+    ]
+  },
+  {
+    "id": "dosya",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "dudak",
+    "verdict": "check",
+    "reasons": [
+      "donorLanguage tr kaynakla uyuşmuyor (kaynak: otk)",
+      "firstAttestation.period 1303, kaynaktaki en eski tanıklık 1300 ve o kayıt madde başını içeriyor"
+    ]
+  },
+  {
+    "id": "efendi",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "elma",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "emek",
+    "verdict": "check",
+    "reasons": [
+      "donorLanguage tr kaynakla uyuşmuyor (kaynak: otk)"
+    ]
+  },
+  {
+    "id": "empati",
+    "verdict": "check",
+    "reasons": [
+      "Maddede olup kaynak zincirinde olmayan halka: fr"
+    ]
+  },
+  {
+    "id": "enerji",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "enginar",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "ense",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "erik",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "espresso",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: en"
+    ]
+  },
+  {
+    "id": "evren",
+    "verdict": "check",
+    "reasons": [
+      "donorLanguage tr kaynakla uyuşmuyor (kaynak: otk)"
+    ]
+  },
+  {
+    "id": "fanatik",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "fasulye",
+    "verdict": "check",
+    "reasons": [
+      "firstAttestation.period 1831, kaynaktaki en eski tanıklık 1816 ve o kayıt madde başını içeriyor"
+    ]
+  },
+  {
+    "id": "fatura",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "fener",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "fesleğen",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "fidan",
+    "verdict": "ok",
+    "reasons": []
+  }
+]

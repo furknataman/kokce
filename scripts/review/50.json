@@ -31,5 +31,106 @@
     "id": "fiyasko",
     "verdict": "ok",
     "objections": []
+  },
+  {
+    "id": "şoför",
+    "verdict": "fix",
+    "objections": [
+      "chain[0].form 'calefacere/calefactor' iki biçimi birleştiriyor; tek biçim 'calefacere' olmalı.",
+      "story 'Türkçeye bu anlamıyla girdi' diyor, oysa Türkçedeki ilk tanıklık (Ahmed Hamdi, 1909) sözcüğü 'makine mühendisi' diye açıklıyor."
+    ]
+  },
+  {
+    "id": "şofben",
+    "verdict": "fix",
+    "objections": [
+      "story 'bugün sıcak su veren her gazlı ya da elektrikli cihazı kapsar' diyerek TDK tanımını aşıyor; kombi, termosifon ya da su ısıtıcısı şofben değildir.",
+      "story 'Sözcük baştan beri banyo suyunu ısıtan aletin adıydı' cümlesinin kaynakta dayanağı yok.",
+      "currentMeaning içindeki 'banyo ve mutfak için' ayrıntısı TDK tanımında yok."
+    ]
+  },
+  {
+    "id": "çay",
+    "verdict": "fix",
+    "objections": [
+      "story 'Önce yalnızca bitkiyi anlatan sözcük, zamanla içeceğin de adı oldu' diyor; oysa Farsçada iki anlam birlikte veriliyor ve Evliya Çelebi'deki ilk tanıklık sözcüğü zaten içecek olarak kullanıyor.",
+      "story Farsça yolunu kesin bilgi gibi sunuyor; Nişanyan bunu 'olabilir' diye veriyor ve doğrudan Portekizlilerden alıntı ihtimalini de anıyor, bu ihtimal alternatives alanında eksik."
+    ]
+  },
+  {
+    "id": "ekmek",
+    "verdict": "fix",
+    "objections": [
+      "chain[1].form 'ötmek/etmek' iki biçimi birleştiriyor; Türkçeye uzanan biçim olan 'etmek' tek başına yazılmalı.",
+      "firstAttestation 1073 Kaşgarî gösteriliyor, oysa kaynakta aynı sözcüğün daha eski tanıklığı var: Türkische Manichäica aus Chotscho 1-3, 900 öncesi, 'ötmek [ekmek]'.",
+      "alternatives alanındaki cümle alternatif bir köken açıklaması değil, story'deki belirsizlik notunun tekrarı; null olmalı."
+    ]
+  },
+  {
+    "id": "otobüs",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "taksi",
+    "verdict": "fix",
+    "objections": [
+      "chain[0].form 'tassō/taks-' iki biçimi birleştiriyor; tek biçim 'tassō' olmalı.",
+      "story'deki 'taximètre aletinde buluştu' ve 'taxi denince ad kısaldı' ifadeleri anlamca bozuk; kaynağa göre voiture à taximètre adı taxi biçimine kısalmıştır."
+    ]
+  },
+  {
+    "id": "okul",
+    "verdict": "fix",
+    "objections": [
+      "chain'de 'tr-new okul' ile 'tr okul' aynı biçim ve anlamla art arda yineleniyor; kaynak zincirinde tr-new halkası yok, yinelenen halka atılmalı.",
+      "funFact'teki 'Sıyasal Bilgiler Okulası' dönemin yazımı olsa da okura yazım hatası gibi görünüyor ve 'okul yerine' ifadesi anlamı bulandırıyor; funFact null olmalı."
+    ]
+  },
+  {
+    "id": "süt",
+    "verdict": "fix",
+    "objections": [
+      "story 'Bin yılı aşkın süredir' diyor, oysa ilk tanıklık 1073 tarihli ve aradan bin yıl geçmedi.",
+      "story yeniden kurulan *süd- kökünü tanıklı bir Eski Türkçe eylem gibi sunuyor; chain'de reconstructed: true olduğu story'ye de yansımalı."
+    ]
+  },
+  {
+    "id": "masa",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'yer sofrası yerine' ayrıntısı ve 'yaygınlaştıkça sözcük günlük dile iyice yerleşti' nedensellik iddiası kaynakta yok; Nişanyan yalnızca masada yeme âdetinin 19. yüzyıl başından itibaren yaygınlaştığını söyler.",
+      "funFact'teki 'Latince massa yığınından gelir' ifadesi bozuk; kaynak Latince massa sözcüğüne 'hamur topu, kütle' anlamını verir."
+    ]
+  },
+  {
+    "id": "yoğurt",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "fırtına",
+    "verdict": "fix",
+    "objections": [
+      "funFact 'fırtına ile talih birbirinin akrabasıdır' diyerek Arapça kökenli Türkçe talih sözcüğünü fırtınanın akrabası gibi gösteriyor; akraba olan Fransızca ve İngilizce fortune'dur."
+    ]
+  },
+  {
+    "id": "anahtar",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "kiraz",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "liman",
+    "verdict": "fix",
+    "objections": [
+      "chain[1].form 'limín/limáni' iki biçimi birleştiriyor; Türkçe biçime en yakın olan 'limáni' tek başına yazılmalı.",
+      "TDK yazımı 'havalimanı' bitişiktir; story ve relatives içindeki 'hava limanı' yanlış."
+    ]
   }
 ]

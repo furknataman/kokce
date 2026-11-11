@@ -1,0 +1,135 @@
+[
+  {
+    "id": "fide",
+    "verdict": "fix",
+    "objections": [
+      "story, fitón'u phytòn sözcüğünden türeyen bir sözcük diye anlatıyor; kaynakta ikisinin ilişkisi ses evrimidir, fitón aynı sözcüğün Yunancadaki biçimidir."
+    ]
+  },
+  {
+    "id": "fiş",
+    "verdict": "fix",
+    "objections": [
+      "firstAttestation 1929 Vakit kaydını ilk tanıklık gösteriyor, oysa kaynakta aynı sözcüğün kumarhane kuponu anlamında 1900 öncesine ait daha eski bir kaydı var; o kaydın eseri belirtilmediği için firstAttestation null olmalı."
+    ]
+  },
+  {
+    "id": "flamingo",
+    "verdict": "fix",
+    "objections": [
+      "chain[3].meaning değerinde eş görevli sıfat grupları arasına virgül konmamış; 'pembe tüylü, uzun bacaklı su kuşu' olmalı."
+    ]
+  },
+  {
+    "id": "format",
+    "verdict": "fix",
+    "objections": [
+      "story ve chain[2].meaning disk temizleme anlamını format sözcüğüne veriyor; kaynaktaki 1998 tanıklığında format film ve fotoğrafta boyut demektir, disketi temizlemek ise formatlamak fiilinin anlamıdır."
+    ]
+  },
+  {
+    "id": "futbol",
+    "verdict": "fix",
+    "objections": [
+      "chain[1].meaning ve story içinde 'ayaktopu' bitişik yazılmış; TDK yazımı, kaynaktaki futbol tanımında da geçtiği gibi 'ayak topu' biçiminde ayrıdır."
+    ]
+  },
+  {
+    "id": "gar",
+    "verdict": "fix",
+    "objections": [
+      "Kaynak zincirinin başındaki Hint-Avrupa ana dili *wer-¹ halkası atlanmış; yayımdaki uygulamaya göre bu halka eklenmeli ve ultimateOrigin 'ine' olmalı, funFact de zaten bu Hint-Avrupa köküne dayanıyor.",
+      "chain[2].meaning ve story içinde 'demiryolu' bitişik yazılmış; TDK yazımı, maddenin kendi currentMeaning alanında olduğu gibi 'demir yolu' biçiminde ayrıdır.",
+      "story garer'in Germence fiilden türediğini söylüyor; kaynakta Eski Fransızca bu fiili alıntılamıştır."
+    ]
+  },
+  {
+    "id": "garson",
+    "verdict": "fix",
+    "objections": [
+      "story 'Hint-Avrupa dilinin' diyor; tek bir Hint-Avrupa dili yoktur, yeniden kurulan dilin adı Hint-Avrupa ana dilidir."
+    ]
+  },
+  {
+    "id": "golf",
+    "verdict": "fix",
+    "objections": [
+      "story içindeki 'İngilizcedeki oyun adı ilk kez 1457'de İskoçya'da kaydedilmiştir' cümlesi kaynak notunun neredeyse kelimesi kelimesine kopyasıdır.",
+      "story 'Sopayla oynanan oyunun adı İngilizceye golf olarak geçti' diyerek Felemenkçe colf sözcüğünü oyun adı gibi sunuyor; kaynakta colf sopa demektir, oyun anlamı İngilizcede ortaya çıkar."
+    ]
+  },
+  {
+    "id": "göbek",
+    "verdict": "fix",
+    "objections": [
+      "story'nin üçüncü cümlesi kaynak notunun ('Diğer Türk dillerinde görülen kindik/kindük biçimine karşılık Oğuzca ve türevlerinde göbek kullanılır') neredeyse aynısıdır; özgün anlatımla yeniden yazılmalı."
+    ]
+  },
+  {
+    "id": "gök",
+    "verdict": "fix",
+    "objections": [
+      "story'nin ikinci cümlesi Orhun tanıklığını yanlış okuyor: 'üze kök teŋri' anlatımında kök yalnızca mavi rengi, teŋri ise göğü karşılar; orada renk ile gök aynı sözcükte buluşmaz.",
+      "funFact kaynak notunu neredeyse kelimesi kelimesine aktarıyor; özgün anlatımla yeniden yazılmalı."
+    ]
+  },
+  {
+    "id": "gönül",
+    "verdict": "fix",
+    "objections": [
+      "story içindeki 'gönüle dönüşen' yanlış; gönül ünlü düşmesine uğrayan bir sözcüktür, yönelme hâli gönle biçimindedir."
+    ]
+  },
+  {
+    "id": "gözlem",
+    "verdict": "fix",
+    "objections": [
+      "story'de cümle ortasındaki 'Müşahede' ve 'Observation' büyük harfle yazılmış; ikisi de cins addır ve küçük harfle yazılmalı."
+    ]
+  },
+  {
+    "id": "göğüs",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "gümrük",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "güneş",
+    "verdict": "fix",
+    "objections": [
+      "story, Ana Türkçe için yeniden kurulmuş künel biçimini tanıklı bir aşama gibi sunuyor; kaynakta künel kuramsal (yıldızlı) bir biçimdir ve zincirde de yer almıyor."
+    ]
+  },
+  {
+    "id": "güverte",
+    "verdict": "fix",
+    "objections": [
+      "story covèrta'yı cooperire fiilinin yerini tutan sözcük diye anlatıyor; kaynakta covèrta bu fiilden gelir, onun yerini tutmaz.",
+      "story, sözcüğün Türkçeye Venedikçeden geçtiğini hiç söylemiyor; kaynak aracı dili ve denizcilik terimlerinin Venedikçeden alındığını açıkça belirtiyor."
+    ]
+  },
+  {
+    "id": "hamster",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "hentbol",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "hokey",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "iletişim",
+    "verdict": "ok",
+    "objections": []
+  }
+]

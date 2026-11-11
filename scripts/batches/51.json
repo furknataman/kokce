@@ -1,0 +1,1159 @@
+[
+  {
+    "id": "adisyon",
+    "word": "adisyon",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "addere",
+        "meaning": "eklemek, aritmetikte toplama yapmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "la",
+        "form": "additio",
+        "meaning": "toplama, ekleme",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "addition",
+        "meaning": "toplam, yekûn",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "adisyon",
+        "meaning": "toplam tutarı gösteren hesap",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Toplanan tutarı gösteren hesap.",
+    "currentMeaning": "Alınan hizmetin veya ürünlerin toplam tutarının yazıldığı hesap.",
+    "story": "Adisyonun kökünde Latince addere vardır; bir şeye başka bir şey eklemek, aritmetikte toplama yapmak demekti. Bundan türeyen additio toplamayı, Fransızca addition ise toplamı ve yekûnu anlatıyordu. Türkçeye Fransızcadan geçen sözcük, toplanmış tutarı gösteren hesabı adlandırdı.",
+    "firstAttestation": {
+      "source": "Cumhuriyet - gazete",
+      "period": "1932",
+      "form": "adisyon"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "adisyon maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/adisyon"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "adisyon",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "afiş",
+    "word": "afiş",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "fr",
+    "chain": [
+      {
+        "language": "fr",
+        "form": "affiche",
+        "meaning": "duvara yapıştırılan kâğıt, poster",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "afiş",
+        "meaning": "duvara asılan resimli ilan",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Duvara asılan resimli ilan.",
+    "currentMeaning": "Bir şeyi duyurmak veya tanıtmak için hazırlanan, kalabalığın görebileceği yere asılan resimli ilan.",
+    "story": "Afişin kökü, Fransızcada duvara yapıştırılan kâğıdı ya da posteri anlatan affiche sözcüğüdür. Sözcük Türkçeye aynı nesneyle, yani duvara asılan ilanla birlikte geldi. Bugün de bir etkinliği veya ürünü duyurmak için hazırlanan, genellikle resimli ilanı adlandırır.",
+    "firstAttestation": {
+      "source": "Osmanlı Ressamlar Cemiyeti Mecmuası",
+      "period": "1911",
+      "form": "affiche"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "afiş maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/afi%C5%9F"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "afiş",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "ahtapot",
+    "word": "ahtapot",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "el",
+    "ultimateOrigin": "ine",
+    "chain": [
+      {
+        "language": "ine",
+        "form": "oḱtṓw",
+        "meaning": "sekiz",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "grc",
+        "form": "októ",
+        "meaning": "sekiz",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "oχtopódi(on)",
+        "meaning": "sekiz ayak, bir deniz canlısı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "ahtapot",
+        "meaning": "dokunaçlı bir deniz canlısı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Sekiz kollu bir deniz canlısı.",
+    "currentMeaning": "Kafadan bacaklılardan, dokunaçlı bir tür mürekkep balığı.",
+    "story": "Ahtapotun adı, Eski Yunancada sekiz demek olan októ ile ayak anlamındaki pódi sözcüklerinin birleşmesinden doğan sekiz ayak tamlamasıdır. Bu ad, sekiz uzantılı bir deniz canlısını adlandırmak için kullanıldı. Yunancadan Türkçeye geçen sözcük, bugün dokunaçlı mürekkep balığını anlatır.",
+    "firstAttestation": {
+      "source": "Evliya Çelebi — Seyahatname",
+      "period": "1665",
+      "form": "ıḫtapod"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "ahtapot maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/ahtapot"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "ahtapot",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "akrobat",
+    "word": "akrobat",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "akróbatos",
+        "meaning": "parmak uçlarında yürüyen",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "acrobate",
+        "meaning": "cambaz",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "akrobat",
+        "meaning": "beden ustalığı gösteren sanatçı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Beden ustalığıyla gösteri yapan sanatçı.",
+    "currentMeaning": "Beden ustalığı gerektiren hareketleri gösteri olarak yapan sanatçı, cambaz.",
+    "story": "Akrobatın kökünde Eski Yunanca akrós, yani uç, ile bátos, yani yürüyen, vardır. Bu iki parçadan kurulan akróbatos parmak uçlarında yürüyen kişiyi anlatırdı. Fransızcada acrobate biçimiyle cambaza dönüşen sözcük, Türkçede de beden ustalığı gösteren sanatçının adı oldu.",
+    "firstAttestation": {
+      "source": "Tanin - gazete",
+      "period": "1911",
+      "form": "akrobat"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "akrobat maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/akrobat"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "akrobat",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "alabora",
+    "word": "alabora",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "vec",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "arbor",
+        "meaning": "ağaç",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "vec",
+        "form": "albóra",
+        "meaning": "dik, kaldır",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "alabora",
+        "meaning": "geminin devrilmesi",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Geminin devrilip ters dönmesi.",
+    "currentMeaning": "Gemi, tekne veya sandal gibi deniz araçlarının devrilip yan yatması ya da ters dönmesi.",
+    "story": "Alabora, Venedikçede gemicilerin kullandığı albóra çağrısına, yani dik, kaldır anlamındaki söze dayanır. Bu çağrının ve alborar fiilinin ağaçla, yani direkle ilişkili olması muhtemel görülür. Türkçede ise gemi devrilip altı üstüne gelince alabora oldu denir; iki anlam arasındaki bağ belirsizdir.",
+    "firstAttestation": {
+      "source": "Kahane & Tietze — The Lingua Franca in the Levant",
+      "period": "1874",
+      "form": "alabora"
+    },
+    "relatives": [],
+    "alternatives": [
+      "Nişanyan, Latince arbor sözcüğüyle ilişkiyi muhtemel sayar.",
+      "Nişanyan, direk kaldırmak ile geminin devrilmesi anlamları arasındaki ilişkinin muğlak olduğunu belirtir.",
+      "TDK köken olarak İtalyancayı gösterir; Nişanyan Venedikçe biçimini verir."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "alabora maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/alabora"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "alabora",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "albüm",
+    "word": "albüm",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "albus",
+        "meaning": "beyaz",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "la",
+        "form": "album",
+        "meaning": "beyaz şey, beyaz kâğıt, boş sayfa",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "album",
+        "meaning": "boş yapraklardan oluşan kitap, ciltli defter",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "albüm",
+        "meaning": "fotoğraf, pul gibi şeylerin saklandığı defter",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Fotoğraf ve pul saklanan defter.",
+    "currentMeaning": "Fotoğraf, pul gibi nesnelerin dizilip saklanması için hazırlanmış defter türü.",
+    "story": "Albümün kökü Latince albus, yani beyazdır. Bundan türeyen album beyaz şeyi, boş sayfayı adlandırırdı. Fransızcada boş yapraklardan oluşan ciltli defter anlamını alan sözcük Türkçeye geçti ve fotoğraf, pul gibi şeylerin dizilip saklandığı defterin adı oldu.",
+    "firstAttestation": {
+      "source": "Şemseddin Sami — Kamusü'l A'lâm",
+      "period": "1889",
+      "form": "albüm"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "albüm maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/alb%C3%BCm"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "albüm",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "ambulans",
+    "word": "ambulans",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "ambulare",
+        "meaning": "gezmek, dolaşmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "hôpital ambulant",
+        "meaning": "gezici hastane",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "ambulance",
+        "meaning": "tıbbi cankurtaran",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "ambulans",
+        "meaning": "hasta taşıyan cankurtaran aracı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Hasta taşıyan cankurtaran aracı.",
+    "currentMeaning": "Hasta ve yaralıları hastaneye taşımak için donatılmış cankurtaran aracı.",
+    "story": "Ambulansın kökünde Latince ambulare, yani gezmek ve dolaşmak vardır. Fransızcada hôpital ambulant, yani gezici hastane denen yapıdan ambulance çıktı. Türkçede sözcüğün ilk görüldüğü kullanım seyyar hastanedir; daha sonra cankurtaran otomobilini de adlandırmıştır.",
+    "firstAttestation": {
+      "source": "Tercüman-ı Hakikat - gazete",
+      "period": "1879",
+      "form": "ambülans"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "ambulans maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/ambulans"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "ambulans",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "ampul",
+    "word": "ampul",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "amphoreús",
+        "meaning": "testi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "la",
+        "form": "ampulla",
+        "meaning": "testi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "ampoule",
+        "meaning": "şişecik",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "ampul",
+        "meaning": "ışık veren cam şişe",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Işık veren cam şişe.",
+    "currentMeaning": "İçindeki iletkeni elektrik akımıyla akkor hâle getirip ışık veren, havası boşaltılmış cam şişe.",
+    "story": "Ampulün kökü, Eski Yunancada testiyi anlatan amphoreús sözcüğüdür. Latincede ampulla biçimine ulaşan ad, Fransızcada ampoule olarak şişecik anlamını aldı. Türkçede sözcük hem ilaç şişeciği hem de elektrik akımıyla ışık veren cam şişe olarak geçer; küçük bir kabın adı böylece ışığın da adı oldu.",
+    "firstAttestation": {
+      "source": "Mufassal Müfredat-ı Tıbb ve Fenn-i Tedavi",
+      "period": "1889",
+      "form": "ampuller"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "ampul maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/ampul"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "ampul",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "ana",
+    "word": "ana",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "ana",
+        "meaning": "anne",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "ana",
+        "meaning": "anne",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Çocuğunu doğuran kadın; anne.",
+    "currentMeaning": "Çocuğu olan kadının çocuğuna göre adı; anne.",
+    "story": "Ana, kökünü çocuk dilindeki na-na gibi seslerden alan çok eski bir sözcüktür. Eski Türkçede de bugünkü gibi anne demekti ve anlamı bu kadar uzun sürede değişmemiştir. Anadan doğma gibi deyimlerde ve ana ağlamak gibi söyleyişlerde sözcüğün eski kullanımı hâlâ yaşar.",
+    "firstAttestation": {
+      "source": "Türkische Turfantexte 1-9",
+      "period": "900 öncesi",
+      "form": "anasın"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": "Eski Türkçede anne için daha resmî karşılık ög sözcüğüydü.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "ana maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/ana"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "ana",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "antoloji",
+    "word": "antoloji",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "anthología",
+        "meaning": "çiçek derleme, çiçek destesi, şiir derlemesi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "anthologie",
+        "meaning": "edebî derleme",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "antoloji",
+        "meaning": "seçki",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Seçilmiş yazılardan oluşan derleme.",
+    "currentMeaning": "Bir yazarın ya da birçok yazarın seçilmiş yazılarını bir araya getiren kitap.",
+    "story": "Antolojinin adı, Eski Yunancada çiçek anlamındaki ánthos ile derlemek ve seçmek anlamındaki légō kökünden kurulmuştur. Anthología önce çiçek destesi demekti, sonra mecazla şiir derlemesine ad oldu. Fransızca anthologie üzerinden Türkçeye geçen sözcük, seçilmiş yazıların toplandığı seçkiyi anlatır.",
+    "firstAttestation": {
+      "source": "Servet-i Fünun - dergi",
+      "period": "1911",
+      "form": "antolojisi"
+    },
+    "relatives": [
+      {
+        "word": "eklektik",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "antoloji maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/antoloji"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "antoloji",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "arpa",
+    "word": "arpa",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "arpa",
+        "meaning": "bir tahıl",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "arpa",
+        "meaning": "buğdaygillerden bir tahıl bitkisi",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Buğdaygillerden bir tahıl bitkisi.",
+    "currentMeaning": "Buğdaygillerden, tanesi için yetiştirilen bir tahıl bitkisi.",
+    "story": "Arpa, Eski Türkçeden beri bir tahılın adıdır ve biçimi neredeyse hiç değişmeden günümüze gelmiştir. Aynı sözcük Türk dillerinde arpa, arba ve arva diye de söylenir. Osmanlıda hayvan yemi için ayrılan ödeneğe de arpalık denmesi, adın tahıldan ödeneğe uzanan yolunu gösterir.",
+    "firstAttestation": {
+      "source": "Kaşgarî — Divan-i Lugati't-Türk",
+      "period": "1073",
+      "form": "arpa"
+    },
+    "relatives": [
+      {
+        "word": "arpalık",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "arpa maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/arpa"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "arpa",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "ata",
+    "word": "ata",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "ata",
+        "meaning": "baba, dede",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "ata",
+        "meaning": "soyun geçmişteki büyükleri",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Baba ya da dede; soyun eski büyüğü.",
+    "currentMeaning": "Büyükbabadan başlayarak geriye doğru uzanan soyun her bir büyüğü.",
+    "story": "Ata, çocuk dilindeki at-ta gibi seslerden doğmuş bir sözcüktür. Eski Türkçede baba ve dede anlamına geliyordu; Uygur metinlerinde babası anlamında atası biçiminde geçer. Bugün büyükbabadan başlayıp geriye doğru uzanan soyun bütün büyükleri için kullanılır.",
+    "firstAttestation": {
+      "source": "Uigurica I-IV",
+      "period": "1000 öncesi",
+      "form": "atası"
+    },
+    "relatives": [
+      {
+        "word": "atasözü",
+        "relation": "birleşik"
+      }
+    ],
+    "alternatives": null,
+    "funFact": "Daha eski edebî dilde baba için kaŋ sözü kullanılırdı; ata bu sözün yerini almıştır.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "ata maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/ata"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "ata",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "avlu",
+    "word": "avlu",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "el",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "aulḗ",
+        "meaning": "çitle çevrili alan, ağıl, avlu",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "avlí",
+        "meaning": "çitle çevrili alan, ağıl, avlu",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "avlu",
+        "meaning": "yapının ortasındaki açık alan",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Binanın ortasındaki açık alan.",
+    "currentMeaning": "Bir yapının ortasında kalan, üstü açık ve duvarla çevrili alan.",
+    "story": "Avlunun kökü, Homeros'tan beri kayıtlı olan Eski Yunanca aulḗ sözcüğüdür; çitle çevrili alan ve ağıl demekti. Yunancada avlí biçimine gelen ad Türkçeye avlu olarak girdi. Eski Türkçe metinlerde havlı gibi yazılan sözcük bugün yapının ortasındaki duvarla çevrili açık alanı anlatır.",
+    "firstAttestation": {
+      "source": "Ahmed b. Kadı-i Manyas — Gülistan terc.",
+      "period": "1429",
+      "form": "ḥavlüŋ"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "avlu maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/avlu"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "avlu",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "ay",
+    "word": "ay",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "āy",
+        "meaning": "gök cismi ve süre birimi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "ay",
+        "meaning": "gök cismi ve süre birimi",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Gök cismi ve zaman birimi.",
+    "currentMeaning": "Dünya'nın çevresinde dönen doğal uydu ve bir yılın on iki bölümünden her biri.",
+    "story": "Ay, Eski Türkçede gökteki cismin ve süre biriminin ortak adıydı. Orhun Yazıtlarında köpek yılı onuncu ay biçiminde bir takvim ifadesinde de geçer. Bu iki anlam on iki yüzyıldan uzun süredir aynı sözcükle taşınır ve ay tutulması, ay çiçeği gibi söyleyişlerde de sürer.",
+    "firstAttestation": {
+      "source": "Orhun Yazıtları",
+      "period": "735",
+      "form": "ay"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "ay maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/ay"
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "ayak",
+    "word": "ayak",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "adak",
+        "meaning": "ayak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "ayak",
+        "meaning": "bacağın yere basan alt bölümü",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Bacağın yere basan alt bölümü.",
+    "currentMeaning": "Bacağın bilekten aşağıdaki, yere basan kısmı.",
+    "story": "Ayağın Eski Türkçedeki biçimi adak'tı; Orhun Yazıtlarındaki Türk boyları ayak sürüdü cümlesinde bu biçimle geçer. Oğuzlarda adak'taki d sesi y'ye dönüşünce sözcük ayak diye söylenmeye başlandı. Anlamı on iki yüzyıldan uzun süredir bacağın bilekten aşağıdaki, yere basan bölümüdür.",
+    "firstAttestation": {
+      "source": "Orhun Yazıtları",
+      "period": "735",
+      "form": "adak"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": "Eski Türkçede kadeh anlamında da bir ayak sözcüğü vardı, ancak o ayrı bir sözcüktür.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "ayak maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/ayak"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "ayak",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "ayran",
+    "word": "ayran",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "adır-",
+        "meaning": "ayırmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "otk",
+        "form": "ayrān",
+        "meaning": "süt kökenli bir içecek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "ayran",
+        "meaning": "yağı alınmış sütten veya yoğurttan yapılan içecek",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Süt ürününden yapılan sulu içecek.",
+    "currentMeaning": "Süt veya yoğurdun yayıkta çalkalanıp yağı alınmasıyla kalan sulu bölüm.",
+    "story": "Ayran, Eski Türkçede süt kökenli bir içeceğin adıydı ve ilk tanıklığında zaten bu anlamdadır. Sözcüğün ayırmak anlamındaki adır- fiiline bağlanması muhtemel görülür. Oğuzca ve Kıpçakçadan diğer Türk dillerine yayılan bu kültür sözcüğü bugün yayıkta yağı alınmış sulu bölümü anlatır.",
+    "firstAttestation": {
+      "source": "Kaşgarî — Divan-i Lugati't-Türk",
+      "period": "1073",
+      "form": "ayrān"
+    },
+    "relatives": [],
+    "alternatives": [
+      "Nişanyan, sözcüğün adır- (ayırmak) fiilinden türemiş olmasını muhtemel sayar."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "ayran maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/ayran"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "ayran",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "ağız",
+    "word": "ağız",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "aġıŕ",
+        "meaning": "ağız",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "otk",
+        "form": "aġız",
+        "meaning": "beslenme ve seslenme organı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "ağız",
+        "meaning": "yeme ve konuşma organı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Yeme ve konuşma organı.",
+    "currentMeaning": "Yüzde bulunan, besinlerin alındığı ve sesin çıkarıldığı organ.",
+    "story": "Ağzın kökü, Ana Türkçe için yeniden kurulan aġıŕ biçimine uzanır. Eski Türkçedeki aġız hem insan ve hayvanın yeme ve seslenme organını hem de nehrin, su tulumunun, testinin ya da kuyunun ağzını adlandırıyordu. Bu iki kullanım bugün de aynı sözcükte yaşar.",
+    "firstAttestation": {
+      "source": "Irk Bitig",
+      "period": "900 öncesi",
+      "form": "ağzı"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": "Türkçede ağız yazılışlı üç ayrı sözcük vardır: organ, yeni doğurmuş hayvanın ilk sütü ve ilk ağızda deyimindeki Farsça başlangıç sözü.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "ağız maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/a%C4%9F%C4%B1z"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "ağız",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "aş",
+    "word": "aş",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "āş",
+        "meaning": "yemek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "aş",
+        "meaning": "yemek",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Yemek.",
+    "currentMeaning": "Pişirilerek hazırlanan yiyecek; yemek.",
+    "story": "Aş, Eski Türkçede yemek demekti ve Orhun Yazıtlarında aşsız biçiminde, yani yiyeceksiz anlamında yer alır. Aşçı gibi türevleri on birinci yüzyıl metinlerinde de görülür. Farsça āş ile bağı tartışılmış, ancak eski İran dillerinde gösterilen tanıklıklar ikna edici bulunmamıştır.",
+    "firstAttestation": {
+      "source": "Orhun Yazıtları",
+      "period": "735",
+      "form": "aşsız"
+    },
+    "relatives": [
+      {
+        "word": "aşçı",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": [
+      "Nişanyan, Farsça āş ile köken bağının tartışıldığını belirtir; Farsça sözcük için eski İrani dillerde gösterilen tanıklıkları ikna edici bulmaz."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "aş maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/a%C5%9F"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "aş",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "bacak",
+    "word": "bacak",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "bāka",
+        "meaning": "kurbağa",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "otk",
+        "form": "bāḳaçuk",
+        "meaning": "kurbağacık, pazu kası, at ayağının aşık bölümü",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "bacak",
+        "meaning": "kasıktan tabana uzanan vücut bölümü",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Kasıktan tabana uzanan vücut bölümü.",
+    "currentMeaning": "Vücudun kasıktan tabana kadar uzanan bölümü.",
+    "story": "Bacağın kökü, Eski Türkçede kurbağa anlamındaki bāka sözcüğüdür. Bundan türeyen bāḳaçuk kurbağacık demekti ve pazu kasıyla at ayağının aşık bölümüne ad oldu. Orta Türkçede at ve koyun bacağının alt bölümü için kullanılan sözcük, sonunda kasıktan tabana uzanan bölümün adına genişledi.",
+    "firstAttestation": {
+      "source": "Peter Golden — The Rasulid Hexaglot",
+      "period": "1377 öncesi",
+      "form": "baycek"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": "Latincede de benzer bir yol vardır: musculus hem farecik hem de kol ve baldır kası anlamına gelirdi.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "bacak maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/bacak"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "bacak",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "bagaj",
+    "word": "bagaj",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "tr",
+    "chain": [
+      {
+        "language": "tr",
+        "form": "boğça",
+        "meaning": "bohça",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "bagage",
+        "meaning": "yolculukta taşınan ağırlık, eşya ve edevat",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "bagaj",
+        "meaning": "yolcunun yanındaki eşya",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Yolcunun yanındaki eşya.",
+    "currentMeaning": "Yolcunun yanında götürdüğü giyim ve benzeri eşya.",
+    "story": "Bagajın adı Fransızca bagage sözcüğünden gelir ve yolculukta taşınan eşyayı anlatır. Sözcüğün, Türkçedeki boğça yani bohça sözcüğünden Batı dillerine geçmiş olması güçlü olasılıktır. Türkçeye bu yoldan geri dönen sözcük, bugün yolcunun beraberinde götürdüğü eşyanın adıdır.",
+    "firstAttestation": {
+      "source": "Kâzım Karabekir — Günlükler",
+      "period": "1914",
+      "form": "Bagaj"
+    },
+    "relatives": [
+      {
+        "word": "bagaje",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": [
+      "Nişanyan, Batı dillerindeki sözcüğün İspanyolca veya İtalyanca üzerinden Türkçeden alıntı olmasını güçlü olasılık sayar ve Batılı kaynaklardaki etimolojileri inandırıcı bulmaz.",
+      "Nişanyan, boğça sözcüğünün Arapça būḳca ile ilişkisini tahmine dayalı veya tartışmalı sayar."
+    ],
+    "funFact": "İngilizcedeki bag sözcüğü, baggage sözcüğünden geri türetilmiştir.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "bagaj maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/bagaj"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "bagaj",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  }
+]

@@ -1,4 +1,4 @@
-# Köken — Üretim Prompt'u (v13)
+# Köken — Üretim Prompt'u (v14)
 
 Sen Türkçe tarihsel dil bilimi ve etimoloji uzmanısın. Aşağıdaki kelimeler için
 bir mobil uygulamanın içerik veri setini üreteceksin. Çıktın doğrudan
@@ -26,6 +26,281 @@ kaynak şöyle yazılır:
 `{"name": "Kubbealtı Lugatı", "ref": "<kelime> maddesi", "url": "<verilen bağlantı>"}`.
 
 {{SOURCES}}
+
+## Yayımdaki içeriğin standardı
+
+Yeni maddeler yayımdaki maddelerden **ayırt edilemeyecek**: aynı uzunluk, aynı
+üslup, aynı yoğunluk. Ölçüler yayımdaki gündelik maddelerden çıkarıldı (v14,
+10 Kasım 2026):
+
+- `story`: **3 cümle** (en çok 4), **250-320 karakter**. Doğrudan kelimenin
+  kökeniyle açılır ("Garajın çıkış noktası…", "Poğaçanın adı…"). Tek bir anlam
+  yolculuğu anlatılır: kaynak → aktarım → bugünkü anlam.
+- **Kayıt anlatımı yok.** "1924 tarihli bir sözlükte", "ilk kaydında", "ilk
+  tanıklıkta", "bir gazetede geçer", "Kaşgarî kaydeder", "tanıklı değildir" gibi
+  belge, sözlük, yazar ve kayıt yılı anlatımı yazılmaz; tanıklık
+  `firstAttestation` alanındadır. Yüzyıl düzeyinde giriş zamanı ("16. yüzyılda
+  denizcilik diliyle girdi") kullanılabilir. Tarih tarih kronoloji, aday biçim
+  listesi yok.
+- Kaynakta dayanağı olmayan olgu, neden ya da çıkarım ("baştan beri", "önce
+  yalnızca…", "belki de bu yüzden") yazılmaz. Tanıklıkla çelişen anlam anlatısı
+  kurulmaz. Belirsiz aktarım yolu kesin sunulmaz; belirsizlik `alternatives`
+  alanına yazılır.
+- `shortMeaning` ~50 karakter; `currentMeaning` **tek cümle**, ~90 karakter.
+- `funFact`: varsayılan `null`; partideki maddelerin **en çok üçte birinde**,
+  yalnızca şaşırtıcı, somut ve `story`'de geçmeyen bilgi için. Akraba olmayan
+  sözcükleri akraba gibi göstermez.
+- `chain`: yalnızca aktarım halkaları, çoğunlukla 3 adım. `form` tek biçimdir
+  (`calefacere/calefactor` gibi birleştirilmez). Aynı dilde art arda, anlamı
+  değişmeyen ses evrimi adımları ayrı halka yapılmaz. Son halka **`tr`**;
+  `tr-new` ile `tr` aynı sözcük için art arda yazılmaz.
+- `formationType: "öz"` maddelerde `donorLanguage` **`null`**.
+- `relatives`: yayımdaki maddelerin yaklaşık yarısında 1-2 akraba var. `türev`
+  ve `birleşik` yalnızca TDK'de madde başı olan yaygın sözcüklerdir;
+  `eş köken` ve `akraba` yalnızca kaynakta dayanağı olanlardır. Kesin akraba
+  yoksa `[]`.
+- Madde başına sıkışık JSON ~1,5 KB'ı geçmez (uygulama 2 MB üstü kataloğu
+  reddeder).
+
+Yayımdaki dört örnek (biçim ve uzunluk ölçüsü olarak al, içeriğini kopyalama):
+
+```json
+[
+ {
+  "id": "garaj",
+  "word": "garaj",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "fr",
+  "ultimateOrigin": "fr",
+  "chain": [
+   {
+    "language": "fr",
+    "form": "garer/guarer",
+    "meaning": "koruma altında tutmak",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "fr",
+    "form": "garage",
+    "meaning": "taşıtı kapalı yerde tutma işi ve bunun yapıldığı yer",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "garaj",
+    "meaning": "taşıtların bırakıldığı kapalı yer",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Taşıtların konulduğu üstü kapalı yer.",
+  "currentMeaning": "Otomobil ve benzeri araçların park edilip korunduğu kapalı veya üstü örtülü alan.",
+  "story": "Garajın çıkış noktası bir bina değil, Fransızcada korumayı anlatan garer/guarer eylemidir. Bundan türeyen garage, tekneyi ya da başka bir taşıtı kapalı yerde tutma işini ve bu iş için ayrılan yeri adlandırmıştır. Türkçe, eylemden mekâna geçen bu adın araçlara ayrılmış yer anlamını benimsemiştir.",
+  "firstAttestation": {
+   "source": "İlan-ı Ticaret",
+   "period": "1920",
+   "form": "Garaj"
+  },
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "Nişanyan Sözlük",
+    "ref": "garaj maddesi",
+    "url": "https://www.nisanyansozluk.com/kelime/garaj"
+   },
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "garaj",
+    "url": null
+   }
+  ],
+  "confidence": "yüksek"
+ },
+ {
+  "id": "poğaça",
+  "word": "poğaça",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "it",
+  "ultimateOrigin": "la",
+  "chain": [
+   {
+    "language": "la",
+    "form": "focus",
+    "meaning": "ocak ve ateş",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "la",
+    "form": "panis focaceus",
+    "meaning": "ocakta veya külde pişirilen ekmek",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "it",
+    "form": "focaccia",
+    "meaning": "kül içinde pişirilen küçük hamur işi",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "poğaça",
+    "meaning": "peynir veya kıyma gibi içlerle hazırlanan tuzlu çörek",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Peynir veya kıyma gibi içlerle hazırlanan tuzlu çörek.",
+  "currentMeaning": "Peynir, kıyma ve benzeri malzemelerle doldurularak yapılan bir çeşit tuzlu çörek.",
+  "story": "Poğaçanın adı, Latincede ocağı ve ateşi adlandıran focus köküne kadar uzanır. Geç Latince panis focaceus aşamasından İtalyanca focaccia biçimine ulaşan ad, külde pişirilen küçük hamur işine bağlandı. Türkçede poğaça olarak yerleşen sözcük, bugün çeşitli içlerle hazırlanan tuzlu çöreği adlandırır.",
+  "firstAttestation": {
+   "source": "Ömer L. Barkan, Osmanlı İmparatorluğunda Zirai Ekonomi...",
+   "period": "1600 öncesi",
+   "form": "boğaça"
+  },
+  "relatives": [
+   {
+    "word": "fougasse",
+    "relation": "eş köken"
+   },
+   {
+    "word": "hogaza",
+    "relation": "eş köken"
+   }
+  ],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "Nişanyan Sözlük",
+    "ref": "poğaça maddesi",
+    "url": "https://www.nisanyansozluk.com/kelime/po%C4%9Fa%C3%A7a"
+   },
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "poğaça",
+    "url": null
+   }
+  ],
+  "confidence": "yüksek"
+ },
+ {
+  "id": "çiy",
+  "word": "çiy",
+  "rarity": "az-bilinen",
+  "partOfSpeech": "isim",
+  "formationType": "öz",
+  "donorLanguage": null,
+  "ultimateOrigin": "trk",
+  "chain": [
+   {
+    "language": "trk",
+    "form": "yi",
+    "meaning": "nem, ıslaklık",
+    "period": null,
+    "reconstructed": true
+   },
+   {
+    "language": "otk",
+    "form": "çî",
+    "meaning": "nem, ıslaklık; nemli, ıslak",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "çiy",
+    "meaning": "yüzeylerde yoğunlaşan su damlacıkları",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Havadaki su buharının yüzeylerde oluşturduğu damlacıklar.",
+  "currentMeaning": "Havadaki su buharının soğuyan yüzeylerde yoğunlaşmasıyla oluşan küçük su damlaları.",
+  "story": "Çiyin geçmişi, Ana Türkçe için yeniden kurulan yi biçimine uzanır. Eski Türkçedeki çî hem ıslaklığın adıydı hem de nemli bir yeri niteleyebiliyordu. Bugünkü çiy, bu geniş nem kavramının içinden belirli bir görünümü, yüzeylerde biriken küçük su damlalarını adlandırır.",
+  "firstAttestation": {
+   "source": "Kaşgarî — Divan-i Lugati't-Türk",
+   "period": "1073",
+   "form": "çî"
+  },
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "Nişanyan Sözlük",
+    "ref": "çiy maddesi",
+    "url": "https://www.nisanyansozluk.com/kelime/%C3%A7iy"
+   }
+  ],
+  "confidence": "orta"
+ },
+ {
+  "id": "kıvanç",
+  "word": "kıvanç",
+  "rarity": "az-bilinen",
+  "partOfSpeech": "isim",
+  "formationType": "türeme",
+  "donorLanguage": "tr",
+  "ultimateOrigin": "tr",
+  "chain": [
+   {
+    "language": "tr",
+    "form": "kıvan-",
+    "meaning": "övünmek, gururlanmak",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "kıvanç",
+    "meaning": "övünç, gurur",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Bir başarı veya değer karşısında duyulan gurur.",
+  "currentMeaning": "Kişinin kendisiyle veya değer verdiği biriyle övünmesinden doğan duygu.",
+  "story": "Kıvanç, Türkçedeki kıvanmak eylemini bir duygunun adına dönüştürür. Eski kullanımında şan ve yücelik çevresinde dolaşan sözcük, bugün bir başarıyla göğsün kabarmasını anlatır. Kullanımı geriledikten sonra Dil Devrimi döneminde yeniden yaygınlaşmıştır.",
+  "firstAttestation": {
+   "source": "Codex Cumanicus",
+   "period": "1303",
+   "form": "koançi"
+  },
+  "relatives": [
+   {
+    "word": "kıvanmak",
+    "relation": "akraba"
+   }
+  ],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "Nişanyan Sözlük",
+    "ref": "kıvanç maddesi",
+    "url": "https://www.nisanyansozluk.com/kelime/k%C4%B1van%C3%A7"
+   },
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "kıvanç maddesi",
+    "url": null
+   }
+  ],
+  "confidence": "orta"
+ }
+]
+```
 
 ## Katı kurallar
 

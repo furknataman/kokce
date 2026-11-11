@@ -1,0 +1,66 @@
+[
+  {
+    "id": "şalter",
+    "word": "şalter",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "de",
+    "ultimateOrigin": "gem",
+    "chain": [
+      {
+        "language": "gem",
+        "form": "skald-",
+        "meaning": "iterek değiştirmek",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "de",
+        "form": "schalten",
+        "meaning": "iterek değiştirmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "de",
+        "form": "Schalter",
+        "meaning": "aç-kapa anahtarı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "şalter",
+        "meaning": "aç-kapa anahtarı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Açıp kapatmaya yarayan anahtar.",
+    "currentMeaning": "Bir devreyi açıp kapatmaya yarayan anahtar düzeneği.",
+    "story": "Şalterin uzak kökü, Germencede yeniden kurulan skald- biçimine dayanır. Almancada schalten, bir şeyi iterek değiştirmek demekti; bu eylemden aç-kapa anahtarını anlatan Schalter türedi. Türkçe bu adı Almancadan aldı ve elektrik akımını açıp kapayan anahtar için kullanır.",
+    "firstAttestation": {
+      "source": "Cumhuriyet - gazete",
+      "period": "1932",
+      "form": "şalter"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "şalter maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/%C5%9Falter"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "şalter",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  }
+]

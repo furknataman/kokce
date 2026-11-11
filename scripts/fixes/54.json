@@ -1,0 +1,858 @@
+[
+  {
+    "id": "donanım",
+    "word": "donanım",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "tr",
+    "chain": [
+      {
+        "language": "tr",
+        "form": "donan-",
+        "meaning": "giyinip kuşanmak, süslenmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "donanım",
+        "meaning": "bir direğe ait halat, makara gibi araçlar",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Gemi takımı; bilgisayarın fiziksel parçaları.",
+    "currentMeaning": "Gemi direğine bağlı halat ve makara gibi araçlar ile bir bilgisayar sisteminin fiziksel parçaları.",
+    "story": "Donanım, Türkçedeki donan- fiilinden türetilmiş bir addır. Önceleri bir gemi direğine ya da serene bağlı halat, makara gibi takımı anlatıyordu. Sonradan yazılım sözcüğüyle yan yana, İngilizce hardware karşılığı olarak kullanılan donanım, gemi takımından bilgisayarın fiziksel parçalarına uzandı.",
+    "firstAttestation": {
+      "source": "Şemseddin Sami — Kamus-ı Türki",
+      "period": "1900",
+      "form": "donanım"
+    },
+    "relatives": [
+      {
+        "word": "donanmak",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "donanım maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/donan%C4%B1m"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "donanım",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "dudak",
+    "word": "dudak",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "otk",
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "tut-",
+        "meaning": "tutmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "otk",
+        "form": "tutak",
+        "meaning": "gaga, dudak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "dudak",
+        "meaning": "ağzın kenarlarından her biri",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Ağzın alt ve üst kenarlarından her biri.",
+    "currentMeaning": "Ağzın, dişleri örten ve dışarıya doğru kıvrılan üst ve alt kenarlarından her biri.",
+    "story": "Dudağın kökünde Eski Türkçe tut- fiili vardır; sözcük bu fiilden, yeniden kurulan tutğak biçimi üzerinden gelişmiştir. Orta Türkçede tutak hem gagayı hem dudağı anlatıyordu. Ses evrimiyle bugünkü biçimine ulaşan dudak, artık yalnızca ağzın alt ve üst kenarlarını adlandırır.",
+    "firstAttestation": {
+      "source": "İbni Mühenna — Lugat",
+      "period": "1300",
+      "form": "dudak"
+    },
+    "relatives": [
+      {
+        "word": "tutmak",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "dudak maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/dudak"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "dudak",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "efendi",
+    "word": "efendi",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "el",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "authéntēs",
+        "meaning": "vekil olmayan, asıl yetki sahibi kişi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "avthéndis",
+        "meaning": "saygıdeğer kişi, üstat; Bizans'ta saygı unvanı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "efendi",
+        "meaning": "özel adlardan sonra kullanılan bir unvan",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Özel adlardan sonra getirilen bir saygı unvanı.",
+    "currentMeaning": "Bey unvanından farklı olarak özel adlardan sonra kullanılan, ikinci derecede bir unvan.",
+    "story": "Efendi, Eski Yunancada vekil olmayan, asıl yetki sahibi kişiyi anlatan authéntēs sözcüğüne dayanır. Orta Yunancada avthéndis biçimine ulaşınca Bizans'ta saygıdeğer kişi, üstat için kullanılan unvan oldu. Türkçeye bu unvan olarak geçti; bugün özel adlardan sonra getirilen ikinci derecede bir unvandır.",
+    "firstAttestation": {
+      "source": "Mevlana Celaleddin Rumi",
+      "period": "1273 öncesi",
+      "form": "efendi"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": "Mevlâna'nın kızı Melike Hatun'a 13. yüzyılda Rumca efendipula lakabının verildiği aktarılır.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "efendi maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/efendi"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "efendi",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "elma",
+    "word": "elma",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "alma",
+        "meaning": "elma",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "elma",
+        "meaning": "gülgillerden, pembe veya beyaz çiçekli ağaç ve meyvesi",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Gülgillerden bir ağaç ve onun meyvesi.",
+    "currentMeaning": "Gülgillerden, çiçekleri pembe veya beyaz olan bir ağaç ya da bu ağacın yuvarlak meyvesi.",
+    "story": "Elmanın en eski biçimi, yalnız Oğuz ağzında kullanılan alma sözcüğüdür; ses evrimiyle elma oldu. Aynı dönemde başka Türk ağızları meyveye almıla diyordu. Adın Eski Yunanca mēlon ve Latince mālum ile ortak bir kaynaktan gelmesi güçlü olasılıktır; Bronz Çağı'nda İç Batı Asya'dan yayılan meyve, adını da taşımış olabilir.",
+    "firstAttestation": {
+      "source": "Kaşgarî — Divan-i Lugati't-Türk",
+      "period": "1073",
+      "form": "alma"
+    },
+    "relatives": [
+      {
+        "word": "almıla",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": [
+      "Nişanyan, adın Yunanca mēlon ve Latince mālum ile ortak bir kaynaktan alınmasını güçlü olasılık sayar; M. Erdal bir Hint-İran kaynağı üzerinde durur."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "elma maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/elma"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "elma",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "emek",
+    "word": "emek",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "otk",
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "emig",
+        "meaning": "göğüs",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "otk",
+        "form": "emge-",
+        "meaning": "zorluk çekmek, göğüslemek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "otk",
+        "form": "emgek",
+        "meaning": "zahmet, eziyet",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "emek",
+        "meaning": "bir işe harcanan beden ve kafa gücü",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Bir işe harcanan beden ve kafa gücü.",
+    "currentMeaning": "Bir işin yapılması için harcanan beden ve kafa gücü.",
+    "story": "Emeğin kökünde, Eski Türkçede em- fiilinden türeyen ve göğüs anlamına gelen emig sözcüğü vardır. Bu addan yapılan emge- fiili zorluğu göğüslemek, zahmet çekmek demekti; fiilden de emgek adı, yani zahmet ve eziyet çıktı. Ses evrimiyle emek olan sözcük bugün bir işe harcanan gücü anlatır.",
+    "firstAttestation": {
+      "source": "Orhun Yazıtları",
+      "period": "735",
+      "form": "emgek"
+    },
+    "relatives": [
+      {
+        "word": "emekçi",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "emek maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/emek"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "emek",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "empati",
+    "word": "empati",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "patheía",
+        "meaning": "hissetme, duyma",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "en",
+        "form": "empathy",
+        "meaning": "içinde duyma",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "empati",
+        "meaning": "duygudaşlık",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Başkasının duygularını içeriden anlayabilme.",
+    "currentMeaning": "Kendini başkasının yerine koyarak onun duygularını ve düşüncelerini anlayabilme yetisi.",
+    "story": "Empatinin kökünde, hissetmek, acı duymak anlamındaki Eski Yunanca pásχō fiili vardır; ondan türeyen patheía hissetmeyi adlandırdı. İngilizce empathy, içinde duyma anlamıyla Almanca Einfühlung sözcüğünün çevirisi olarak 1900 dolayında türetildi. Türkçeye İngilizceden geçen ad, başkasının duygusunu paylaşmayı anlatır.",
+    "firstAttestation": {
+      "source": "Milliyet - gazete",
+      "period": "1987",
+      "form": "empatik"
+    },
+    "relatives": [
+      {
+        "word": "empatik",
+        "relation": "türev"
+      },
+      {
+        "word": "sempati",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": [
+      "TDK Güncel Türkçe Sözlük, Türkçeye veren dili Fransızca empathie olarak gösterir."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "empati maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/empati"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "empati",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "ense",
+    "word": "ense",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "eŋse",
+        "meaning": "boynun arka tarafı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "ense",
+        "meaning": "boynun arkası",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Boynun arka tarafı.",
+    "currentMeaning": "Başın altında, boynun arka bölümü.",
+    "story": "Ense, Orta Türkçede boynun arka tarafını anlatan eŋse sözcüğünün ses evrimiyle ulaştığı biçimdir. Anlamı yüzyıllar boyunca değişmedi; ensesi kalın, ensede boza kaynamak, enseye binmek gibi söyleyişlerde yaşar. Eski Türkçedeki eŋ, yani yanak ile bağı ihtimal dâhilindedir, ama yapıca açıklanması güçtür.",
+    "firstAttestation": {
+      "source": "Ebu Hayyan — Kitabu'l-İdrak",
+      "period": "1312",
+      "form": "eŋse"
+    },
+    "relatives": [],
+    "alternatives": [
+      "Nişanyan, sözcüğün Eski Türkçe ve Türkiye Türkçesindeki eŋ (yanak) ile ilişkili olabileceğini belirtir, fakat yapıca açıklamanın güç olduğunu ekler."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "ense maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/ense"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "ense",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "erik",
+    "word": "erik",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "erük",
+        "meaning": "yemiş, çekirdekli meyvelerin genel adı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "erik",
+        "meaning": "gülgillerden, beyaz çiçekli ağaç ve meyvesi",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Gülgillerden, beyaz çiçekli bir ağaç ve meyvesi.",
+    "currentMeaning": "Gülgillerden, beyaz çiçekli bir ağaç ya da bu ağacın küçük, yuvarlak meyvesi.",
+    "story": "Erik, Eski Türkçedeki erük sözcüğünün ses evrimiyle ulaştığı biçimdir. Erük tek bir ağacın değil, çekirdekli meyvelerin tümünün genel adıydı. Zamanla anlamı daralan sözcük, bugün yalnızca Prunus domestica ağacını ve meyvesini anlatır. Orta Farsçadaki alūg ile eş kökenlidir.",
+    "firstAttestation": {
+      "source": "Kaşgarî — Divan-i Lugati't-Türk",
+      "period": "1073",
+      "form": "erük"
+    },
+    "relatives": [
+      {
+        "word": "alūg",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": null,
+    "funFact": "Eski Türkçede şeftaliye tülüg erük (tüylü erik), kayısıya sarıġ erük (sarı erik) denirdi.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "erik maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/erik"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "erik",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "espresso",
+    "word": "espresso",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "expressus",
+        "meaning": "basmak, sıkmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "it",
+        "form": "espresso",
+        "meaning": "baskıyla suyu süzülerek yapılan kahve",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "en",
+        "form": "espresso",
+        "meaning": "İtalyan usulü buharla damıtılmış kahve",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "espresso",
+        "meaning": "koyu kıvamlı, sert İtalyan kahvesi",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Baskıyla hazırlanan koyu, sert İtalyan kahvesi.",
+    "currentMeaning": "Kaynatılarak koyu kıvamlı duruma getirilen sert İtalyan kahvesi.",
+    "story": "Espresso, Latincede basmak, sıkmak anlamındaki premere fiilinden türeyen expressus sözcüğüne dayanır. İtalyancada espresso, baskıyla suyu süzülerek hazırlanan kahveyi adlandırmaya başladı. Türkçeye İngilizce aracılığıyla geçen sözcük, Türkiye'de 1989'dan itibaren yaygınlaştı.",
+    "firstAttestation": {
+      "source": "Milliyet - gazete",
+      "period": "1954",
+      "form": "Espresso"
+    },
+    "relatives": [],
+    "alternatives": [
+      "TDK Güncel Türkçe Sözlük, sözcüğün kaynağını doğrudan İtalyanca espresso olarak gösterir."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "espresso maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/espresso"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "espresso",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "evren",
+    "word": "evren",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "otk",
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "evir-",
+        "meaning": "evirmek, döndürmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "otk",
+        "form": "evren",
+        "meaning": "döngü, çark; kubbe",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "evren",
+        "meaning": "gök varlıklarının bütünü",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Gök varlıklarının bütünü; kâinat.",
+    "currentMeaning": "Bütün gök varlıklarını ve uzayı kapsayan bütün; kâinat, âlem.",
+    "story": "Evrenin kökünde, evirmek ve döndürmek anlamındaki Eski Türkçe evir- fiili vardır. Evren bu fiilden türeyip dönüp duran çarkı, feleği ve kubbeyi anlatıyordu. 15. yüzyıldan sonra nadiren kullanılan sözcük, Dil Devrimi döneminde canlandırıldı ve bütün gök varlıklarını kapsayan yeni bir anlam yüklendi.",
+    "firstAttestation": {
+      "source": "Yusuf Hacib — Kutadgu Bilig",
+      "period": "1069",
+      "form": "evren"
+    },
+    "relatives": [
+      {
+        "word": "evrensel",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": null,
+    "funFact": "Evrensel, Fransızca universel çağrışımıyla türetilmiştir ve Türkçedeki +sal ekinin ilk örneğidir.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "evren maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/evren"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "evren",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "fasulye",
+    "word": "fasulye",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "el",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "phásēlos",
+        "meaning": "baklagillerden ufak taneli bir bitki, fiğ",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "fasúlia",
+        "meaning": "bilinen bir sebze, Phaseolus vulgaris",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "fasulye",
+        "meaning": "fasulyegillerden bir sebze bitkisi",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Fasulyegillerden, taneleri yenen bir sebze bitkisi.",
+    "currentMeaning": "Fasulyegillerden, barbunya, çalı, ayşekadın gibi türleri bulunan bitki ve bu bitkinin yenen tanesi.",
+    "story": "Fasulyenin atası, Eski Yunancada fiğ gibi ufak taneli bir baklagil bitkisini anlatan phásēlos sözcüğüdür. Yunancada fasúli(on) biçimiyle bilinen sebzenin adı oldu; Türkçeye ise çoğul biçimi fasúlia geçti. 19. yüzyıldan önceki Türkçe metinlerde bu bitki için börülce ve Arapça lūbiya adları görülür.",
+    "firstAttestation": {
+      "source": "İstanbul Mahkemesi 121 no. Şeriye Sicili",
+      "period": "1816",
+      "form": "Fasulyaci"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": "Bugünkü fasulye türlerinin çoğu Amerika kökenlidir; Antik Çağ'da aynı adla anılan Orta Doğu kökenli sebze ayrı bir cinstir.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "fasulye maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/fasulye"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "fasulye",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "fatura",
+    "word": "fatura",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "it",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "factura",
+        "meaning": "imalat",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "it",
+        "form": "fattura",
+        "meaning": "imalat; imalatçının yapılan işi gösterdiği belge",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "fatura",
+        "meaning": "satıcının alıcıya verdiği hesap pusulası",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Satılan malın cins, miktar ve fiyatını gösteren belge.",
+    "currentMeaning": "Satılan malın cinsini, miktarını ve fiyatını bildirmek için satıcının alıcıya verdiği hesap pusulası.",
+    "story": "Faturanın kökü, yapmak anlamındaki Latince facere fiilidir. Ondan türeyen factura imalat demekti; İtalyancada fattura ise imalatçının yapılan işin ayrıntısını gösterdiği belgeyi de adlandırdı. Türkçede ilk kez ticari mal örneği anlamıyla görülen sözcük, zamanla satıcının alıcıya verdiği hesap pusulasının adı oldu.",
+    "firstAttestation": {
+      "source": "Hindoğlu — Dictionnaire Français-Turc",
+      "period": "1831",
+      "form": "fatura"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "fatura maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/fatura"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "fatura",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "fener",
+    "word": "fener",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fa",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "phanós",
+        "meaning": "lamba",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "fanári",
+        "meaning": "lambacık",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fa",
+        "form": "fanār",
+        "meaning": "lamba",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "fener",
+        "meaning": "içinde ışık kaynağı bulunan aydınlatma aracı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "İçinde ışık kaynağı bulunan aydınlatma aracı.",
+    "currentMeaning": "Saydam bir maddeden yapılmış, içinde ışık kaynağı bulunan aydınlatma aracı.",
+    "story": "Fenerin ilk halkası, lamba anlamındaki Eski Yunanca phanós sözcüğüdür. Yunancada fanári, yani küçük lamba biçimini aldı. Farsçada fanār olarak görülen sözcük Türkçeye lamba anlamıyla geçti ve bugün saydam bir maddeyle donatılmış, içinde ışık kaynağı bulunan aracı anlatır.",
+    "firstAttestation": {
+      "source": "Codex Cumanicus",
+      "period": "1303",
+      "form": "fanar"
+    },
+    "relatives": [],
+    "alternatives": [
+      "Nişanyan zincire Farsça fanār halkasını koyar; TDK sözcüğün kökenini doğrudan Rumca olarak gösterir."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "fener maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/fener"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "fener",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "fidan",
+    "word": "fidan",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "el",
+    "ultimateOrigin": "ine",
+    "chain": [
+      {
+        "language": "ine",
+        "form": "bʰuH-",
+        "meaning": "olmak, oluşmak, yetişmek",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "grc",
+        "form": "phytón",
+        "meaning": "biten şey",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "fitón",
+        "meaning": "bitki",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "fidan",
+        "meaning": "yeni yetişen ağaç veya ağaççık",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Yeni yetişen genç ağaç veya ağaççık.",
+    "currentMeaning": "Yeni yetişmekte olan genç ağaç veya ağaççık.",
+    "story": "Fidanın en eski halkası, Hint-Avrupa ana dili için yeniden kurulan ve olmak, yetişmek anlamına gelen bʰuH- köküdür. Eski Yunancada bundan türeyen phýō doğmak, bitmek, büyümek demekti; ondan da biten şey anlamında phytón çıktı. Yunancada bitki anlamına gelen fitón Türkçeye geçti ve yeni yetişen ağacın adı oldu.",
+    "firstAttestation": {
+      "source": "Amrdovlat Amasyatsi — Ankidats Anbed",
+      "period": "1481 öncesi",
+      "form": "fidon"
+    },
+    "relatives": [
+      {
+        "word": "fide",
+        "relation": "akraba"
+      },
+      {
+        "word": "fidanlık",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "fidan maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/fidan"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "fidan",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  }
+]

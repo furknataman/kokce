@@ -1,0 +1,112 @@
+[
+  {
+    "id": "fide",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "fiş",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "flamingo",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "format",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "futbol",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: fr"
+    ]
+  },
+  {
+    "id": "gar",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: ine"
+    ]
+  },
+  {
+    "id": "garson",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "golf",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "göbek",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "gök",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "gönül",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "gözlem",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: tr"
+    ]
+  },
+  {
+    "id": "göğüs",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "gümrük",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "güneş",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "güverte",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "hamster",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "hentbol",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "hokey",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: gem"
+    ]
+  },
+  {
+    "id": "iletişim",
+    "verdict": "check",
+    "reasons": [
+      "donorLanguage tr zincirde var ama en yakın dil değil (kaynak: tr-new)"
+    ]
+  }
+]

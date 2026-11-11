@@ -1,0 +1,148 @@
+[
+  {
+    "id": "kavun",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'sürüngen gövdeli iri meyveli bitkiyi' öbeğinde sıralı sıfatlar arasındaki virgül eksik; 'sürüngen gövdeli, iri meyveli' yazılmalı.",
+      "shortMeaning 'Tatlı, iri meyvesi yenen sürüngen gövdeli bitki' öbeğinde 'yenen' ile 'sürüngen gövdeli' arasındaki virgül eksik."
+    ]
+  },
+  {
+    "id": "kaymak",
+    "verdict": "fix",
+    "objections": [
+      "donorLanguage tr verilmiş; zincirde Türkçeye veren halka Eski Türkçe kaŋa- olduğundan değer otk olmalı.",
+      "story'deki 'adını kaynayan sütün üstünde oluşan tabakadan alır' ifadesi çelişkili; kaymak o tabakanın kendisidir, adını kaynamak fiilinden alır.",
+      "story'deki 'Arkaik ŋ sesi' kaynakla uyuşmuyor; Nişanyan notu bu sesi /ñ/ olarak verir, cümle de kaymağın değil kaynamak fiilinin ses gelişimini anlatıyor.",
+      "story Kaşgarî'deki kayak sözcüğünü bugünkü kaymakla aynı sözcük gibi sunuyor; Nişanyan kaymağı kayak ile eş kökenli sayar."
+    ]
+  },
+  {
+    "id": "kaş",
+    "verdict": "fix",
+    "objections": [
+      "story 'Standart dilde ise sözcük yalnızca gözün üzerindeki kemerli kıl çizgisini anlatır' diyor; oysa TDK Güncel Türkçe Sözlük eyerin çıkıntılı bölümü ile sarp kayalık, uçurum anlamlarını da veriyor."
+    ]
+  },
+  {
+    "id": "kefal",
+    "verdict": "fix",
+    "objections": [
+      "chain[1].meaning içindeki bilimsel ad 'mugil cephalus' küçük harfle yazılmış; cins adı büyük harfle başlar, 'Mugil cephalus' olmalı (TDK kaydı da böyle yazar)."
+    ]
+  },
+  {
+    "id": "kek",
+    "verdict": "fix",
+    "objections": [
+      "chain[0].meaning 'çörek, pişi' kaynakta yok; Nişanyan *gog için 'a.a.' yazar ve bu, ondan evrilen Germence *kokjan 'pişirmek' anlamını gösterir.",
+      "story'deki 'Hintavrupa' TDK yazımına uymuyor; 'Hint-Avrupa' olmalı.",
+      "funFact İngilizce cook ile Almanca Küche'yi kekle aynı Germence kökten sayıyor; bu iki sözcük Latince coquus ve coquina kaynaklıdır, aynı Nişanyan notundaki cookie ve Kuchen ise kekle gerçekten akrabadır."
+    ]
+  },
+  {
+    "id": "kereste",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "kestane",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "ketçap",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "kilise",
+    "verdict": "fix",
+    "objections": [
+      "relatives içinde kenise 'akraba' (aynı kökten) diye verilmiş; kaynak yalnızca 'Karş. kenise' der ve kenise, Arapça kanīsa yoluyla Aramiceden gelen ayrı kökenli bir sözcüktür.",
+      "story'deki 'kenise yerini kilise biçimine bırakmıştır' ifadesi ayrı kökenli iki sözcüğü aynı sözcüğün biçimleri gibi sunuyor; 'Türkçede yazı dilinde' dizilişi de anlamı bulanıklaştırıyor."
+    ]
+  },
+  {
+    "id": "kiremit",
+    "verdict": "fix",
+    "objections": [
+      "story kéramos'un Hint-Avrupa kökünden türediğini kesin bilgi gibi veriyor; Nişanyan bu bağı 'muhtemel ses evrimi' diye işaretler, alternatives alanı ise boş.",
+      "story'deki 'Hintavrupa' TDK yazımına uymuyor; 'Hint-Avrupa' olmalı."
+    ]
+  },
+  {
+    "id": "kirpik",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "kişi",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'yani insanoğlu' ara sözünün kapanış virgülü eksik; 'kişi oglı, yani insanoğlu, ölümlü yaratılmış' biçiminde ayrılmalı.",
+      "story yazıttaki biçimi 'kişi oğlı' diye veriyor; kaynaktaki Orhun alıntısı 'kişi oglı' yazar."
+    ]
+  },
+  {
+    "id": "klavye",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "klozet",
+    "verdict": "fix",
+    "objections": [
+      "donorLanguage fr verilmiş, oysa zincirde Türkçeden önceki halka İngilizce water closet ve Nişanyan sözcüğü bu biçimden türetir; değer en olmalı.",
+      "Veren dilde TDK (Fransızca) ile Nişanyan (İngilizce) ayrıştığı için confidence, aynı durumdaki kolonya gibi orta olmalı.",
+      "alternatives Nişanyan'ın görüşünü 'zincirde water closet'i de gösterir' diye eksik aktarıyor; Nişanyan klozeti doğrudan water closet'ten türetir.",
+      "currentMeaning 'lavabo taşı' diyor; lavabo el yüz yıkanan yerdir, kaynaktaki tanım 'alafranga helâ taşı'dır.",
+      "story'deki 'clos'a' eki okunuşa uymuyor; Fransızca clos 'klo' okunduğundan 'clos'ya' yazılmalı."
+    ]
+  },
+  {
+    "id": "kokteyl",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'bu bileşik alkollü içki karışımının adı olmuştur' cümlesinde özneyi ayıran virgül eksik; 'bileşik alkollü içki' tek öbek gibi okunuyor."
+    ]
+  },
+  {
+    "id": "kolonya",
+    "verdict": "fix",
+    "objections": [
+      "alternatives 'İtalyanca colonia'yı veren dil olarak gösterir' diyor; colonia bir dil değil sözcüktür, TDK'nin gösterdiği veren dil İtalyancadır.",
+      "story'deki 'eau de Cologne Köln suyu demekti' öbeğinde özneyi ayıran virgül eksik; iki ad birbirine karışıyor."
+    ]
+  },
+  {
+    "id": "komiser",
+    "verdict": "fix",
+    "objections": [
+      "chain[3].meaning 'üst düzey görevli' diyor; TDK komiseri meslek aşamaları içindeki bir memur olarak tanımlar, 'üst düzey' nitelemesi dayanaksız.",
+      "story'deki '(ya da İtalyanca commissario)' ayracı commissaire'in tanımını commissario'ya da yüklüyor; kaynakta commissario için tanım yok ve bu seçenek zaten alternatives alanında."
+    ]
+  },
+  {
+    "id": "konsol",
+    "verdict": "fix",
+    "objections": [
+      "shortMeaning 'oyun gibi aygıtların kumanda cihazı' anlamsız; oyun bir aygıt değildir."
+    ]
+  },
+  {
+    "id": "konuk",
+    "verdict": "fix",
+    "objections": [
+      "donorLanguage tr verilmiş; zincirde Türkçeye veren halka Eski Türkçe konuk olduğundan değer otk olmalı."
+    ]
+  },
+  {
+    "id": "koşul",
+    "verdict": "fix",
+    "objections": [
+      "Zincirin son halkası tr-new; doğrulayıcı hata veriyor, son halka tr olmalı ve kaynak zincirinde tr-new yok.",
+      "story'deki '1961'de bir şiir yorumunda' dayanaksız; kaynak tanıklığı Metin Eloğlu'nun 'çeşitli şiirler' kaydıdır, 'yorum' yalnızca alıntının içindeki bir sözcüktür."
+    ]
+  }
+]

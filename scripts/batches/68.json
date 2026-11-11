@@ -1,0 +1,187 @@
+[
+  {
+    "id": "ırgat",
+    "word": "ırgat",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "el",
+    "ultimateOrigin": "grc",
+    "chain": [
+      {
+        "language": "grc",
+        "form": "ergázomai",
+        "meaning": "çalışmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "ergátis",
+        "meaning": "işçi, özellikle toprak işçisi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "ırgat",
+        "meaning": "tarım işçisi",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Tarım işçisi, rençper.",
+    "currentMeaning": "Tarım işlerinde çalışan işçi veya rençper.",
+    "story": "Irgatın kökünde Eski Yunancada çalışmak anlamına gelen ergázomai eylemi bulunur. Bu eylemden çıkan ergátēs, Yunancada ergátis biçimiyle işçiyi, özellikle toprak işçisini adlandırdı. Türkçeye bu biçimden geçen ırgat, bugün tarımda çalışan işçiyi anlatır.",
+    "firstAttestation": {
+      "source": "Aşık Paşa — Garib-name",
+      "period": "1330",
+      "form": "ırġat"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "ırgat maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/%C4%B1rgat"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "ırgat",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "şalter",
+    "word": "şalter",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "de",
+    "ultimateOrigin": "gem",
+    "chain": [
+      {
+        "language": "gem",
+        "form": "skald-",
+        "meaning": "itmek",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "de",
+        "form": "schalten",
+        "meaning": "iterek değiştirmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "de",
+        "form": "Schalter",
+        "meaning": "aç-kapa anahtarı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "şalter",
+        "meaning": "aç-kapa anahtarı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Açıp kapatmaya yarayan anahtar.",
+    "currentMeaning": "Bir devreyi açıp kapatmaya yarayan anahtar düzeneği.",
+    "story": "Şalterin uzak kökü, Germencede yeniden kurulan skald- biçimine dayanır. Almancada schalten, bir şeyi iterek değiştirmek demekti; bu eylemden aç-kapa anahtarını anlatan Schalter türedi. Türkçe bu adı Almancadan aldı ve anahtar anlamında kullanır.",
+    "firstAttestation": {
+      "source": "Cumhuriyet - gazete",
+      "period": "1932",
+      "form": "şalter"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "şalter maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/%C5%9Falter"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "şalter",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "şimendifer",
+    "word": "şimendifer",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "camminus",
+        "meaning": "yol",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "chemin",
+        "meaning": "yol",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "chemin de fer",
+        "meaning": "demir yolu",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "şimendifer",
+        "meaning": "demir yolu",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Demir yolu.",
+    "currentMeaning": "Üzerinde tren işletilen, demir raylardan oluşan ulaşım yolu.",
+    "story": "Şimendifer, Fransızca chemin de fer, yani demir yolu tamlamasının Türkçedeki ses uyarlamasıdır. Chemin yol demektir ve Geç Latince camminus sözcüğüne dayanır; fer ise demir anlamındadır. Türkçe tamlamayı tek sözcük gibi alıp şimendifer biçiminde söyledi.",
+    "firstAttestation": {
+      "source": "Basiretçi Ali Bey — İstanbul Mektupları",
+      "period": "1870",
+      "form": "şimendifer"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "şimendifer maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/%C5%9Fimendifer"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "şimendifer",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  }
+]

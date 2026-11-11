@@ -1,0 +1,779 @@
+[
+  {
+    "id": "manikür",
+    "word": "manikür",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "cura",
+        "meaning": "bakım",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "la",
+        "form": "manus",
+        "meaning": "el",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "manucure",
+        "meaning": "el ve özellikle tırnak bakımı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "manikür",
+        "meaning": "el ve tırnak bakımı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Ellerin ve tırnakların bakımı.",
+    "currentMeaning": "Ölü derinin temizlenmesini, tırnakların biçimlendirilip törpülenmesini kapsayan el bakımı.",
+    "story": "Manikürün adı, Latincede el anlamındaki manus ile bakım anlamındaki cura sözcüklerinin birleşmesiyle kurulan Fransızca manucure sözcüğüne dayanır. Fransızcada elin, özellikle de tırnakların bakımını anlatan bu ad Türkçeye alıntı olarak geçti. Bugün el masajından tırnağa şekil vermeye uzanan bakım işlerinin hepsini karşılar.",
+    "firstAttestation": {
+      "source": "İlan-ı Ticaret",
+      "period": "1923",
+      "form": "manikür"
+    },
+    "relatives": [
+      {
+        "word": "mendil",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "manikür maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/manik%C3%BCr"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "manikür",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "mazot",
+    "word": "mazot",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "ru",
+    "chain": [
+      {
+        "language": "ru",
+        "form": "mázat'",
+        "meaning": "yağlamak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "ru",
+        "form": "mazút",
+        "meaning": "bir petrol ürünü",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "mazout",
+        "meaning": "bir petrol ürünü",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "mazot",
+        "meaning": "yakıt olarak kullanılan bir petrol ürünü",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Motorlarda yakıt olan petrol ürünü.",
+    "currentMeaning": "Ham petrolün damıtılmasıyla elde edilen ve yakıt olarak kullanılan ürün.",
+    "story": "Mazotun adı, Rusçada yağlamak anlamındaki mázat' eylemine bağlanır. Bu eylemden türeyen Rusça mazút, Fransızcaya mazout olarak geçti ve Türkçe sözcüğü Fransızca biçimden aldı. Ham petrolün damıtılmasından artan bir ürünü adlandıran sözcük, bugün motorlarda yakıt olarak kullanılan bir petrol ürününün adıdır.",
+    "firstAttestation": {
+      "source": "Mehmed Bahaeddin [Toven] — Yeni Türkçe Lugat",
+      "period": "1924",
+      "form": "mazot"
+    },
+    "relatives": [],
+    "alternatives": [
+      "TDK köken olarak doğrudan Rusçayı gösterir; Nişanyan Türkçeye giden zincirde Fransızca mazout biçimini son halka olarak verir."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "mazot maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/mazot"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "mazot",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "metro",
+    "word": "metro",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "fr",
+    "chain": [
+      {
+        "language": "fr",
+        "form": "chemin de fer métropolitain",
+        "meaning": "şehir içi demir yolu",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "métro",
+        "meaning": "şehir içi demir yolu",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "metro",
+        "meaning": "yer altından işleyen şehir treni",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Şehir içinde yer altından işleyen tren.",
+    "currentMeaning": "Büyükşehirlerde semtler arasında ulaşımı yerin altında sağlayan tren.",
+    "story": "Metronun adı, Fransızcada şehir içi demir yolunu anlatan chemin de fer métropolitain tamlamasının kısaltılmasıyla doğdu. Paris'te metropoliten sisteminin 1900'de hizmete açılmasından kısa süre sonra métro kısaltması yaygınlaştı. Türkçe bu kısa biçimi alıp büyük şehirlerin yer altı treni için kullanır.",
+    "firstAttestation": {
+      "source": "Mehmed Bahaeddin [Toven] — Yeni Türkçe Lugat",
+      "period": "1924",
+      "form": "metropoliten"
+    },
+    "relatives": [
+      {
+        "word": "metrobüs",
+        "relation": "birleşik"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "metro maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/metro"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "metro",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "midye",
+    "word": "midye",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "el",
+    "ultimateOrigin": "ine",
+    "chain": [
+      {
+        "language": "ine",
+        "form": "múh₂s",
+        "meaning": "kas, fare, midye",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "grc",
+        "form": "mús",
+        "meaning": "kas, fare, midye",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "mýdia",
+        "meaning": "bir deniz kabuklusu",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "midye",
+        "meaning": "kabukları eşit, eti yenen deniz yumuşakçası",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Eti yenen, kabuklu deniz hayvanı.",
+    "currentMeaning": "Denizde kayalık yerlerde kümeler hâlinde yaşayan, eti yenen kabuklu yumuşakça.",
+    "story": "Midyenin adı, Hint-Avrupa ana dili için yeniden kurulan múh₂s kökünden gelir; bu kök fare, kas ve midye anlamlarını birlikte taşır. Eski Yunancada mús olan sözcükten türeyen mýdion bir deniz kabuklusunu adlandırdı ve Yunanca mýdia biçimiyle Türkçeye geçti. Bugün kayalıklarda kümelenen, eti yenen yumuşakçayı anlatır.",
+    "firstAttestation": {
+      "source": "Evliya Çelebi — Seyahatname",
+      "period": "1665",
+      "form": "midye"
+    },
+    "relatives": [
+      {
+        "word": "mussel",
+        "relation": "eş köken"
+      },
+      {
+        "word": "muscle",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": null,
+    "funFact": "Latince musculus hem farecik hem kas hem de midye demektir; İngilizce muscle ile mussel de aynı kökten gelir.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "midye maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/midye"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "midye",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "modem",
+    "word": "modem",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "en",
+    "ultimateOrigin": "en",
+    "chain": [
+      {
+        "language": "en",
+        "form": "modulate",
+        "meaning": "modüle etmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "en",
+        "form": "modulator demodulator",
+        "meaning": "modüle eden ve modülasyonu çözen aygıt",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "en",
+        "form": "modem",
+        "meaning": "sesi elektronik sinyallere ve sinyalleri sese çeviren aygıt",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "modem",
+        "meaning": "sesi ve elektronik sinyalleri birbirine çeviren aygıt",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Sesi ve elektronik sinyali birbirine çeviren aygıt.",
+    "currentMeaning": "Sesi elektronik sinyallere, elektronik sinyalleri de sese dönüştüren aygıt.",
+    "story": "Modemin kökünde, İngilizcede modüle etmek anlamındaki modulate eylemi vardır. Bu eylemden türeyen modulator demodulator ikilisinin baş kısımları birleşerek modem adını verdi. Sözcük, sesi elektronik sinyale ve sinyali yeniden sese çeviren aygıtın adı olarak Türkçeye girdi.",
+    "firstAttestation": {
+      "source": "Milliyet - gazete",
+      "period": "1983",
+      "form": "modem"
+    },
+    "relatives": [],
+    "alternatives": [
+      "TDK sözcüğün Fransızca modulateur ve démodulateur sözcüklerinin baş kısımlarından oluştuğunu belirtir; Nişanyan İngilizce modulator demodulator tamlamasını gösterir."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "modem maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/modem"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "modem",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "moral",
+    "word": "moral",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "ine",
+    "chain": [
+      {
+        "language": "ine",
+        "form": "mē-",
+        "meaning": "ruhen eğilimi olmak",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "la",
+        "form": "mos",
+        "meaning": "mizaç, terbiye, ahlak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "morale",
+        "meaning": "ahlakiyat, ahlak gücü, ruh hâli",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "moral",
+        "meaning": "ruhsal güç, maneviyat",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Kişinin ruhsal gücü ve ruh hâli.",
+    "currentMeaning": "Bir insanın ruhsal ve manevi gücü, içinde bulunduğu ruh hâli.",
+    "story": "Moralin kökü, Hint-Avrupa ana dili için yeniden kurulan ve ruhsal bir eğilim taşımayı anlatan mē- ögesine uzanır. Latincedeki mos mizacı, terbiyeyi ve ahlakı anlatıyordu; Fransızcadaki morale ise ahlak gücünü ve ruh hâlini adlandırdı. Türkçeye geçen moral, bugün bir insanın manevi gücünü ve ruh hâlini anlatır.",
+    "firstAttestation": {
+      "source": "Hüseyin Rahmi Gürpınar — Mürebbiye",
+      "period": "1898",
+      "form": "moralist"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "moral maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/moral"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "moral",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "motor",
+    "word": "motor",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "mouēre",
+        "meaning": "hareket etmek veya ettirmek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "la",
+        "form": "motor",
+        "meaning": "hareket ettiren, saik",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "moteur",
+        "meaning": "hareket ettiren; hareket üreten aygıt",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "motor",
+        "meaning": "enerjiyi mekanik enerjiye dönüştüren düzenek",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Enerjiyi harekete çeviren makine.",
+    "currentMeaning": "Herhangi bir enerjiyi mekanik enerjiye dönüştüren düzenek.",
+    "story": "Motorun kökünde, Latincede hareket etmek ya da ettirmek anlamındaki mouēre eylemi vardır. Ondan türeyen motor hareket ettireni anlatırdı; Fransızca moteur ise hareket üreten aygıtın da adı oldu. Türkçeye bu aygıtın adı olarak giren motor, bugün enerjiyi mekanik enerjiye dönüştüren düzeneği adlandırır.",
+    "firstAttestation": {
+      "source": "Servet-i Fünun - dergi",
+      "period": "1892",
+      "form": "motör"
+    },
+    "relatives": [
+      {
+        "word": "motorlu",
+        "relation": "türev"
+      },
+      {
+        "word": "motosiklet",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "motor maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/motor"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "motor",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "olanak",
+    "word": "olanak",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "tr",
+    "chain": [
+      {
+        "language": "tr",
+        "form": "ol-",
+        "meaning": "olmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "olanak",
+        "meaning": "olabilecek durumda bulunma",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Bir şeyin gerçekleşebilecek durumda olması.",
+    "currentMeaning": "Bir şeyin olabilecek durumda bulunması, elverişli durum.",
+    "story": "Olanak, Türkçedeki ol- eyleminden türetilmiş bir sözcüktür. Bu kökten doğan ad, bir şeyin olabilmesini, gerçekleşebileceği durumu adlandırır. Olumsuz biçimi olanaksız, 20. yüzyılda gayrimümkün sözünün Türkçe karşılığı olarak önerildi; bugün olanak, olabilecek durumda bulunmayı anlatır.",
+    "firstAttestation": {
+      "source": "TDK — Felsefe ve Gramer Terimleri",
+      "period": "1942",
+      "form": "olanaksız"
+    },
+    "relatives": [
+      {
+        "word": "olanaksız",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "olanak maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/olanak"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "olanak",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "omlet",
+    "word": "omlet",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "fr",
+    "chain": [
+      {
+        "language": "fr",
+        "form": "omelette",
+        "meaning": "çırpılmış yumurta yemeği",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "omlet",
+        "meaning": "çırpılmış yumurtadan yapılan yemek",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Çırpılmış yumurtadan tavada yapılan yemek.",
+    "currentMeaning": "Çırpılmış yumurtayla yapılan, içine peynir veya kıyma da katılabilen tava yemeği.",
+    "story": "Omlet, Fransızca omelette sözcüğünün Türkçedeki biçimidir ve çırpılmış yumurtayla yapılan yemeği adlandırır. Fransızcada 16. yüzyıldan beri kullanılan bu sözcüğün nereden geldiği ise bilinmiyor. 19. yüzyıl sonunda Türkçeye giren sözcük, bugün sade ya da peynir, kıyma gibi katkılarla tavada pişirilen yumurta yemeğinin adıdır.",
+    "firstAttestation": {
+      "source": "Ahmed Rasim — Şehir Mektupları",
+      "period": "1897",
+      "form": "omlet"
+    },
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "omlet maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/omlet"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "omlet",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "omuz",
+    "word": "omuz",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "omuŕ",
+        "meaning": "omuz",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "otk",
+        "form": "omuz",
+        "meaning": "köprücük kemiği veya o kemiğin başı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "omuz",
+        "meaning": "boynun iki yanında, kolların gövdeye bağlandığı bölüm",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Boynun iki yanında, kolların bağlandığı bölüm.",
+    "currentMeaning": "Boynun iki yanında, kolların gövdeye bağlandığı bölüm.",
+    "story": "Omuz sözcüğünün kökü, Ana Türkçe için yeniden kurulan omuŕ biçimine kadar götürülür. Orta Türkçede omuz yazılan sözcük, köprücük kemiğini ya da o kemiğin başını adlandırıyordu. Bugün boynun iki yanında, kolların gövdeye bağlandığı bölümü anlatır ve kökeninde köprücük kemiğiyle bağlantılı bir adlandırma yatar.",
+    "firstAttestation": {
+      "source": "Kitab-ı Mecmu-ı Tercüman-ı Türkî",
+      "period": "1343",
+      "form": "omuz"
+    },
+    "relatives": [
+      {
+        "word": "omuzlamak",
+        "relation": "türev"
+      },
+      {
+        "word": "omuzluk",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": [
+      "Symeonidis, Tietze, Eren ve T. Tekin sözcüğü Yunancadan alıntı sayar; Nişanyan ise sözcüğü Ana Türkçeye bağlar ve Eski Yunanca ōmós ile benzerliği şaşırtıcı bulur."
+    ],
+    "funFact": "Sanskritçe ámsa ve Eski Yunanca ōmós da omuz demektir ve Türkçe sözcüğe şaşırtıcı biçimde benzer.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "omuz maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/omuz"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "omuz",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "otomobil",
+    "word": "otomobil",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fr",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "mobilis",
+        "meaning": "hareket eden",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "grc",
+        "form": "autós",
+        "meaning": "kendi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "fr",
+        "form": "automobile",
+        "meaning": "kendi giden, motorlu nakil aracı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "otomobil",
+        "meaning": "motorlu dört tekerlekli kara taşıtı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Motorlu, dört tekerlekli kara taşıtı.",
+    "currentMeaning": "Motorla çalışan, dört tekerlekli kara taşıtı; araba.",
+    "story": "Otomobilin adı, Eski Yunancada kendi anlamındaki autós ile Latincede hareket eden anlamındaki mobilis sözcüklerinin birleşmesinden doğdu. Fransızca automobile, kendi kendine giden motorlu taşıtı adlandırdı ve Türkçeye bu biçimiyle girdi. Bugün motorlu, dört tekerlekli kara taşıtını anlatır.",
+    "firstAttestation": {
+      "source": "Ahmed Rasim — Şehir Mektupları",
+      "period": "1898",
+      "form": "otomobil"
+    },
+    "relatives": [
+      {
+        "word": "mobilya",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": "Yunanca zamire Latince sıfat eklenerek kurulan bu karma sözcük, tam da bu yüzden eleştirilmiştir.",
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "otomobil maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/otomobil"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "otomobil",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  },
+  {
+    "id": "oğlan",
+    "word": "oğlan",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "otk",
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "oġul",
+        "meaning": "evlat",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "otk",
+        "form": "oġlan",
+        "meaning": "evlatlar, yavrular",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "oğlan",
+        "meaning": "erkek çocuk",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Erkek çocuk.",
+    "currentMeaning": "Henüz yetişkin olmamış, erkek cinsiyetten çocuk.",
+    "story": "Oğlanın kökü, Eski Türkçede evlat demek olan oġul sözcüğüdür. Eski Türkçe +An çoğul ekiyle kurulan oġlan, evlatları ve yavruları anlatan bir biçimdi. Zamanla tek bir çocuğu da anlatmaya başlayan sözcük, bugün genellikle erkek çocuğu, kimi zaman da yetişkin erkeği adlandırır.",
+    "firstAttestation": {
+      "source": "Orhun Yazıtları",
+      "period": "735",
+      "form": "oglanım"
+    },
+    "relatives": [
+      {
+        "word": "oğul",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "Nişanyan Sözlük",
+        "ref": "oğlan maddesi",
+        "url": "https://www.nisanyansozluk.com/kelime/o%C4%9Flan"
+      },
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "oğlan",
+        "url": null
+      }
+    ],
+    "confidence": "yüksek",
+    "reviewed": false
+  }
+]

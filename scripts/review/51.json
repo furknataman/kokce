@@ -1,0 +1,151 @@
+[
+  {
+    "id": "adisyon",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "afiş",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'Sözcük Türkçeye aynı nesneyle, yani duvara asılan ilanla birlikte geldi' cümlesi nesnenin sözcükle birlikte geldiğini ileri sürüyor; kaynakta bunun dayanağı yok, 1911 tanıklığı yalnızca ilan karşılığını veriyor.",
+      "currentMeaning ilanı her durumda resimli sayıyor; TDK tanımı 'genellikle resimli' der."
+    ]
+  },
+  {
+    "id": "ahtapot",
+    "verdict": "fix",
+    "objections": [
+      "chain[1] októ için grc kodu verilmiş; kaynak bu biçimi Eski Yunanca değil Yunanca olarak kaydediyor, kod el olmalı.",
+      "story októ ve pódi sözcüklerini Eski Yunancaya bağlıyor; kaynakta ikisi de Yunanca olarak geçiyor.",
+      "story bileşik sözcük olan oχtopódion için 'tamlama' diyor; kaynak ilişkiyi bileşik sözcük olarak veriyor.",
+      "chain[2].form 'oχtopódi(on)' iki biçimi birleştiriyor; kaynaktaki özgün yazıma uyan tek biçim 'oχtopódion' olmalı."
+    ]
+  },
+  {
+    "id": "akrobat",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "alabora",
+    "verdict": "fix",
+    "objections": [
+      "story 'ağaçla, yani direkle' diyerek ağacı direkle eşitliyor; kaynak arbor için yalnızca 'ağaç' anlamını verir ve Latince olduğunu story hiç söylemiyor.",
+      "story 'iki anlam arasındaki bağ belirsizdir' diyor ama direk dikme anlamını hiç anmadığı için okur hangi iki anlamın kastedildiğini bilemiyor.",
+      "alternatives alanının ilk iki cümlesi alternatif köken değil, story'deki 'muhtemel' ve 'belirsiz' notlarının tekrarı; yalnızca TDK ile Nişanyan arasındaki veren dil farkı kalmalı."
+    ]
+  },
+  {
+    "id": "albüm",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "ambulans",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'sözcüğün ilk görüldüğü kullanım seyyar hastanedir' cümlesi anlatım bozukluğu taşıyor; bir kullanım hastane olamaz, sözcüğün ilk anlamının seyyar hastane olduğu söylenmeli.",
+      "story ambulance sözcüğünün 'gezici hastane denen yapıdan' çıktığını söylüyor; sözcük yapıdan değil hôpital ambulant ifadesinden türemiştir."
+    ]
+  },
+  {
+    "id": "ampul",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'küçük bir kabın adı böylece ışığın da adı oldu' ifadesi yanlış; ampul ışığın değil, ışık veren cam şişenin, yani elektrik lambasının adıdır."
+    ]
+  },
+  {
+    "id": "ana",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'sözcüğün eski kullanımı hâlâ yaşar' iddiasının kaynakta dayanağı yok; anadan doğma ve ana ağlamak sözcüğü olağan anne anlamıyla kullanır, kaynak da ana sözcüğünün eskidiğini söylemez.",
+      "story'nin ikinci cümlesi 'bugünkü gibi anne demekti ve anlamı bu kadar uzun sürede değişmemiştir' diyerek aynı bilgiyi iki kez veriyor; 'bu kadar uzun süre' de belirsiz."
+    ]
+  },
+  {
+    "id": "antoloji",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "arpa",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'Osmanlıda' yazımı yanlış; özel ada gelen ek kesmeyle ayrılır ('Osmanlı'da') ya da 'Osmanlı döneminde' denmeli.",
+      "story arpalığı 'hayvan yemi için ayrılan ödenek' diye veriyor; kaynak (Meninski) 'at yemi için verilen ödenek' der.",
+      "story biçimin 'neredeyse hiç değişmeden' geldiğini söylüyor; Eski Türkçe arpa ile bugünkü arpa aynı biçimdir."
+    ]
+  },
+  {
+    "id": "ata",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "avlu",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'Eski Türkçe metinlerde' ifadesi yanlış; kaynaktaki tanıklıklar (1429 Gülistan tercümesi, Dede Korkut, Meninski) Eski Türkçe değil, on beşinci yüzyıldan itibaren yazılmış Anadolu ve Osmanlı Türkçesi metinleridir.",
+      "story'deki 'havlı' biçimi kaynakta yok; tanıklıklarda ḥavlü, ḥavli ve havli biçimleri geçer."
+    ]
+  },
+  {
+    "id": "ay",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'ay çiçeği' TDK yazımına göre bitişik yazılır: 'ayçiçeği'.",
+      "story'deki 'Orhun Yazıtlarında' yazımında özel ada gelen ek kesmeyle ayrılmalı: 'Orhun Yazıtları'nda'.",
+      "story 'köpek yılı onuncu ay biçiminde' diyerek Türkçe çeviriyi tanıklıktaki biçim gibi sunuyor; yazıttaki ifade 'ıt yıl onunç ay'dır."
+    ]
+  },
+  {
+    "id": "ayak",
+    "verdict": "fix",
+    "objections": [
+      "story 'Türk boyları ayak sürüdü cümlesinde bu biçimle geçer' diyor; bu cümle Nişanyan'ın çevirisidir ve adak biçimini içermez, yazıttaki asıl ifade 'türük bodun adak kamşatdı'dır.",
+      "story'deki 'adak'tı' ve 'adak'taki' yazımları yanlış; kesme işareti özel adlarla kullanılır, cins ad olan adak sözcüğüne gelen ek ayrılmaz.",
+      "story'deki 'Orhun Yazıtlarındaki' yazımında özel ada gelen ek kesmeyle ayrılmalı: 'Orhun Yazıtları'ndaki'."
+    ]
+  },
+  {
+    "id": "ayran",
+    "verdict": "fix",
+    "objections": [
+      "story sözcüğün 'Oğuzca ve Kıpçakçadan' yayıldığını söylüyor; kaynak yalnızca Oğuz dil alanından yayıldığını belirtir, Kıpçakça ise sözcüğün Eski Türkçe döneminde görüldüğü alanlardan biridir.",
+      "story'nin ilk cümlesi 'süt kökenli bir içeceğin adıydı ve ilk tanıklığında zaten bu anlamdadır' diyerek aynı bilgiyi yineliyor.",
+      "alternatives alanındaki cümle alternatif bir köken açıklaması değil, story'deki 'muhtemel görülür' notunun tekrarı; null olmalı."
+    ]
+  },
+  {
+    "id": "ağız",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "aş",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'Orhun Yazıtlarında' yazımında özel ada gelen ek kesmeyle ayrılmalı: 'Orhun Yazıtları'nda'.",
+      "alternatives içindeki 'İrani' ilgi i'si taşıdığı için TDK'ye göre şapkalı yazılır; story'deki gibi 'İran dillerinde' denmeli.",
+      "story 'on birinci yüzyıl metinlerinde' diyor; kaynakta aşçı yalnızca tek bir metinde, Kutadgu Bilig'de geçiyor."
+    ]
+  },
+  {
+    "id": "bacak",
+    "verdict": "fix",
+    "objections": [
+      "donorLanguage tr verilmiş; bāḳaçuk türetmesi Eski Türkçede yapılmıştır ve kaynak da sözcüğü Eski Türkçeye bağlar, değer otk olmalı."
+    ]
+  },
+  {
+    "id": "bagaj",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'boğça yani bohça' ifadesinde açıklama bağlacı yani'nin önüne ve açıklamanın sonuna virgül konmalı: 'boğça, yani bohça, sözcüğünden'.",
+      "story'deki 'olması güçlü olasılıktır' ve alternatives içindeki 'güçlü olasılık sayar' ifadelerinde 'bir' eksik; 'güçlü bir olasılıktır' denmeli.",
+      "story yalnızca bir olasılık olan Türkçe kökeni 'Türkçeye bu yoldan geri dönen sözcük' diyerek kesin bilgi gibi bağlıyor; açıklamanın Nişanyan'a ait olduğu belirtilmeli."
+    ]
+  }
+]

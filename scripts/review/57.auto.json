@@ -1,0 +1,116 @@
+[
+  {
+    "id": "kavun",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "kaymak",
+    "verdict": "check",
+    "reasons": [
+      "donorLanguage tr kaynakla uyuşmuyor (kaynak: otk)"
+    ]
+  },
+  {
+    "id": "kaş",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "kefal",
+    "verdict": "check",
+    "reasons": [
+      "Kaynaktaki bileşik dil etiketi (el / grc) iki ayrı halkaya bölünmüş: grc › el"
+    ]
+  },
+  {
+    "id": "kek",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "kereste",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "kestane",
+    "verdict": "check",
+    "reasons": [
+      "Kaynaktaki bileşik dil etiketi (el / grc) iki ayrı halkaya bölünmüş: grc › el"
+    ]
+  },
+  {
+    "id": "ketçap",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "kilise",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "kiremit",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak belirsizlik bildiriyor (muhtemel ses evrimi) ama ne formationType tartışmalı ne alternatives dolu"
+    ]
+  },
+  {
+    "id": "kirpik",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "kişi",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "klavye",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "klozet",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "kokteyl",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "kolonya",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "komiser",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: it"
+    ]
+  },
+  {
+    "id": "konsol",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "konuk",
+    "verdict": "check",
+    "reasons": [
+      "donorLanguage tr kaynakla uyuşmuyor (kaynak: otk)"
+    ]
+  },
+  {
+    "id": "koşul",
+    "verdict": "check",
+    "reasons": [
+      "Maddede olup kaynak zincirinde olmayan halka: tr-new"
+    ]
+  }
+]

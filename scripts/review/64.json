@@ -1,0 +1,136 @@
+[
+  {
+    "id": "yulaf",
+    "verdict": "fix",
+    "objections": [
+      "firstAttestation null bırakılmış, oysa kaynakta sözcüğün kendisini içeren tanıklık var: Meninski, Thesaurus, 1680, 'yulaf: Avena'."
+    ]
+  },
+  {
+    "id": "yumurta",
+    "verdict": "fix",
+    "objections": [
+      "Nişanyan yum- fiilinden türemeyi yalnızca 'muhtemel türeme' diye işaretliyor ve TDK köken vermiyor; köken kesin olmadığından confidence yüksek değil orta olmalı.",
+      "story 'büyük olasılıkla' diyerek kaynaktaki 'muhtemel türeme' kaydını olduğundan güçlü gösteriyor."
+    ]
+  },
+  {
+    "id": "yurttaş",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "yürek",
+    "verdict": "fix",
+    "objections": [
+      "story 'Uygurca metinlerde' diyerek kaynaktaki tek Uygurca tanıklığı çoğul metinlere genelliyor.",
+      "relatives alanında tarihî yazım yüreklü verilmiş; bugünkü Türkçede türev yürekli olarak yazılır.",
+      "currentMeaning 'cesaretin yeri sayılan yer' diyerek yer sözcüğünü yineliyor."
+    ]
+  },
+  {
+    "id": "yüz",
+    "verdict": "fix",
+    "objections": [
+      "story'nin ikinci cümlesi 1864 ve 1925 tanıklıklarını tarih tarih sıralayarak standardın yasakladığı kronolojiye kayıyor ve anlam yolculuğu anlatmıyor.",
+      "story 'Orhun Yazıtlarında' diyerek tanıklık kaynağını adıyla anıyor; kaynak adı story'de geçmez, tanıklık firstAttestation alanındadır."
+    ]
+  },
+  {
+    "id": "yıldız",
+    "verdict": "fix",
+    "objections": [
+      "story'nin ikinci cümlesi gök cisminin kendisini yula sözcüğüyle karşılaştırıyor; kaynakta karşılaştırılan sözcüktür, gök cismi değil."
+    ]
+  },
+  {
+    "id": "çello",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "çikolata",
+    "verdict": "fix",
+    "objections": [
+      "chain[1].meaning 'kakao içeceği' verilmiş; kaynakta İspanyolca chocolate 'a.a.' ile kaydedilir ve bu, sonraki halka cioccolata'nın 'kakao ve şekerle imal edilen gıda maddesi' anlamını gösterir."
+    ]
+  },
+  {
+    "id": "çocuk",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'ekspresif' sözcüğü TDK Güncel Türkçe Sözlük'te yok; okurun anlamayacağı bu terim çıkarılmalı."
+    ]
+  },
+  {
+    "id": "çözüm",
+    "verdict": "fix",
+    "objections": [
+      "story 1931 tanıklığındaki 'hailenin' sözcüğünü 'ailenin' diye okumuş; haile 'çok acıklı olay' demektir (TDK), cümlede bir aile geçmez."
+    ]
+  },
+  {
+    "id": "öğrenci",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "öğretmen",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "ülke",
+    "verdict": "fix",
+    "objections": [
+      "TDK maddesi Moğolca kökeni doğrulamıyor (lisan boş) ve kökeni yalnızca Nişanyan veriyor; confidence yüksek değil orta olmalı, yayımda TDK'nin köken vermediği alıntıların tümü de orta."
+    ]
+  },
+  {
+    "id": "üniforma",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "üzüm",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "ırmak",
+    "verdict": "fix",
+    "objections": [
+      "story 1312 tanıklığındaki ark sözcüğünü Arapça sanıyor; Kitabu'l-İdrak'ta ark Türkçe madde başıdır, Arapça karşılığı an-nahr'dır ve ırmak onun eş anlamlısı olarak verilir (TDK'de de ark Türkçedir)."
+    ]
+  },
+  {
+    "id": "ızgara",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "şampuan",
+    "verdict": "fix",
+    "objections": [
+      "chain[2].form 'shampooin' yanlış; Fransızca biçim shampooing'dir ve TDK kaydı da Fransızca shampooing gösterir."
+    ]
+  },
+  {
+    "id": "şans",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'düşmeden payına düşmeye' ifadesi 'düşmeksizin' diye okunuyor; kaynaktaki 'düşme' anlamından kayma açık yazılmalı.",
+      "story'de cadere, chain'de cadēre yazılmış; çevriyazı tutarlı olmalı."
+    ]
+  },
+  {
+    "id": "şort",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'Hint-Avrupa Anadilinde' yazımı yanlış; TDK 'ana dil' sözünü ayrı ve küçük harfle yazar, 'Hint-Avrupa ana dilinde' olmalı.",
+      "chain'de Germence skurtaz 'kesmek' anlamıyla verilmiş; kaynakta skurtaz 'a.a.' ile sonraki halka short'un 'kısa' anlamını alır.",
+      "Kaynak zincirindeki Germence skeran 'kesmek' halkası Hint-Avrupa kökü ile skurtaz arasında atlanmış.",
+      "Kaynakta Türkçeye alıntı ilişkisi İngilizce short trousers 'kısa pantolon' halkasına bağlanıyor ve story bu sözü anıyor; halka zincirde eksik."
+    ]
+  }
+]

@@ -1,0 +1,111 @@
+[
+  {
+    "id": "adisyon",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "afiş",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "ahtapot",
+    "verdict": "check",
+    "reasons": [
+      "Maddede olup kaynak zincirinde olmayan halka: grc",
+      "Zincir sırası kaynaktan farklı: madde ine › el, kaynak el › ine"
+    ]
+  },
+  {
+    "id": "akrobat",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "alabora",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "albüm",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "ambulans",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "ampul",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "ana",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "antoloji",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "arpa",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "ata",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "avlu",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "ay",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "ayak",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "ayran",
+    "verdict": "check",
+    "reasons": [
+      "Kaynaktaki dil adı eşlenemedi: Eski Türkçe (yalnız Oğuzca ve Kıpçakça)"
+    ]
+  },
+  {
+    "id": "ağız",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "aş",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "bacak",
+    "verdict": "check",
+    "reasons": [
+      "donorLanguage tr kaynakla uyuşmuyor (kaynak: otk)"
+    ]
+  },
+  {
+    "id": "bagaj",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: ar"
+    ]
+  }
+]

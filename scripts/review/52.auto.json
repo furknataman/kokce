@@ -1,0 +1,124 @@
+[
+  {
+    "id": "bal",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "banka",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: fr"
+    ]
+  },
+  {
+    "id": "bar",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "basketbol",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: fr"
+    ]
+  },
+  {
+    "id": "bellek",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: tr"
+    ]
+  },
+  {
+    "id": "benzin",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "biber",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "bilanço",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "bilek",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "bilet",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: it"
+    ]
+  },
+  {
+    "id": "bilgisayar",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: tr"
+    ]
+  },
+  {
+    "id": "bilim",
+    "verdict": "check",
+    "reasons": [
+      "donorLanguage tr kaynakla uyuşmuyor (kaynak: otk)",
+      "firstAttestation.period 1932, kaynaktaki en eski tanıklık 1930 ve o kayıt madde başını içeriyor"
+    ]
+  },
+  {
+    "id": "bilinç",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: tr"
+    ]
+  },
+  {
+    "id": "bilişim",
+    "verdict": "check",
+    "reasons": [
+      "donorLanguage tr kaynakla uyuşmuyor (kaynak: tr-new)",
+      "Kaynak zincirinde olup maddede olmayan halka: tr-new"
+    ]
+  },
+  {
+    "id": "birey",
+    "verdict": "check",
+    "reasons": [
+      "donorLanguage tr kaynakla uyuşmuyor (kaynak: otk)"
+    ]
+  },
+  {
+    "id": "bisiklet",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "bisküvi",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "blender",
+    "verdict": "check",
+    "reasons": [
+      "Kaynak zincirinde olup maddede olmayan halka: non"
+    ]
+  },
+  {
+    "id": "blog",
+    "verdict": "ok",
+    "reasons": []
+  },
+  {
+    "id": "boks",
+    "verdict": "ok",
+    "reasons": []
+  }
+]

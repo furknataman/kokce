@@ -22,6 +22,8 @@ import sys
 import unicodedata
 
 SCHEMA_VERSION = 1
+# Uygulamanın uzak katalogda kabul ettiği üst sınır (WordRepository.maximumBytes).
+MAX_BYTES = 2 * 1024 * 1024
 
 # scripts/schema.md "Dil kodları" tablosunun birebir karşılığı.
 # Yeni kod önce schema.md'ye, sonra buraya eklenir.
@@ -424,6 +426,9 @@ def validate_words_file(path):
     except (OSError, ValueError) as exc:
         rep.add("-", "-", "okunamadı: %s" % exc)
         return rep.errors
+    size = os.path.getsize(path)
+    if size > MAX_BYTES:
+        rep.add("-", "-", "%d bayt; uygulama %d bayt üstünü reddeder" % (size, MAX_BYTES))
     if not isinstance(data, dict):
         rep.add("-", "-", "kök öğe nesne olmalı, %s geldi" % type(data).__name__)
         return rep.errors

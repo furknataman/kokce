@@ -11,7 +11,21 @@
     "kanarya",
     "karantina",
     "mağaza",
-    "fiyasko"
+    "fiyasko",
+    "şoför",
+    "şofben",
+    "çay",
+    "ekmek",
+    "otobüs",
+    "taksi",
+    "okul",
+    "süt",
+    "masa",
+    "yoğurt",
+    "fırtına",
+    "anahtar",
+    "kiraz",
+    "liman"
   ],
   "originHints": {
     "tütün": "otk",
@@ -19,7 +33,21 @@
     "kanarya": "fr<la",
     "karantina": "vec<la",
     "mağaza": "vec<ar",
-    "fiyasko": "it<goh"
+    "fiyasko": "it<goh",
+    "şoför": "fr",
+    "şofben": "fr",
+    "çay": "fa<zh",
+    "ekmek": "otk",
+    "otobüs": "fr",
+    "taksi": "fr",
+    "okul": "tr-new",
+    "süt": "otk",
+    "masa": "ro<la",
+    "yoğurt": "otk",
+    "fırtına": "it<la",
+    "anahtar": "el<grc",
+    "kiraz": "el<grc",
+    "liman": "el<grc"
   },
   "rarity": {
     "tütün": "gündelik",
@@ -27,7 +55,21 @@
     "kanarya": "gündelik",
     "karantina": "gündelik",
     "mağaza": "gündelik",
-    "fiyasko": "az-bilinen"
+    "fiyasko": "az-bilinen",
+    "şoför": "gündelik",
+    "şofben": "gündelik",
+    "çay": "gündelik",
+    "ekmek": "gündelik",
+    "otobüs": "gündelik",
+    "taksi": "gündelik",
+    "okul": "gündelik",
+    "süt": "gündelik",
+    "masa": "gündelik",
+    "yoğurt": "gündelik",
+    "fırtına": "gündelik",
+    "anahtar": "gündelik",
+    "kiraz": "gündelik",
+    "liman": "gündelik"
   },
   "notes": {
     "tütün": "sigara yapılan bitki",
@@ -37,8 +79,32 @@
     "mağaza": "mal satılan dükkân",
     "fiyasko": "tam başarısız sonuç"
   },
-  "requestedCount": 6,
-  "returnedCount": 6,
+  "requestedCount": 20,
+  "returnedCount": 20,
   "rawFile": "scripts/batches/50.raw.txt",
-  "logFile": null
+  "logFile": null,
+  "additions": [
+    {
+      "model": "claude-sonnet-5-5 (alt ajan)",
+      "generatedAt": "2026-11-10T14:51:07+03:00",
+      "requestedWords": [
+        "şoför",
+        "şofben",
+        "çay",
+        "ekmek",
+        "otobüs",
+        "taksi",
+        "okul",
+        "süt",
+        "masa",
+        "yoğurt",
+        "fırtına",
+        "anahtar",
+        "kiraz",
+        "liman"
+      ],
+      "promptVersion": "v13",
+      "promptAddendum": "v13 + yayımdaki içeriğin standardı eki (v14'te prompt'a işlendi); doğrulama: Claude Opus alt ajanı, verify_batch v1 + standart eki"
+    }
+  ]
 }

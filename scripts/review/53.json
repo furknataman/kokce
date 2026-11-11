@@ -1,0 +1,148 @@
+[
+  {
+    "id": "boyun",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'bugünkü boyuna dönüşen' ifadesi yanlış; boyun ünlü düşmesiyle yönelme hâlinde 'boyna' olur, 'boyuna' ise boy sözcüğünün yönelme hâli ya da 'durmadan' anlamındaki zarf olarak okunuyor."
+    ]
+  },
+  {
+    "id": "boyut",
+    "verdict": "fix",
+    "objections": [
+      "relatives içinde boy 'türev' ilişkisiyle verilmiş; boy, boyutun türevi değil kökü olduğundan ilişki yayımdaki kıvanç → kıvanmak örneğindeki gibi 'akraba' olmalı.",
+      "story'deki 'buud' biçimi kaynakta yok; Nişanyan notu Osmanlıca buˁd > buut der, okur yazımıyla 'buut' yazılmalı."
+    ]
+  },
+  {
+    "id": "boğaz",
+    "verdict": "fix",
+    "objections": [
+      "currentMeaning ve story ümük ile kursağı boğazı oluşturan organlar gibi sunuyor; TDK tanımında noktalı virgülden sonra gelen ümük ve kursak bu organların örneği değil, boğazın eş anlamlılarıdır."
+    ]
+  },
+  {
+    "id": "burun",
+    "verdict": "fix",
+    "objections": [
+      "story 'iki anlamı olan bir sözcüktü' dedikten sonra 'öndeki, ilk gelen ve koku organı' diye üç öğe sıralıyor; kaynaktaki iki anlam (1. ön, önce, öndeki, 2. koku organı) karışık okunuyor.",
+      "Kaşgarî'de dağ zirvesi tağ burnı tamlamasının anlamıdır, 'bir şeyin önü' kullanımının örneği değildir; story ikisini 'Dağ zirvesi gibi bir şeyin önünü' ifadesinde birleştiriyor."
+    ]
+  },
+  {
+    "id": "buğday",
+    "verdict": "fix",
+    "objections": [
+      "alternatives[0] ana köken açıklamasını (butık) yineliyor; alternatif bir açıklama değil.",
+      "story'nin üçüncü cümlesi Moğolca budaġan ve budġay aday biçim tartışmasını anlatıyor; standarda göre story aday biçim içermez, bu not yalnızca alternatives'te kalmalı.",
+      "story'nin ilk cümlesi TDK'deki bugünkü 'tek yıllık bitki' tanımını Eski Türkçe anlam gibi sunuyor; kaynakta Eski Türkçe buġday için böyle bir tanım yok.",
+      "shortMeaning'deki 'Unu ekmeğe yarayan' ifadesi bozuk; 'yaramak' eylemiyle kurulan yapı anlamı bulanıklaştırıyor, TDK'deki 'un yapımında kullanılan' ifadesi kullanılmalı."
+    ]
+  },
+  {
+    "id": "böbrek",
+    "verdict": "fix",
+    "objections": [
+      "firstAttestation.period kaynakta '<1421?' olarak soru işaretiyle verilmiş; belirsizlik düşürülmüş, '1421 öncesi (tahmini)' olmalı.",
+      "story'deki 'Bögür zamanla tüm iç organları kapsayacak kadar genişleyince' cümlesi organın büyüdüğü gibi okunuyor; kaynak sözcüğün anlam genişlemesinden söz eder."
+    ]
+  },
+  {
+    "id": "büro",
+    "verdict": "fix",
+    "objections": [
+      "story 'Türkçe bu ikinci anlamı alıp' diyor, oysa Türkçedeki ilk tanıklık (Vartan Paşa, 1851) sözcüğü 'yazı masası' anlamında kullanıyor."
+    ]
+  },
+  {
+    "id": "cacık",
+    "verdict": "fix",
+    "objections": [
+      "chain[0].meaning ve story'de TDK yazımına aykırı 'sarmısaklı' geçiyor ve 'hıyar ve sarmısaklı yoğurt' yapısı bozuk; 'hıyarlı ve sarımsaklı yoğurt' olmalı (currentMeaning zaten 'sarımsaklı' yazıyor).",
+      "alternatives[1] Ermenice cacıχ biçiminin nereden alındığını anlatıyor; cacığın kökenine dair alternatif bir açıklama değil, story'deki cümlenin tekrarı.",
+      "story, firstAttestation'daki 1665 Evliya Çelebi kaydında cacığın 'bir tür baharlı ot' anlamında geçtiğini anlatmıyor; Ermenice ayrıntısı yerine kaynaktaki ot → yemek geçişi anlam yolculuğu olarak verilmeli."
+    ]
+  },
+  {
+    "id": "cips",
+    "verdict": "fix",
+    "objections": [
+      "story 'patatesten ve mısırdan yapılan her türlü gevrek atıştırmalık bu adla anılır' diyerek TDK tanımını aşıyor; patlamış mısır ya da mısır gevreği gibi atıştırmalıklar cips değildir."
+    ]
+  },
+  {
+    "id": "daktilo",
+    "verdict": "fix",
+    "objections": [
+      "firstAttestation 1898 Sabah kaydındaki daktilografi biçimini veriyor; bu ayrı bir sözcüktür (kaynaktaki 1929 kaydı onu 'makine ile yazı yazmak san'atı' diye ayırır), daktilo biçiminin kaynaktaki ilk kaydı 1929 Ali Seydi, Yeni Türkçe Lugat, Resimli."
+    ]
+  },
+  {
+    "id": "damak",
+    "verdict": "fix",
+    "objections": [
+      "alternatives alanındaki cümle alternatif bir köken açıklaması değil, story'deki 'dam sözcüğünün etkisi olmuş olabilir' notunun tekrarı; null olmalı."
+    ]
+  },
+  {
+    "id": "dantel",
+    "verdict": "fix",
+    "objections": [
+      "story 'Türkçe bu adı dantel olarak alıp' diyor, oysa kaynaktaki tanıklıklar (1851 dantelalı, 1892 dantela) sözcüğün Türkçede önce dantela biçimiyle görüldüğünü gösteriyor."
+    ]
+  },
+  {
+    "id": "darı",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "demet",
+    "verdict": "fix",
+    "objections": [
+      "story'deki 'Hint-Avrupa Anadilindeki' yazımı yanlış; TDK'ye göre 'ana dili' ayrı ve küçük harfle yazılır, şemadaki dil adı da 'Hint-Avrupa ana dili'dir.",
+      "story sözcüğün Türkçeye geçer geçmez çiçek ya da bitki demetini adlandırdığını söylüyor; 1516 Osmanlı Kanunnameleri tanıklığında anlam 'ekin destesi'dir."
+    ]
+  },
+  {
+    "id": "deney",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "deniz",
+    "verdict": "fix",
+    "objections": [
+      "Kaynak zincirindeki Ana Türkçe *teŋiŕ halkası maddede yok; yayımdaki beniz ve çiy maddelerinde olduğu gibi trk halkası zincire eklenmeli ve ultimateOrigin trk olmalı."
+    ]
+  },
+  {
+    "id": "dirsek",
+    "verdict": "fix",
+    "objections": [
+      "story'nin üçüncü cümlesi kaynaktaki notu tersine çeviriyor; Nişanyan ünsüz önünde z > r dönüşümünün olağan olduğunu, rs'nin ise yalnızca bazı örneklerde görüldüğünü söyler, rs bu olağan kuralın sonucu değildir.",
+      "Zincirde kaynaktaki Eski Türkçe tiz 'diz' halkası atlanmış; tirsgek bu sözcükten türer.",
+      "story 'Proto-Türkçe' diyor; yayımdaki maddeler ve şemadaki trk dil adı 'Ana Türkçe' kullanır."
+    ]
+  },
+  {
+    "id": "diz",
+    "verdict": "fix",
+    "objections": [
+      "story 'Proto-Türkçe için kurulan' diyor; yayımdaki maddeler ve şemadaki trk dil adı 'Ana Türkçe için yeniden kurulan' ifadesini kullanır."
+    ]
+  },
+  {
+    "id": "dizin",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "diş",
+    "verdict": "fix",
+    "objections": [
+      "story'nin ilk cümlesi bozuk; 'tīĺ biçiminden ... sözcüğe dayanır' yapısında 'biçiminden' tümlecini bağlayan bir eylem yok.",
+      "story 'Proto-Türkçe' diyor; yayımdaki maddeler ve şemadaki trk dil adı 'Ana Türkçe' kullanır."
+    ]
+  }
+]

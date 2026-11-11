@@ -1,0 +1,152 @@
+[
+  {
+    "id": "kösele",
+    "verdict": "fix",
+    "objections": [
+      "firstAttestation.form 'küsāle' Meninski'de 'buzağu' diye açıklanan Farsça biçimdir; aynı kayıtta deri anlamındaki madde başı 'kösele' olarak geçer."
+    ]
+  },
+  {
+    "id": "lomboz",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "malakit",
+    "verdict": "fix",
+    "objections": [
+      "Latince malachites halkasının anlamı 'ebegümeci' verilmiş; kaynaktaki 'a.a.' taşın adını gösterir, story de Latincede sözcüğün taşı adlandırdığını söyler.",
+      "story'deki 'molochites ya da malachites' aday biçim listesidir; zincirdeki tek biçim yeterlidir.",
+      "funFact'teki 'eşkökenlidir' TDK yazımına göre 'eş kökenlidir' olmalı."
+    ]
+  },
+  {
+    "id": "mandıra",
+    "verdict": "fix",
+    "objections": [
+      "story'nin ikinci cümlesi 1530 ve 1665 tanıklıklarını sıralayan tarih kronolojisidir; içerik standardına aykırıdır ve ağıldan süt çiftliğine giden anlam yolculuğunu anlatmaz."
+    ]
+  },
+  {
+    "id": "merserize",
+    "verdict": "fix",
+    "objections": [
+      "story'de cümle ortasındaki 'On dokuzuncu' büyük harfle yazılmış; '19. yüzyılda' ya da 'on dokuzuncu yüzyılda' olmalı.",
+      "İngilizce mercerise bir eylemdir ve kaynaktaki 'a.a.' Fransızca 'yünü soda ile parlatmak' anlamını gösterir; sıfat gibi 'soda ile işlenerek parlatılmış' verilmiş.",
+      "partOfSpeech 'sıfat' ama shortMeaning ve TDK'nin ilk anlamı isim tanımıdır ('pamuk ipliği').",
+      "currentMeaning'deki 'kumaşı' ayrıntısı TDK'de yok; TDK ikinci anlamı 'Bu iplikle yapılan' olarak verir.",
+      "story'deki 'merceriser eylemi ve mercerisé biçimi ... parlatılmış yünü anlatıyordu' cümlesi eylemle sıfatı tek anlama bağlıyor."
+    ]
+  },
+  {
+    "id": "nikel",
+    "verdict": "fix",
+    "objections": [
+      "TDK Fransızca, Nişanyan Almanca veren dil gösteriyor; yayımdaki emsallerde (kadmiyum, helyum, virüs) bu durumda confidence 'orta' verilir.",
+      "funFact 'Nickel sözcüğünün kendisi şeytan anlamına gelir' diyerek bugünkü Almancada geçerli bir anlam gibi sunuyor; kaynak yalnızca Kupfernickel'in parçası olarak 'şeytan' karşılığını verir.",
+      "alternatives cümlesindeki 'Nişanyan zincirde Almanca Nickelde bırakır' anlatımı anlaşılmıyor; kaynak adları tam yazılmalı."
+    ]
+  },
+  {
+    "id": "obüs",
+    "verdict": "fix",
+    "objections": [
+      "funFact, relatives'te zaten bulunan howitzer bilgisini yineliyor; ayrı ve şaşırtıcı bir bilgi taşımadığı için null olmalı."
+    ]
+  },
+  {
+    "id": "ozon",
+    "verdict": "fix",
+    "objections": [
+      "Almanca Ozon halkasının anlamı 'pis kokan' verilmiş; kaynaktaki 'a.a.' gazın adını gösterir, story de Almancada sözcüğün gazı adlandırdığını söyler.",
+      "firstAttestation.form 'Ozone' tanıklıktaki Fransızca madde başıdır; aynı kayıtta Türkçe biçim 'ozon' olarak geçer.",
+      "story'deki 'bilim diline girdi' ayrıntısının kaynakta dayanağı yok."
+    ]
+  },
+  {
+    "id": "pandispanya",
+    "verdict": "fix",
+    "objections": [
+      "Latince panis 'besin, yiyecek' diye verilmiş; kaynakta bu anlam Hint-Avrupa *pā-st-ni-s biçimine aittir, panis 'a.a.' ile İtalyanca pane gibi 'ekmek' demektir.",
+      "story'deki 'besin anlamındaki Latince panisten türemiştir' ifadesi aynı yanlışı tekrarlıyor."
+    ]
+  },
+  {
+    "id": "pelür",
+    "verdict": "fix",
+    "objections": [
+      "currentMeaning'deki 'kopya işlerinde' ayrıntısı kaynaklarda yok; TDK 'İnce ve yarı saydam bir kâğıt türü', 1955 baskısı 'Daktiloda kullanılan ince kâğıt' der."
+    ]
+  },
+  {
+    "id": "poplin",
+    "verdict": "fix",
+    "objections": [
+      "story'de cümle ortasındaki 'On dördüncü' büyük harfle yazılmış; '14. yüzyılda' ya da 'on dördüncü yüzyılda' olmalı.",
+      "story'deki 'Papalık devletine' devlet adı olarak 'Papalık Devleti'ne' yazılmalı."
+    ]
+  },
+  {
+    "id": "potasyum",
+    "verdict": "fix",
+    "objections": [
+      "TDK Fransızca, Nişanyan Yeni Latince veren dil gösteriyor; yayımdaki emsallerde (kadmiyum, helyum, virüs) bu durumda confidence 'orta' verilir.",
+      "alternatives cümlesindeki 'Nişanyan zincirde Yeni Latince potassiumda bırakır' anlatımı anlaşılmıyor; kaynak adları tam yazılmalı.",
+      "story'de İngilizce sözcüklere doğrudan eklenen 'ashin' ve 'potashe' biçimlerinin okunuşu belirsiz; ek almadan anlatılmalı."
+    ]
+  },
+  {
+    "id": "protokol",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "röfle",
+    "verdict": "fix",
+    "objections": [
+      "currentMeaning'de 'bir rengin, parça parça uygulanmasıyla' tamlayanla tamlananı virgülle ayırıyor; bu virgül yanlıştır.",
+      "İtalyanca riflettere kaynakta '(ışık) yansımak' eylemidir; zincirde ve story'de 'ışığın yansıması' diye ad olarak verilmiş."
+    ]
+  },
+  {
+    "id": "siroz",
+    "verdict": "fix",
+    "objections": [
+      "Yeni Latince cirrhosis halkasının anlamı 'kirli sarı, bej' verilmiş; kaynaktaki 'a.a.' hastalığın adını gösterir, story de renk adının hastalığa verildiğini söyler."
+    ]
+  },
+  {
+    "id": "skolastik",
+    "verdict": "fix",
+    "objections": [
+      "'Ortaçağ' TDK yazımına göre 'Orta Çağ' olmalı; hata story, shortMeaning, currentMeaning ve iki zincir anlamında geçiyor.",
+      "chain[0].meaning içindeki 'alim' TDK yazımına göre 'âlim' olmalı.",
+      "currentMeaning 'İnancı kilisenin öğretisiyle birleştirmeye çalışan' diyerek TDK tanımını bozuyor; TDK inanç ile bilginin kiliseyle uzlaştırılmasından söz eder."
+    ]
+  },
+  {
+    "id": "somya",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "tiryak",
+    "verdict": "fix",
+    "objections": [
+      "TDK Arapça, Nişanyan Farsça veren dil gösteriyor; yayımdaki emsallerde (nezaket, sümbül, dut) bu durumda confidence 'orta' verilir.",
+      "chain[1].meaning içindeki 'anti-zehir' Türkçe bir sözcük değildir; 'panzehir' olmalı.",
+      "alternatives cümlesindeki 'Nişanyan zincirde Farsça tiryāk üzerinden gösterir' anlatımında kaynak adları kısaltılmış; tam ad yazılmalı.",
+      "story'deki 'panzehirin' biçimi TDK'nin 'panzehir, -hri' kaydına göre 'panzehrin' olmalı."
+    ]
+  },
+  {
+    "id": "viyola",
+    "verdict": "ok",
+    "objections": []
+  },
+  {
+    "id": "viyolonsel",
+    "verdict": "ok",
+    "objections": []
+  }
+]
