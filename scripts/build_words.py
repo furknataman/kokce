@@ -31,7 +31,8 @@ import sys
 
 from normalize_translit import normalize_item
 from validate_words import (
-    LANGUAGES, MAX_BYTES, RARITY, SCHEMA_VERSION, collect_languages, nfc, slugify_id,
+    LANGUAGES, PUBLISHED_MAX_BYTES, PUBLISHED_MAX_ENV, RARITY, SCHEMA_VERSION,
+    collect_languages, nfc, published_max_bytes, size_problem, slugify_id,
     validate_words_file,
 )
 
@@ -273,6 +274,10 @@ def main(argv=None):
     parser.add_argument("--no-bump", action="store_true",
                         help="contentVersion'ı artırmaz; içerik değişmeyen "
                              "yeniden üretimlerde kullanılır.")
+    parser.add_argument("--published-max-bytes", type=int, metavar="BAYT",
+                        help="Yayın koruması (varsayılan %d; %s ortam değişkeni "
+                             "de okunur). Eski sürümler 2 MiB üstünü reddeder."
+                             % (PUBLISHED_MAX_BYTES, PUBLISHED_MAX_ENV))
     args = parser.parse_args(argv)
 
     items, batch_paths = load_batches(args.batches_dir)
@@ -364,19 +369,21 @@ def main(argv=None):
     out_dir = os.path.dirname(os.path.abspath(args.out))
     if out_dir:
         os.makedirs(out_dir, exist_ok=True)
-    # ponytail: sıkışık yazım + satır başına bir kelime. Uygulama uzak katalogda
-    # 2 MB üstünü reddeder (WordRepository.maximumBytes); satırlar diff'i okunur tutar.
+    # ponytail: sıkışık yazım + satır başına bir kelime. Boyut iki sınırla denetlenir:
+    # uygulama 10 MiB üstünü (WordRepository.maximumBytes), yayın koruması 2 MiB
+    # üstünü (eski sürümler) reddeder; satırlar diff'i okunur tutar.
     compact = lambda value: json.dumps(value, ensure_ascii=False, separators=(",", ":"))
     head = ",".join("%s:%s" % (compact(k), compact(v))
                     for k, v in document.items() if k != "words")
     text = "{%s,\"words\":[\n%s\n]}\n" % (head, ",\n".join(compact(w) for w in words))
     size = len(text.encode("utf-8"))
-    if size > MAX_BYTES:
-        raise SystemExit("words.json %d bayt; uygulama sınırı %d bayt. Dosya yazılmadı."
-                         % (size, MAX_BYTES))
+    limit = published_max_bytes(args.published_max_bytes)
+    problem = size_problem(size, limit)
+    if problem:
+        raise SystemExit("words.json %s. Dosya yazılmadı." % problem)
     with open(args.out, "w", encoding="utf-8") as handle:
         handle.write(text)
-    print("boyut: %d bayt (sınır %d, kalan %d)" % (size, MAX_BYTES, MAX_BYTES - size))
+    print("boyut: %d bayt (yayın koruması %d, kalan %d)" % (size, limit, limit - size))
 
     print("Parti dosyası: %d · madde: %d" % (len(batch_paths), len(items)))
     print("ok: %d · fix: %d · drop: %d · otomatik: %d · kararsız: %d · "
@@ -396,7 +403,7 @@ def main(argv=None):
 
     if args.no_validate:
         return 0
-    errors = validate_words_file(args.out)
+    errors = validate_words_file(args.out, args.published_max_bytes)
     if errors:
         for line in errors:
             print(line)

@@ -13,10 +13,13 @@ struct ShippedCatalogTests {
         .deletingLastPathComponent()   // koken
         .appendingPathComponent("Resources/Content/words.json")
 
-    @Test("words.json çözülür ve 2 MB sınırının altında kalır")
+    @Test("words.json çözülür; uygulama sınırının ve 2 MiB yayın korumasının altında kalır")
     func decodesShippedCatalog() throws {
         let data = try Data(contentsOf: Self.url)
         #expect(data.count <= WordRepository.maximumBytes)
+        // GitHub main'den eski sürümler de indirir; onlar 2 MiB üstünü reddeder.
+        #expect(data.count <= WordRepository.publishedMaximumBytes)
+        #expect(WordRepository.publishedMaximumBytes <= WordRepository.maximumBytes)
         let catalog = try CatalogLoader.decode(data)
         try CatalogLoader.validate(catalog)
         #expect(catalog.word(id: "şoför") != nil)

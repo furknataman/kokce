@@ -23,8 +23,17 @@ public actor WordRepository {
 
     /// Uzak katalog. Depo adı değişirse yalnızca burası güncellenir.
     public static let remoteURL = URL(string: "https://raw.githubusercontent.com/furknataman/kokce/main/Resources/Content/words.json")!
-    public static let maximumBytes = 2 * 1024 * 1024
-    public static let timeout: TimeInterval = 10
+    /// Bu sürümün kabul ettiği en büyük uzak katalog (10 MiB).
+    public static let maximumBytes = 10 * 1024 * 1024
+    /// GitHub `main`'de yayımlanan katalog için koruma. 1.0 ve 1.1 sürümleri
+    /// 2 MiB üstünü reddeder; bu sürüm yaygınlaşana kadar yayımlanan dosya bu
+    /// sınırın altında kalır (`scripts/validate_words.py` aynı değeri denetler).
+    public static let publishedMaximumBytes = 2 * 1024 * 1024
+    /// Veri gelmeden geçebilecek en uzun süre. Takılan bağlantı çabuk bırakılır.
+    public static let idleTimeout: TimeInterval = 15
+    /// Tüm indirmenin süresi. 10 MiB yaklaşık 1 Mbit/sn hızda ~85 sn sürer;
+    /// yavaş bağlantı payıyla 120 sn. Arka planda, günde bir kez çalışır.
+    public static let resourceTimeout: TimeInterval = 120
     /// İki kontrol arası en az bir gün.
     public static let checkInterval: TimeInterval = 24 * 60 * 60
 
@@ -161,20 +170,20 @@ public actor WordRepository {
     /// `URLCache` kapalıdır; açık olsaydı 304 sessizce 200'e çevrilip
     /// önbellekten yanıtlanır ve "değişmedi" durumu hiç görülmezdi.
     ///
-    /// Gövde akış hâlinde okunur ve sayılır: 2 MB sınırı aşıldığı anda döngüden
+    /// Gövde akış hâlinde okunur ve sayılır: `maximumBytes` aşıldığı anda döngüden
     /// çıkılır, akış iptal olur. Sınır, tüm dosya belleğe alındıktan sonra değil
     /// indirme sırasında uygulanır.
     public static let download: Fetch = { url, etag in
         let configuration = URLSessionConfiguration.ephemeral
         configuration.urlCache = nil
         configuration.requestCachePolicy = .reloadIgnoringLocalCacheData
-        configuration.timeoutIntervalForRequest = timeout
-        configuration.timeoutIntervalForResource = timeout
+        configuration.timeoutIntervalForRequest = idleTimeout
+        configuration.timeoutIntervalForResource = resourceTimeout
         let session = URLSession(configuration: configuration)
         defer { session.finishTasksAndInvalidate() }
 
         var request = URLRequest(url: url)
-        request.timeoutInterval = timeout
+        request.timeoutInterval = idleTimeout
         if let etag { request.setValue(etag, forHTTPHeaderField: "If-None-Match") }
 
         let (stream, response) = try await session.bytes(for: request)

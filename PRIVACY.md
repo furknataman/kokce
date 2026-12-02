@@ -14,6 +14,9 @@ Kökçe hiçbir kişisel veri toplamaz.
   anlamak için `If-None-Match` başlığı gönderilir.
 - **Bildirimler yereldir.** Günlük hatırlatma cihazda planlanır, sunucudan
   gönderilmez.
+- **Kelime önerileri.** "Kelime öner" yalnızca sizin e-posta uygulamanızda
+  hazır bir ileti açar; öneri, siz gönderirseniz kendi e-posta hesabınızdan
+  gider. Uygulama öneriyi saklamaz, göndermez ve hiçbir bilgi toplamaz.
 - **Silme.** Uygulamayı silmek cihazdaki tüm verisini de siler; bizde saklanan
   bir kopyası yoktur.
 
@@ -34,6 +37,9 @@ Kökçe collects no personal data.
   request to the dictionary file on GitHub (github.com/furknataman/kokce), sending only an `If-None-Match`
   header to learn whether the file changed.
 - **Notifications are local**, scheduled on the device.
+- **Word suggestions.** "Suggest a word" only opens a prepared message in your
+  own email app; if you send it, it goes from your own email account. The app
+  neither stores nor sends the suggestion and collects nothing.
 - **Deleting the app** deletes all of its data; we keep no copy.
 
 Questions: solvyy.app@gmail.com

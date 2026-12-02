@@ -47,4 +47,11 @@ enum Symbols {
     static let onboardingTheme = "paintpalette"
     /// Tema seçicide seçili temanın işareti.
     static let themeSelected = "checkmark.circle.fill"
+
+    // MARK: - Kelime öner
+
+    /// Ayarlar'daki "Kelime öner" satırı ve Arama'daki öneri düğmesi.
+    static let suggestWord = "text.badge.plus"
+    /// Öneri sayfasındaki "E-postayı hazırla" düğmesi.
+    static let suggestSend = "envelope"
 }

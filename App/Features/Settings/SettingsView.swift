@@ -11,6 +11,7 @@ struct SettingsView: View {
 
     @Environment(AppModel.self) private var model
     @Environment(\.requestReview) private var requestReview
+    @State private var suggestion: SuggestionRequest?
 
     private static let repositoryURL = URL(string: "https://github.com/furknataman/kokce")!
     private static let privacyURL = URL(string: "https://github.com/furknataman/kokce/blob/main/PRIVACY.md")!
@@ -31,6 +32,7 @@ struct SettingsView: View {
                 theme(selection: $model.theme)
                 wordOfDay(mode: $model.wordOfDayMode)
                 notifications
+                suggest
                 content
                 about
             }
@@ -41,6 +43,23 @@ struct SettingsView: View {
             .navigationTitle("tab.settings")
             .tint(Theme.accent)
         }
+        .sheet(item: $suggestion) { SuggestWordSheet(word: $0.word) }
+    }
+
+    /// Sözlükte olmayan kelimeyi e-postayla önermek; sunucu ya da hesap yok.
+    private var suggest: some View {
+        Section {
+            Button {
+                suggestion = SuggestionRequest()
+            } label: {
+                Label("settings.suggest", systemImage: Symbols.suggestWord)
+            }
+        } header: {
+            Text("settings.suggest.section")
+        } footer: {
+            Text("settings.suggest.footer")
+        }
+        .listRowBackground(Theme.parchmentDeep)
     }
 
     /// Tema seçimi. Seçilen tema widget'lara da uygulanır; sekme ağacı

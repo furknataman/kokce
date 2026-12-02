@@ -9,6 +9,12 @@ Kullanım:
     python3 scripts/validate_words.py --batch scripts/batches/01.json
     python3 scripts/validate_words.py --batch a.json --batch b.json
     python3 scripts/validate_words.py --words yol/words.json
+    python3 scripts/validate_words.py --published-max-bytes 10485760
+
+Boyut iki sınırla denetlenir: MAX_BYTES (uygulamanın kabul ettiği üst sınır)
+ve PUBLISHED_MAX_BYTES (GitHub main'de yayımlanan katalog için koruma; eski
+sürümler 2 MiB üstünü reddeder). Koruma --published-max-bytes ya da
+KOKCE_PUBLISHED_MAX_BYTES ortam değişkeniyle değiştirilir; MAX_BYTES'ı aşamaz.
 
 Hata biçimi: dosya:id:alan: mesaj — en az bir hata varsa çıkış kodu 1.
 Şema belgesi: scripts/schema.md
@@ -22,8 +28,14 @@ import sys
 import unicodedata
 
 SCHEMA_VERSION = 1
-# Uygulamanın uzak katalogda kabul ettiği üst sınır (WordRepository.maximumBytes).
-MAX_BYTES = 2 * 1024 * 1024
+# Uygulamanın uzak katalogda kabul ettiği üst sınır (WordRepository.maximumBytes,
+# 1.2 ve sonrası).
+MAX_BYTES = 10 * 1024 * 1024
+# GitHub main'de yayımlanan katalog için koruma (WordRepository.publishedMaximumBytes).
+# 1.0 ve 1.1 sürümleri 2 MiB üstü kataloğu reddeder; 1.2 yeterince yaygınlaşana
+# kadar yayımlanan dosya bu sınırın altında kalır.
+PUBLISHED_MAX_BYTES = 2 * 1024 * 1024
+PUBLISHED_MAX_ENV = "KOKCE_PUBLISHED_MAX_BYTES"
 
 # scripts/schema.md "Dil kodları" tablosunun birebir karşılığı.
 # Yeni kod önce schema.md'ye, sonra buraya eklenir.
@@ -417,7 +429,30 @@ def validate_batch_file(path):
     return rep.errors
 
 
-def validate_words_file(path):
+def published_max_bytes(override=None):
+    """Yayın korumasının geçerli değeri: argüman, ortam değişkeni, varsayılan.
+
+    Hiçbir değer MAX_BYTES'ı aşamaz; uygulamanın kendisi daha büyüğünü almaz.
+    """
+    if override is None:
+        override = os.environ.get(PUBLISHED_MAX_ENV) or None
+    value = PUBLISHED_MAX_BYTES if override is None else int(override)
+    return min(value, MAX_BYTES)
+
+
+def size_problem(size, published_max=None):
+    """Boyut sınırlardan birini aşıyorsa açıklayan metni, yoksa None döner."""
+    limit = published_max_bytes(published_max)
+    if size > MAX_BYTES:
+        return "%d bayt; uygulama %d bayt üstünü reddeder" % (size, MAX_BYTES)
+    if size > limit:
+        return ("%d bayt; yayın koruması %d bayt (1.0–1.1 sürümleri 2 MiB üstünü "
+                "reddeder; değiştirmek için --published-max-bytes ya da %s)"
+                % (size, limit, PUBLISHED_MAX_ENV))
+    return None
+
+
+def validate_words_file(path, published_max=None):
     """Birleşik words.json dosyası."""
     rep = Reporter(path)
     try:
@@ -426,9 +461,9 @@ def validate_words_file(path):
     except (OSError, ValueError) as exc:
         rep.add("-", "-", "okunamadı: %s" % exc)
         return rep.errors
-    size = os.path.getsize(path)
-    if size > MAX_BYTES:
-        rep.add("-", "-", "%d bayt; uygulama %d bayt üstünü reddeder" % (size, MAX_BYTES))
+    problem = size_problem(os.path.getsize(path), published_max)
+    if problem:
+        rep.add("-", "-", problem)
     if not isinstance(data, dict):
         rep.add("-", "-", "kök öğe nesne olmalı, %s geldi" % type(data).__name__)
         return rep.errors
@@ -516,6 +551,9 @@ def main(argv=None):
                         help="Parti dosyası (çıplak JSON dizi). Tekrarlanabilir.")
     parser.add_argument("--words", metavar="DOSYA",
                         help="Birleşik words.json dosyası.")
+    parser.add_argument("--published-max-bytes", type=int, metavar="BAYT",
+                        help="Yayın koruması (varsayılan %d; %s ortam değişkeni "
+                             "de okunur)." % (PUBLISHED_MAX_BYTES, PUBLISHED_MAX_ENV))
     args = parser.parse_args(argv)
 
     errors = []
@@ -529,7 +567,7 @@ def main(argv=None):
             # Henüz içerik birleştirilmemiş olabilir; bu bir hata değil.
             print("Henüz içerik yok: %s (doğrulanacak bir şey bulunamadı)" % path)
             return 0
-        errors.extend(validate_words_file(path))
+        errors.extend(validate_words_file(path, args.published_max_bytes))
         checked += 1
 
     if errors:

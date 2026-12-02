@@ -114,7 +114,7 @@ struct WordRepositoryTests {
         #expect(FileManager.default.fileExists(atPath: sandbox.cacheURL.path) == false)
     }
 
-    @Test("2 MB üstü dosya reddedilir")
+    @Test("10 MiB üstü dosya reddedilir")
     func rejectsOversizedDownload() async throws {
         let sandbox = try Sandbox()
         defer { sandbox.tearDown() }

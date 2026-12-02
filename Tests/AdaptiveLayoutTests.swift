@@ -147,6 +147,41 @@ struct AdaptiveLayoutTests {
         try await snapshot(window, "settings-ax3")
     }
 
+    /// "Kelime öner" sayfası boş (düğme soluk), ön doldurulmuş ve en büyük
+    /// erişilebilirlik boylarından birinde; ayrıca Arama'nın sonuçsuz hâli
+    /// (öneri düğmesi görünür olmalı).
+    @Test("Kelime öner sayfası ve sonuçsuz arama gerçek pencerede render edilir")
+    func rendersSuggestWordSheet() async throws {
+        let model = AppModel()
+        await model.load()
+        let scene = try #require(UIApplication.shared.connectedScenes.first as? UIWindowScene)
+        let window = UIWindow(windowScene: scene)
+        window.makeKeyAndVisible()
+        defer { window.isHidden = true }
+
+        window.rootViewController = UIHostingController(
+            rootView: SuggestWordSheet(focusesOnAppear: false)
+                .environment(\.locale, Locale(identifier: "tr")))
+        try await snapshot(window, "suggest-empty")
+
+        window.rootViewController = UIHostingController(
+            rootView: SuggestWordSheet(word: "  muşamba ", focusesOnAppear: false)
+                .environment(\.locale, Locale(identifier: "tr")))
+        try await snapshot(window, "suggest-filled")
+
+        window.rootViewController = UIHostingController(
+            rootView: SuggestWordSheet(word: "muşamba", focusesOnAppear: false)
+                .environment(\.dynamicTypeSize, .accessibility3))
+        try await snapshot(window, "suggest-ax3")
+
+        model.selectedTab = .search
+        model.searchText = "zğzğ"
+        #expect(model.searchResults.isEmpty)
+        window.rootViewController = UIHostingController(rootView: RootTabView().environment(model))
+        try await snapshot(window, "search-no-results")
+        model.searchText = ""
+    }
+
     @discardableResult
     private func snapshot(_ window: UIWindow, _ name: String) async throws -> UIImage {
         try await Task.sleep(for: .seconds(2))

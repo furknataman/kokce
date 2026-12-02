@@ -737,6 +737,54 @@
         }
       }
     },
+    "search.noResults.body": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check the spelling. Couldn’t find it? You can suggest this word so we can add it to the dictionary."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yazımı denetleyin. Bulamadınız mı? Bu kelimeyi sözlüğe eklememiz için bize önerebilirsiniz."
+          }
+        }
+      }
+    },
+    "search.noResults.title": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No results for “%@”"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "«%@» bulunamadı"
+          }
+        }
+      }
+    },
+    "search.suggest": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggest this word"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu kelimeyi öner"
+          }
+        }
+      }
+    },
     "settings.about": {
       "localizations": {
         "en": {
@@ -1041,6 +1089,54 @@
         }
       }
     },
+    "settings.suggest": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggest a word"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kelime öner"
+          }
+        }
+      }
+    },
+    "settings.suggest.footer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send us a word you couldn’t find in the dictionary by email."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sözlükte bulamadığınız bir kelimeyi e-postayla bize iletin."
+          }
+        }
+      }
+    },
+    "settings.suggest.section": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contribute"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Katkıda bulunun"
+          }
+        }
+      }
+    },
     "settings.theme": {
       "localizations": {
         "en": {
@@ -1133,6 +1229,246 @@
           "stringUnit": {
             "state": "translated",
             "value": "%1$@ — %2$@\n\n#Kökçe"
+          }
+        }
+      }
+    },
+    "suggest.cancel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vazgeç"
+          }
+        }
+      }
+    },
+    "suggest.intro": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type the word you’d like to see in the dictionary. Your email app then opens, and you can review the message before sending it."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sözlükte görmek istediğiniz kelimeyi yazın. Ardından e-posta uygulamanız açılır; iletiyi göndermeden önce görebilirsiniz."
+          }
+        }
+      }
+    },
+    "suggest.mail.note": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Note: %@"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not: %@"
+          }
+        }
+      }
+    },
+    "suggest.mail.word": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggested word: %@"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Önerilen kelime: %@"
+          }
+        }
+      }
+    },
+    "suggest.noMail.copy": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy address"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adresi kopyala"
+          }
+        }
+      }
+    },
+    "suggest.noMail.message": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You can email your suggestion to %@."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Önerinizi %@ adresine e-postayla gönderebilirsiniz."
+          }
+        }
+      }
+    },
+    "suggest.noMail.ok": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tamam"
+          }
+        }
+      }
+    },
+    "suggest.noMail.title": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No email app found"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E-posta uygulaması bulunamadı"
+          }
+        }
+      }
+    },
+    "suggest.note": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Note (optional)"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not (isteğe bağlı)"
+          }
+        }
+      }
+    },
+    "suggest.note.prompt": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Its meaning, where you heard it, or what you’re curious about"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anlamı, nerede duyduğunuz ya da merak ettikleriniz"
+          }
+        }
+      }
+    },
+    "suggest.privacy": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The app collects nothing; your suggestion is sent from your own email app."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uygulama hiçbir bilgi toplamaz; öneriniz kendi e-posta uygulamanızdan gönderilir."
+          }
+        }
+      }
+    },
+    "suggest.send": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prepare email"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E-postayı hazırla"
+          }
+        }
+      }
+    },
+    "suggest.title": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggest a word"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kelime öner"
+          }
+        }
+      }
+    },
+    "suggest.word": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Word"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kelime"
+          }
+        }
+      }
+    },
+    "suggest.word.prompt": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For example: muşamba"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Örneğin: muşamba"
           }
         }
       }

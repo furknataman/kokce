@@ -11,13 +11,17 @@ struct SearchView: View {
 
     @Environment(AppModel.self) private var model
     @Environment(\.horizontalSizeClass) private var horizontalSizeClass
+    @State private var suggestion: SuggestionRequest?
 
     var body: some View {
-        if horizontalSizeClass == .compact {
-            stack
-        } else {
-            split
+        Group {
+            if horizontalSizeClass == .compact {
+                stack
+            } else {
+                split
+            }
         }
+        .sheet(item: $suggestion) { SuggestWordSheet(word: $0.word) }
     }
 
     private var stack: some View {
@@ -46,16 +50,33 @@ struct SearchView: View {
         .searchable(text: $model.searchText, prompt: Text("dictionary.search"))
     }
 
-    private var isQueryEmpty: Bool {
-        model.searchText.trimmingCharacters(in: .whitespaces).isEmpty
+    private var query: String {
+        model.searchText.trimmingCharacters(in: .whitespacesAndNewlines)
     }
 
     @ViewBuilder
     private var placeholder: some View {
-        if isQueryEmpty {
+        if query.isEmpty {
             ContentUnavailableView("search.hint", systemImage: Symbols.searchHint)
         } else {
-            ContentUnavailableView.search(text: model.searchText)
+            // Sonuç yoksa aranan kelime tek dokunuşla önerilebilir; sorgu
+            // öneri sayfasına hazır gelir.
+            ContentUnavailableView {
+                Label(String(format: String(localized: "search.noResults.title"), query),
+                      systemImage: Symbols.searchHint)
+            } description: {
+                Text("search.noResults.body")
+            } actions: {
+                Button {
+                    suggestion = SuggestionRequest(word: query)
+                } label: {
+                    Label("search.suggest", systemImage: Symbols.suggestWord)
+                        .font(.headline)
+                }
+                .buttonStyle(.borderedProminent)
+                .controlSize(.large)
+                .tint(Theme.accent)
+            }
         }
     }
 

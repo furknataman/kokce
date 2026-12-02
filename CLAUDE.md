@@ -45,9 +45,19 @@ String Catalogs + App Intents. iOS 18+, iPhone (dikey + yatay), iPad ve iPhone D
   → önbellek; aksi hâlde bundle. Bozuk önbellek silinir.
 - Depo: https://github.com/furknataman/kokce — uzak katalog adresi
   `WordRepository.remoteURL` sabitindedir, tek yerde durur.
-- Uzaktan güncelleme: günde bir kez `If-None-Match` (ETag) ile GET, 10 sn
-  timeout, 2 MB sınır; tam decode + doğrulama geçerse App Group konteynerine
-  atomik yazılır. Delta yok, tam dosya değişimi.
+- Uzaktan güncelleme: günde bir kez `If-None-Match` (ETag) ile GET; tam decode +
+  doğrulama geçerse App Group konteynerine atomik yazılır. Delta yok, tam dosya değişimi.
+  - **Zaman aşımı (1.2):** boşta 15 sn (`idleTimeout`: istek + veri gelmeden geçen süre),
+    tüm indirme 120 sn (`resourceTimeout`). 10 MiB ~1 Mbit/sn hızda ~85 sn sürer; tek
+    10 sn sınır büyük katalogu yavaş bağlantıda hiç indiremezdi. 1.1'e kadar ikisi de 10 sn.
+  - **Boyut iki sınırlı:** uygulama (1.2+) 10 MiB'a kadar kabul eder
+    (`WordRepository.maximumBytes`); **1.0 ve 1.1 ise 2 MiB üstünü reddeder.** GitHub
+    `main`'deki katalogu eski sürümler de indirdiği için yayımlanan dosya, 1.2 yeterince
+    yaygınlaşana kadar **2 MiB yayın korumasının** (`WordRepository.publishedMaximumBytes`,
+    scriptlerde `PUBLISHED_MAX_BYTES`) altında kalır. `build_words.py` korumayı aşan
+    dosyayı yazmaz; `validate_words.py` ve `ShippedCatalogTests` her iki sınırı denetler.
+    Koruma `--published-max-bytes BAYT` ya da `KOKCE_PUBLISHED_MAX_BYTES` ile yükseltilir
+    (en çok 10 MiB); varsayılanı ve Swift sabitini değiştirmek ayrı bir karardır.
 - Kelime kimliği, `word` alanının Türkçe küçük harfli biçimidir (`çay` → `çay`,
   boşluk → `-`); kuralın tek doğruluk kaynağı `scripts/validate_words.py`.
   Deep link'te kimlik yüzde kodlanır (`KokenKit/DeepLink`).
@@ -143,5 +153,12 @@ String Catalogs + App Intents. iOS 18+, iPhone (dikey + yatay), iPad ve iPhone D
   `RootNetwork.links(in:)` doc yorumunda.
 - İçerik genişletme: edebî/Osmanlıca ağırlıklı ~300 kelime (`scripts/edebilist.raw.json`),
   mevcut `schedule.ids` sonuna eklenir; mağaza sürümü beklemeden GitHub'dan dağıtılır.
-- **Uzak katalog boyut sınırı:** `WordRepository` 2 MB kabul ediyor. v10'dan beri `build_words.py` sıkışık yazar (satır başına bir kelime) ve 2 MB'ı aşan dosyayı yazmaz; `validate_words.py` ve `ShippedCatalogTests` de denetler. v10 = 1,92 MB (1327 kelime, ~1,45 KB/kelime): sınır kalkmadan ~115 kelime daha sığar. v9 ile çevriyazı okur yazımına çevrildi (`scripts/normalize_translit.py`; `build_words.py` uygular, `validate_words.py` denetler).
-  ~1000 kelimeyi geçmeden 1.1'de sınırı 5 MB yap; o sürüm çıkana kadar içerik 2 MB altında kalmalı.
+- **Uzak katalog boyut sınırı:** 1.2 sınırı 10 MiB'a çıkardı (bkz. Veri); yayın koruması 2 MiB'da
+  kalıyor. v10'dan beri `build_words.py` sıkışık yazar (satır başına bir kelime). v10 = 1,92 MB
+  (1327 kelime, ~1,45 KB/kelime): koruma kalkmadan ~115 kelime daha sığar. v9 ile çevriyazı okur
+  yazımına çevrildi (`scripts/normalize_translit.py`; `build_words.py` uygular, `validate_words.py` denetler).
+- **Kelime öner (1.2):** `App/Features/Suggest/`. Ayarlar'da "Katkıda bulunun" bölümü ve Arama'da
+  sonuç yokken "Bu kelimeyi öner" düğmesi (sorgu ön doldurulur). Sayfa: kelime + isteğe bağlı not,
+  `MFMailComposeViewController`; e-posta hesabı yoksa `mailto:` (yüzde kodlu), o da açılmazsa adresi
+  kopyalatan uyarı. Alıcı `solvyy.app@gmail.com`, konu `Kökçe kelime önerisi: <kelime>` (bilerek
+  yerelleştirilmez). Sunucu yok, uygulama hiçbir şey toplamaz (`PRIVACY.md`).

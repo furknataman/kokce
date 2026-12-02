@@ -253,7 +253,13 @@ genişletir: madde ya insan/LLM incelemesinden ya da programatik çapraz
 denetimden geçmiştir.
 
 Dosya sıkışık yazılır, her kelime ayrı satırdadır (diff okunur kalır). Boyut
-2 MB'ı aşarsa dosya yazılmaz; kalan pay her yazımda basılır.
+iki sınırla denetlenir: uygulamanın kabul ettiği üst sınır 10 MiB
+(`WordRepository.maximumBytes`, 1.2 ve sonrası), GitHub `main`'de yayımlanan
+dosya için koruma 2 MiB (`PUBLISHED_MAX_BYTES`; 1.0–1.1 sürümleri 2 MiB üstünü
+reddeder). Koruma aşılırsa dosya yazılmaz; kalan pay her yazımda basılır.
+Koruma, 1.2 yeterince yaygınlaşınca `--published-max-bytes BAYT` ya da
+`KOKCE_PUBLISHED_MAX_BYTES` ortam değişkeniyle yükseltilir (en çok 10 MiB);
+`validate_words.py` aynı bayrağı ve değişkeni okur.
 
 `schedule.ids` mevcut `words.json` sırasını korur, düşen id'leri atar, yeni
 id'leri sabit tohumla (`random.Random(2026)`) karıştırıp **sona** ekler. Var
