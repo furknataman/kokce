@@ -177,6 +177,54 @@
         }
       }
     },
+    "detail.rootLinks": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crossing paths"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yolları kesişenler"
+          }
+        }
+      }
+    },
+    "detail.rootLinks.caption": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crosses paths in %1$@ as «%2$@»"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ dilinde «%2$@» biçiminde kesişiyor"
+          }
+        }
+      }
+    },
+    "detail.selectWord": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a word"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bir kelime seçin"
+          }
+        }
+      }
+    },
     "detail.share": {
       "localizations": {
         "en": {
@@ -353,6 +401,102 @@
         }
       }
     },
+    "intents.openWord.parameter": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Word"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kelime"
+          }
+        }
+      }
+    },
+    "intents.openWord.title": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open word"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kelimeyi aç"
+          }
+        }
+      }
+    },
+    "intents.todayWord.dialog": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today's word is %1$@ — %2$@"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bugünün kelimesi %1$@ — %2$@"
+          }
+        }
+      }
+    },
+    "intents.todayWord.empty": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No word for today yet."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bugünün kelimesi henüz hazır değil."
+          }
+        }
+      }
+    },
+    "intents.todayWord.title": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Word of the day"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Günün kelimesi"
+          }
+        }
+      }
+    },
+    "intents.word.typeName": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Word"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kelime"
+          }
+        }
+      }
+    },
     "notification.title": {
       "localizations": {
         "en": {
@@ -365,6 +509,214 @@
           "stringUnit": {
             "state": "translated",
             "value": "Günün kelimesi: %1$@"
+          }
+        }
+      }
+    },
+    "onboarding.explore.body": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filter the dictionary by language of origin and add the words you love to your favourites. “Crossing paths” brings together words born from the same root."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sözlükte köken diline göre süzün, sevdiğiniz kelimeleri favorilere ekleyin. «Yolları kesişenler» aynı kökten doğan kelimeleri bir araya getirir."
+          }
+        }
+      }
+    },
+    "onboarding.explore.title": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Explore the roots"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kökleri keşfedin"
+          }
+        }
+      }
+    },
+    "onboarding.intro.body": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discover each day where a word comes from and how it travelled from language to language. Over 800 words, with their sources."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Her gün bir kelimenin nereden geldiğini ve dilden dile nasıl yol aldığını keşfedin. 800'den fazla kelime, kaynaklarıyla birlikte."
+          }
+        }
+      }
+    },
+    "onboarding.intro.title": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The story of words"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kelimelerin hikâyesi"
+          }
+        }
+      }
+    },
+    "onboarding.next": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Devam"
+          }
+        }
+      }
+    },
+    "onboarding.skip": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skip"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geç"
+          }
+        }
+      }
+    },
+    "onboarding.start": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get Started"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Başla"
+          }
+        }
+      }
+    },
+    "onboarding.theme.body": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your theme applies to the whole app and to your widgets. You can change it anytime in Settings."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seçtiğiniz tema uygulamanın tamamına ve widget'lara birlikte uygulanır. Dilediğiniz zaman Ayarlar'dan değiştirebilirsiniz."
+          }
+        }
+      }
+    },
+    "onboarding.theme.title": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose your theme"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temanızı seçin"
+          }
+        }
+      }
+    },
+    "onboarding.widget.body": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add the Kökçe widget to your Home Screen or Lock Screen. Touch and hold the widget and edit it to choose between everyday and lesser-known words."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ana ekrana ya da kilit ekranına Kökçe widget'ını ekleyin. Widget'a uzun basıp düzenlediğinizde gündelik ya da az bilinen kelimeler arasından seçim yapabilirsiniz."
+          }
+        }
+      }
+    },
+    "onboarding.widget.title": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Word of the day on your Home Screen"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Günün kelimesi ana ekranınızda"
+          }
+        }
+      }
+    },
+    "rootFamilies.empty": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No crossing paths yet."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Henüz kesişen yol yok."
+          }
+        }
+      }
+    },
+    "rootFamilies.title": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crossing paths"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yolları kesişenler"
           }
         }
       }
@@ -689,6 +1041,38 @@
         }
       }
     },
+    "settings.theme": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Theme"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tema"
+          }
+        }
+      }
+    },
+    "settings.theme.footer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The theme also applies to your widgets."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tema, widget'lara da uygulanır."
+          }
+        }
+      }
+    },
     "settings.version": {
       "localizations": {
         "en": {
@@ -817,6 +1201,86 @@
         }
       }
     },
+    "theme.aegean": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aegean"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ege"
+          }
+        }
+      }
+    },
+    "theme.charcoal": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Charcoal"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kömür"
+          }
+        }
+      }
+    },
+    "theme.lavender": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lavender"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lavanta"
+          }
+        }
+      }
+    },
+    "theme.olive": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Olive"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zeytin"
+          }
+        }
+      }
+    },
+    "theme.parchment": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parchment"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parşömen"
+          }
+        }
+      }
+    },
     "today.empty": {
       "localizations": {
         "en": {
@@ -829,6 +1293,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bugünün kelimesi henüz hazır değil."
+          }
+        }
+      }
+    },
+    "today.menu.rootFamilies": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crossing paths"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yolları kesişenler"
           }
         }
       }

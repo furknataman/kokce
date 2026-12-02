@@ -7,7 +7,7 @@ struct AttestationCard: View {
     let attestation: Attestation
 
     var body: some View {
-        SectionCard(title: "detail.attestation", systemImage: "text.book.closed") {
+        SectionCard(title: "detail.attestation", systemImage: Symbols.attestation) {
             VStack(alignment: .leading, spacing: 4) {
                 Text(attestation.source)
                     .font(.body.weight(.medium))
@@ -35,7 +35,7 @@ struct RelativesCard: View {
     let relatives: [Relative]
 
     var body: some View {
-        SectionCard(title: "detail.relatives", systemImage: "point.3.connected.trianglepath.dotted") {
+        SectionCard(title: "detail.relatives", systemImage: Symbols.relatives) {
             FlowLayout(spacing: 8) {
                 ForEach(relatives, id: \.self) { relative in
                     if let target = model.word(for: relative) {
@@ -77,7 +77,7 @@ struct AlternativesCard: View {
     let alternatives: [String]
 
     var body: some View {
-        SectionCard(title: "detail.alternatives", systemImage: "arrow.triangle.branch") {
+        SectionCard(title: "detail.alternatives", systemImage: Symbols.alternatives) {
             VStack(alignment: .leading, spacing: 8) {
                 ForEach(alternatives, id: \.self) { alternative in
                     Text(alternative)
@@ -95,7 +95,7 @@ struct SourcesCard: View {
     let sources: [Source]
 
     var body: some View {
-        SectionCard(title: "detail.sources", systemImage: "text.quote") {
+        SectionCard(title: "detail.sources", systemImage: Symbols.sources) {
             VStack(alignment: .leading, spacing: 10) {
                 ForEach(sources, id: \.self) { source in
                     if let url = source.url.flatMap(URL.init(string:)) {

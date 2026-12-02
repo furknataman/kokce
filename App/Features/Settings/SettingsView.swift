@@ -4,7 +4,7 @@ import ReviewKit
 import UIKit
 import KokenKit
 
-/// Ayarlar sekmesi: günlük bildirim tercihi, içerik durumu, kaynaklar ve
+/// Ayarlar sekmesi: tema, günlük bildirim tercihi, içerik durumu, kaynaklar ve
 /// hakkında. Bildirim burada yalnızca saklanır; planlamayı
 /// `NotificationScheduler` üstlenir.
 struct SettingsView: View {
@@ -16,20 +16,45 @@ struct SettingsView: View {
     private static let privacyURL = URL(string: "https://github.com/furknataman/kokce/blob/main/PRIVACY.md")!
     private static let systemSettingsURL = URL(string: UIApplication.openSettingsURLString)!
 
+    /// Form'un ölçülen genişliği. iPad'de tam genişliğe yayılmasın diye
+    /// kenar payı buradan hesaplanır; `.frame` vermek kaydırma alanını
+    /// daraltıyordu, `contentMargins` daraltmıyor.
+    @State private var width: CGFloat = 0
+    private var horizontalMargin: CGFloat {
+        max(0, (width - Theme.contentMaxWidth) / 2)
+    }
+
     var body: some View {
         @Bindable var model = model
         return NavigationStack {
             Form {
+                theme(selection: $model.theme)
                 wordOfDay(mode: $model.wordOfDayMode)
                 notifications
                 content
                 about
             }
+            .onGeometryChange(for: CGFloat.self, of: \.size.width) { width = $0 }
+            .contentMargins(.horizontal, horizontalMargin, for: .scrollContent)
             .scrollContentBackground(.hidden)
             .kokenBackground()
             .navigationTitle("tab.settings")
             .tint(Theme.accent)
         }
+    }
+
+    /// Tema seçimi. Seçilen tema widget'lara da uygulanır; sekme ağacı
+    /// `KokenApp`'teki `.id` ile yeni renklerle yeniden kurulur.
+    private func theme(selection: Binding<AppTheme>) -> some View {
+        Section {
+            ThemePicker(selection: selection)
+                .padding(.vertical, 6)
+        } header: {
+            Text("settings.theme")
+        } footer: {
+            Text("settings.theme.footer")
+        }
+        .listRowBackground(Theme.parchmentDeep)
     }
 
     /// Günün kelimesi havuzu. Üç seçenek satır satır listelenir: büyük yazı

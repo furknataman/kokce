@@ -1,34 +1,44 @@
 import SwiftUI
 import KokenKit
 
-/// Sözlük sekmesi: köken dili çipleri ve madde listesi. Deep link
-/// gezinme yığınını doğrudan `AppModel` üzerinden doldurur.
+/// Sözlük sekmesi: köken dili çipleri ve madde listesi. `NavigationSplitView`
+/// iPad'de liste + künyeyi yan yana gösterir, iPhone'da (ve dar iPad
+/// pencerelerinde) kendiliğinden tek sütuna çöker. Deep link seçimi
+/// doğrudan `AppModel` üzerinden doldurur.
 struct DictionaryView: View {
 
     @Environment(AppModel.self) private var model
 
     var body: some View {
-        @Bindable var model = model
-        NavigationStack(path: $model.dictionaryPath) {
-            VStack(spacing: 0) {
-                DictionaryFilterBar()
-                content
-            }
-            .kokenBackground()
-            .navigationTitle("tab.dictionary")
-            .navigationDestination(for: Word.self) { WordDetailView(word: $0) }
+        NavigationSplitView {
+            sidebar
+        } detail: {
+            detail
         }
+    }
+
+    private var sidebar: some View {
+        VStack(spacing: 0) {
+            DictionaryFilterBar()
+            content
+        }
+        .kokenBackground()
+        .navigationTitle("tab.dictionary")
     }
 
     @ViewBuilder
     private var content: some View {
+        @Bindable var model = model
         let words = model.filteredWords
         if words.isEmpty {
             emptyState
         } else {
-            List(words) { word in
-                NavigationLink(value: word) { WordRow(word: word) }
-                    .listRowBackground(Theme.parchment)
+            List(selection: $model.dictionarySelection) {
+                ForEach(words) { word in
+                    WordRow(word: word)
+                        .tag(word)
+                        .listRowBackground(word == model.dictionarySelection ? Theme.parchmentDeep : Theme.parchment)
+                }
             }
             .listStyle(.plain)
             .scrollContentBackground(.hidden)
@@ -36,11 +46,28 @@ struct DictionaryView: View {
     }
 
     @ViewBuilder
+    private var detail: some View {
+        @Bindable var model = model
+        if let word = model.dictionarySelection {
+            NavigationStack(path: $model.dictionaryDetailPath) {
+                WordDetailView(word: word)
+                    .navigationDestination(for: Word.self) { WordDetailView(word: $0) }
+            }
+            .id(word.id)
+        } else {
+            NavigationStack {
+                ContentUnavailableView("detail.selectWord", systemImage: Symbols.selectWord)
+                    .kokenBackground()
+            }
+        }
+    }
+
+    @ViewBuilder
     private var emptyState: some View {
         if model.showFavoritesOnly {
-            ContentUnavailableView("dictionary.favorites.empty", systemImage: "star")
+            ContentUnavailableView("dictionary.favorites.empty", systemImage: Symbols.dictionaryFavoritesEmpty)
         } else {
-            ContentUnavailableView("dictionary.empty", systemImage: "character.book.closed")
+            ContentUnavailableView("dictionary.empty", systemImage: Symbols.dictionaryEmpty)
         }
     }
 }

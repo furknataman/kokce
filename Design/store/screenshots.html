@@ -122,6 +122,70 @@
 
   .screen { position: relative; overflow: hidden; background: #000; }
   .screen img { display: block; width: 100%; }
+
+  /* ---- 07: widget kompozisyonu — tek ana ekran zemini üstünde küçük + orta
+     widget yan yana; kilit ekranı ayrı, köşede yüzen küçük bir kart. Önceki
+     sürümde iki bağlam aynı telefonda üst üste kesik gibi duruyordu ve boş
+     gri "ikon" kareleri taslak görünüyordu — ikisi de kaldırıldı. Ham
+     yakalamalar (shots/widgets/*.png) cihazdan bağımsızdır. ---- */
+  /* Portre kadraj çok uzun (1320×2868) — iki bağlamı `space-evenly` ile tüm
+     yüksekliğe yayıyoruz, yoksa ortada büyük boş alan kalıyor. */
+  .screen.widget-scene {
+    display: flex; flex-direction: column; align-items: center; justify-content: space-evenly;
+    padding: 6% 0;
+    background: radial-gradient(150% 120% at 28% 8%, #FBF4E4 0%, var(--parchment) 48%, #D9CBA7 100%);
+  }
+  .widget-group { display: flex; flex-direction: column; align-items: center; width: 100%; }
+  .widget-label {
+    margin: 0 0 5%; font-size: 34px; font-weight: 600; letter-spacing: .14em;
+    text-transform: uppercase; color: var(--gold-ink);
+  }
+  /* Küçük + orta ikili, ekran genişliğinin ~%96'sı — kenara yakın, azami
+     büyüklükte (önceki sürümde ~%88 kalıp hâlâ küçük görünüyordu). */
+  .widget-home__stack {
+    display: flex; align-items: center; justify-content: center;
+    gap: 3%; width: 100%;
+  }
+  /* `.screen img { width:100% }` (0,1,1) tek sınıflı bir kuraldan (0,1,0)
+     daha spesifiktir; burada atalı iki sınıfla (0,2,0) bilerek geçiliyor. */
+  .widget-shot { display: block; border-radius: 11%; box-shadow: 0 30px 55px rgba(15,16,28,.28); flex: 0 0 auto; }
+  .widget-scene .widget-shot--medium { width: 60%; }
+  .widget-scene .widget-shot--small { width: 33%; }
+  /* Kilit ekranı: koyu zemin + widget'ın kendi render'ı; saat/tarih bağlamı
+     taşıdığı için kalıyor (bu, sistemin kendi kilit ekranını taklit eden bir
+     durum çubuğu/Dynamic Island değil — düz bir okuma yardımcısı). */
+  .lock-badge {
+    width: 82%;
+    background: linear-gradient(180deg, #141d34 0%, #05070f 100%);
+    border-radius: 8%; padding: 8%;
+    display: flex; flex-direction: column; align-items: center;
+    box-shadow: 0 40px 70px rgba(10,10,22,.32), inset 0 0 0 1px rgba(255,255,255,.05);
+  }
+  .lock-badge__time { margin: 0; color: #F6EFDF; font-family: var(--sans); font-weight: 200; font-size: 62px; line-height: 1; }
+  .lock-badge__date { margin: 8px 0 6%; color: rgba(246,239,223,.72); font-size: 26px; font-weight: 500; }
+  .lock-badge .widget-shot--lock { width: 100%; box-shadow: none; }
+  .slide.ipad .widget-label { font-size: 38px; }
+  .slide.ipad .lock-badge__time { font-size: 72px; }
+  .slide.ipad .lock-badge__date { font-size: 30px; }
+
+  /* ---- 08: Siri kompozisyonu — yalnızca soru metni + uygulamanın gerçek
+     snippet render'ı (shots/widgets/siri.png), ikinci bir kart içine
+     oturtulmadan doğrudan büyük gösteriliyor. Sohbet balonu, "orb", sayfa
+     tutamacı gibi iOS/Siri arayüzünü taklit eden hiçbir öğe yok. ---- */
+  .screen.siri-scene {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 0 5%;
+    background: linear-gradient(180deg, #EFE6D2 0%, var(--parchment) 55%);
+  }
+  .siri-query {
+    margin: 0 0 8%; text-align: center; font-family: var(--serif); font-style: italic;
+    font-weight: 600; color: var(--navy); font-size: 58px; line-height: 1.28;
+  }
+  /* Snippet zaten kendi kabı olan bir kart (parşömen zemin + gölge kendi
+     render'ında yok) — ikinci bir beyaz zemine oturtulmuyor, yoksa küçülüp
+     okunmaz hâle geliyordu. En az %90 genişlik: metin ancak böyle okunuyor. */
+  .siri-answer { display: block; width: 94%; border-radius: 40px; box-shadow: 0 30px 60px rgba(20,16,8,.22); }
+  .slide.ipad .siri-query { font-size: 64px; }
 </style>
 
 <body>
@@ -163,7 +227,7 @@
   <svg class="mark"><use href="#filiz"/></svg>
   <div class="caption">
     <p class="eyebrow">Sözlük</p>
-    <h1>500'den fazla<br>kelime, kaynaklı</h1>
+    <h1>800'den fazla<br>kelime, kaynaklı</h1>
     <p class="sub">Köken diline göre süzün, kaynağı görün.</p>
   </div>
   <div class="device"><div class="phone"><div class="screen"><img src="shots/iphone/03-dictionary.png" alt=""></div></div></div>
@@ -193,6 +257,61 @@
   <div class="device"><div class="phone"><div class="screen"><img src="shots/iphone/05-settings.png" alt=""></div></div></div>
 </section>
 
+<p class="label">06 — Yolları kesişenler</p>
+<section class="slide" data-slide="06">
+  <div class="glow"></div>
+  <svg class="mark"><use href="#filiz"/></svg>
+  <div class="caption">
+    <p class="eyebrow">Yolları kesişenler</p>
+    <h1>Kelimeler yolda<br>buluşur</h1>
+    <p class="sub">fikir, tefekkür ve mefkûre aynı halkadan geçer.</p>
+  </div>
+  <div class="device"><div class="phone"><div class="screen"><img src="shots/iphone/06-rootfamilies.png" alt=""></div></div></div>
+</section>
+
+<p class="label">07 — Widget</p>
+<section class="slide" data-slide="07">
+  <div class="glow"></div>
+  <svg class="mark"><use href="#filiz"/></svg>
+  <div class="caption">
+    <p class="eyebrow">Widget</p>
+    <h1>Ana ekranda ve<br>kilit ekranında</h1>
+    <p class="sub">Altı boyut; hangi havuzdan besleneceğini siz seçin.</p>
+  </div>
+  <div class="device"><div class="phone"><div class="screen widget-scene">
+    <div class="widget-group">
+      <p class="widget-label">Ana ekranda</p>
+      <div class="widget-home__stack">
+        <img class="widget-shot widget-shot--medium" src="shots/widgets/medium.png" alt="">
+        <img class="widget-shot widget-shot--small" src="shots/widgets/small.png" alt="">
+      </div>
+    </div>
+    <div class="widget-group">
+      <p class="widget-label">Kilit ekranında</p>
+      <div class="lock-badge">
+        <p class="lock-badge__time">9:41</p>
+        <p class="lock-badge__date">20 Eylül</p>
+        <img class="widget-shot widget-shot--lock" src="shots/widgets/lock.png" alt="">
+      </div>
+    </div>
+  </div></div></div>
+</section>
+
+<p class="label">08 — Siri</p>
+<section class="slide" data-slide="08">
+  <div class="glow"></div>
+  <svg class="mark"><use href="#filiz"/></svg>
+  <div class="caption">
+    <p class="eyebrow">Siri</p>
+    <h1>Sormanız<br>yeter</h1>
+    <p class="sub">"Günün kelimesi ne?" — uygulamayı açmadan cevaplar.</p>
+  </div>
+  <div class="device"><div class="phone"><div class="screen siri-scene">
+    <p class="siri-query">"Günün kelimesi ne?"</p>
+    <img class="siri-answer" src="shots/widgets/siri.png" alt="">
+  </div></div></div>
+</section>
+
 <script>
   (function () {
     var q = new URLSearchParams(location.search);
@@ -210,16 +329,22 @@
               eyebrow: 'Kökçe', long: false,
               h1: 'Geniş ekranda<br>aynı zarafet',
               sub: 'Aynı sözlük, iPad için yerleşmiş hâliyle.' },
-      '05': { src: 'shots/ipad/05-settings.png' }
+      '05': { src: 'shots/ipad/05-settings.png' },
+      '06': { src: 'shots/ipad/06-rootfamilies.png' }
+      // 07 ve 08: kompozisyon ham görselleri (shots/widgets/*) cihazdan
+      // bağımsızdır, sözlükte karşılığı yok — kap oranı CSS'te değişir.
     };
 
     document.querySelectorAll('.slide').forEach(function (el) {
       if (want && el.dataset.slide !== want) { el.remove(); return; }
       if (!isPad) return;
-      var cfg = pad[el.dataset.slide];
+      var cfg = pad[el.dataset.slide] || {};
       el.classList.add('ipad');
       el.querySelector('.phone').className = 'pad';
-      el.querySelector('.screen img').src = cfg.src;
+      if (cfg.src) {
+        var img = el.querySelector('.screen img');
+        if (img) img.src = cfg.src;
+      }
       if (cfg.eyebrow) el.querySelector('.eyebrow').textContent = cfg.eyebrow;
       if (cfg.h1) {
         var h = el.querySelector('h1');

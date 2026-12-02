@@ -48,13 +48,13 @@ extension AppModel {
         searchText = ""
         originFilter = nil
         showFavoritesOnly = false
-        dictionaryPath = [word]
+        dictionarySelection = word
         selectedTab = .dictionary
     }
 
     func fallBackToToday() {
         pendingWordID = nil
-        dictionaryPath = []
+        dictionarySelection = nil
         selectedTab = .today
     }
 }

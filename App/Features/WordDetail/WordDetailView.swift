@@ -11,35 +11,35 @@ struct WordDetailView: View {
     /// Bugün sekmesinde kartın üstünde yazan gün. Sözlükte `nil`.
     var day: Date?
 
+    /// İki sütunlu düzene geçilen genişlik eşiği ve o düzendeki azami sütun
+    /// genişliği. Yalnızca iPad'de (ve geniş iPhone yatay modunda) aşılır.
+    private static let wideLayoutThreshold: CGFloat = 900
+    private static let wideLayoutMaxWidth: CGFloat = 1100
+
+    @State private var width: CGFloat = 0
+    private var isWideLayout: Bool { width >= Self.wideLayoutThreshold }
+
     var body: some View {
         ScrollView {
-            VStack(alignment: .leading, spacing: 16) {
-                header
-                SectionCard(title: "detail.journey", systemImage: "point.topleft.down.to.point.bottomright.curvepath") {
-                    JourneyTimeline(steps: word.chain)
-                }
-                meaning
-                if let attestation = word.firstAttestation {
-                    AttestationCard(attestation: attestation)
-                }
-                if !word.relatives.isEmpty {
-                    RelativesCard(relatives: word.relatives)
-                }
-                if let alternatives = word.alternatives, !alternatives.isEmpty {
-                    AlternativesCard(alternatives: alternatives)
-                }
-                if let funFact = word.funFact {
-                    SectionCard(title: "detail.funFact", systemImage: "sparkles") {
-                        Text(funFact)
-                            .font(.subheadline)
-                            .foregroundStyle(Theme.inkSoft)
+            Group {
+                if isWideLayout {
+                    HStack(alignment: .top, spacing: 16) {
+                        VStack(alignment: .leading, spacing: 16) { leadingCards }
+                            .fixedSize(horizontal: false, vertical: true)
+                        VStack(alignment: .leading, spacing: 16) { trailingCards }
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                } else {
+                    VStack(alignment: .leading, spacing: 16) {
+                        leadingCards
+                        trailingCards
                     }
                 }
-                SourcesCard(sources: word.sources)
             }
             .padding(Theme.screenPadding)
-            .kokenContentColumn()
+            .kokenContentColumn(maxWidth: isWideLayout ? Self.wideLayoutMaxWidth : Theme.contentMaxWidth)
         }
+        .onGeometryChange(for: CGFloat.self, of: \.size.width) { width = $0 }
         .kokenBackground()
         .scrollIndicators(.hidden)
         // iOS 26'da sekme çubuğu içeriğin üzerinde yüzer. Güvenli alan son
@@ -49,6 +49,43 @@ struct WordDetailView: View {
         .navigationTitle(day == nil ? Text(word.word) : Text("tab.today"))
         .navigationBarTitleDisplayMode(day == nil ? .inline : .large)
         .toolbar { toolbar }
+    }
+
+    /// Geniş düzende sol sütun: başlık, yolculuk kartı, güncel anlam.
+    @ViewBuilder
+    private var leadingCards: some View {
+        header
+        SectionCard(title: "detail.journey", systemImage: Symbols.journey) {
+            JourneyTimeline(steps: word.chain)
+        }
+        meaning
+    }
+
+    /// Geniş düzende sağ sütun: kalan kartlar. Dar düzende `leadingCards`'ın
+    /// ardından aynı sırayla gelir, önceki tek sütun akışıyla birebir.
+    @ViewBuilder
+    private var trailingCards: some View {
+        if let attestation = word.firstAttestation {
+            AttestationCard(attestation: attestation)
+        }
+        if !word.relatives.isEmpty {
+            RelativesCard(relatives: word.relatives)
+        }
+        let rootLinks = model.rootLinks(for: word)
+        if !rootLinks.isEmpty {
+            RootLinksCard(word: word, links: rootLinks)
+        }
+        if let alternatives = word.alternatives, !alternatives.isEmpty {
+            AlternativesCard(alternatives: alternatives)
+        }
+        if let funFact = word.funFact {
+            SectionCard(title: "detail.funFact", systemImage: Symbols.funFact) {
+                Text(funFact)
+                    .font(.subheadline)
+                    .foregroundStyle(Theme.inkSoft)
+            }
+        }
+        SourcesCard(sources: word.sources)
     }
 
     private var header: some View {
@@ -78,12 +115,12 @@ struct WordDetailView: View {
 
     private var meaning: some View {
         VStack(alignment: .leading, spacing: 16) {
-            SectionCard(title: "detail.currentMeaning", systemImage: "character.book.closed") {
+            SectionCard(title: "detail.currentMeaning", systemImage: Symbols.currentMeaning) {
                 Text(word.currentMeaning)
                     .font(.body)
                     .foregroundStyle(Theme.ink)
             }
-            SectionCard(title: "detail.story", systemImage: "book.pages") {
+            SectionCard(title: "detail.story", systemImage: Symbols.story) {
                 Text(word.story)
                     .font(.body)
                     .foregroundStyle(Theme.ink)
@@ -98,23 +135,33 @@ struct WordDetailView: View {
         // kapsül biniyor. Cam, çubuğun dışındaki kontrollerde (filtre çipleri)
         // elle uygulanır.
         ToolbarItem(placement: .topBarTrailing) { favoriteButton }
-        ToolbarItem(placement: .topBarTrailing) { shareButton }
+        if #available(iOS 27.0, *) {
+            // Dar araç çubuğunda paylaş, favoriden önce taşan/kaybolan öğe
+            // olsun — künye önce favorilenir, paylaşım ikincil eylemdir.
+            ToolbarItem(placement: .topBarTrailing) { shareButton }
+                .visibilityPriority(.low)
+        } else {
+            ToolbarItem(placement: .topBarTrailing) { shareButton }
+        }
     }
+
+    private var isFavorite: Bool { model.isFavorite(word) }
 
     private var favoriteButton: some View {
         Button {
             model.toggleFavorite(word)
         } label: {
-            let isFavorite = model.isFavorite(word)
             Label(isFavorite ? "detail.favorite.remove" : "detail.favorite.add",
-                  systemImage: isFavorite ? "star.fill" : "star")
+                  systemImage: isFavorite ? Symbols.favoriteFilled : Symbols.favorite)
+                .contentTransition(.symbolEffect(.replace))
+                .symbolEffect(.bounce, value: isFavorite)
         }
         .tint(Theme.accent)
     }
 
     private var shareButton: some View {
         ShareLink(item: model.shareText(for: word)) {
-            Label("detail.share", systemImage: "square.and.arrow.up")
+            Label("detail.share", systemImage: Symbols.share)
         }
         .tint(Theme.accent)
     }

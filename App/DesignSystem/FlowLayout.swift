@@ -9,6 +9,9 @@ import SwiftUI
 struct FlowLayout: Layout {
 
     var spacing: CGFloat = 8
+    /// Satırlar sola ya da ortaya dizilir; ortalı düzen tanıtım gibi ortalı
+    /// sayfalarda kısa kalan son satırın yana kaymasını önler.
+    var centered = false
 
     func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout Void) -> CGSize {
         let limit = proposal.width ?? .infinity
@@ -21,7 +24,7 @@ struct FlowLayout: Layout {
     func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout Void) {
         var y = bounds.minY
         for row in rows(in: bounds.width, subviews: subviews) {
-            var x = bounds.minX
+            var x = centered ? bounds.minX + max(0, bounds.width - row.width) / 2 : bounds.minX
             for item in row.items {
                 subviews[item.index].place(at: CGPoint(x: x, y: y),
                                            proposal: ProposedViewSize(item.size))

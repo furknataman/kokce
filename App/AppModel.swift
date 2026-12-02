@@ -37,14 +37,32 @@ final class AppModel {
     private var wordsByName: [String: Word] = [:]
     /// Köken dili çipleri; katalogla birlikte bir kez hesaplanır.
     private(set) var originChips: [OriginChip] = []
+    /// "Yolları kesişenler" kümeleri; katalogla birlikte bir kez hesaplanır.
+    private(set) var rootLinks: [RootLink] = []
+    /// Kelime kimliği → o kelimenin içinde bulunduğu kök kümeleri.
+    private var rootLinksByWordID: [String: [RootLink]] = [:]
 
     /// Gösterilen günün başlangıcı (Europe/Istanbul). Gün dönünce ve uygulama
     /// öne gelince tazelenir; günün kelimesi ile tarih başlığı bunu okur.
     private(set) var today: Date = WordOfDay.calendar.startOfDay(for: .now)
 
     var selectedTab: Tab = .today
-    /// Sözlük sekmesinin gezinme yığını. Deep link buraya yazar.
-    var dictionaryPath: [Word] = []
+    /// Sözlük sekmesinde seçili madde (bölünmüş görünümde künye sütununu
+    /// belirler). Deep link buraya yazar.
+    var dictionarySelection: Word? {
+        // Aynı kelimeye yeniden deep link gelse bile künye yığını (akraba
+        // kelime itmeleri) sıfırlanır.
+        didSet { dictionaryDetailPath = [] }
+    }
+    /// Sözlük künye sütununda akraba kelimelerle açılan yığın.
+    var dictionaryDetailPath: [Word] = []
+    /// Bugün sekmesinde akraba kelime çiplerinden açılan maddeler. Görünümde
+    /// değil burada durur: tema değişince sekme ağacı `.id` ile yeniden
+    /// kurulur ve yerel durum sıfırlanırdı.
+    var todayPath: [Word] = []
+    /// Arama sekmesinin bölünmüş görünümünde seçili madde; Sözlük'ten
+    /// bağımsızdır. Modelde durmasının nedeni `todayPath` ile aynı.
+    var searchSelection: Word?
     var searchText = ""
     var originFilter: String?
     /// Favoriler, köken dilinden ayrı bir filtre eksenidir.
@@ -62,6 +80,15 @@ final class AppModel {
             Task { await refreshNotifications() }
         }
     }
+    /// Uygulamanın ve widget'ların teması. Uygulama yazar, widget okur; ikisi
+    /// de App Group'taki aynı anahtara bakar.
+    var theme: AppTheme = .parchment {
+        didSet {
+            guard oldValue != theme else { return }
+            AppTheme.save(theme)
+            WidgetCenter.shared.reloadAllTimelines()
+        }
+    }
     /// Katalog yüklenmeden gelen deep link'in ya da bildirimin kimliği. Soğuk
     /// açılışta dış giriş `load()` bitmeden gelebilir; kimlik atılmaz, burada
     /// bekler. Giriş noktaları `AppModel+DeepLink` dosyasında, bu yüzden alan
@@ -75,6 +102,7 @@ final class AppModel {
         // Özellik gözlemcileri init sırasında çalışmaz: kayıtlı kip okunurken
         // geri yazma ve widget yenileme tetiklenmez.
         self.wordOfDayMode = WordOfDayMode.current()
+        self.theme = AppTheme.current()
         // Delege burada bağlanır: soğuk açılışta sistem bildirim yanıtını hemen
         // teslim eder, delege geç bağlanırsa dokunuş kaybolur.
         router.attach(to: self)
@@ -145,6 +173,17 @@ final class AppModel {
         wordsByName = Dictionary(catalog.words.map { ($0.word.lowercased(with: Self.turkish), $0) },
                                  uniquingKeysWith: { first, _ in first })
         originChips = Self.chips(in: catalog)
+        rootLinks = RootNetwork.links(in: catalog)
+        var byWordID: [String: [RootLink]] = [:]
+        for link in rootLinks {
+            for wordID in link.wordIDs {
+                byWordID[wordID, default: []].append(link)
+            }
+        }
+        rootLinksByWordID = byWordID
+        // Spotlight dizini katalogla birlikte tazelenir (iOS 27'de sistem
+        // ayrıca `IndexedEntityQuery` üzerinden kendisi de ister).
+        Task { await WordSpotlightIndex.reindex(words: catalog.words) }
     }
 
     private static func chips(in catalog: WordCatalog) -> [OriginChip] {
@@ -212,6 +251,11 @@ final class AppModel {
     /// bağlantısız çizilir.
     func word(for relative: Relative) -> Word? {
         wordsByName[relative.word.lowercased(with: Self.turkish)]
+    }
+
+    /// Bir kelimenin yollarının kesiştiği kök kümeleri; kesişme yoksa boş.
+    func rootLinks(for word: Word) -> [RootLink] {
+        rootLinksByWordID[word.id] ?? []
     }
 
     // MARK: - Bildirim

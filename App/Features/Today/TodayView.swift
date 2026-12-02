@@ -6,21 +6,34 @@ import KokenKit
 struct TodayView: View {
 
     @Environment(AppModel.self) private var model
-    /// Akraba kelime çiplerinden açılan maddeler bu yığına biner.
-    @State private var path: [Word] = []
 
     var body: some View {
-        NavigationStack(path: $path) {
+        // Akraba kelime çiplerinden açılan maddeler modeldeki yığına biner.
+        @Bindable var model = model
+        return NavigationStack(path: $model.todayPath) {
             Group {
                 if let word = model.todayWord {
                     WordDetailView(word: word, day: .now)
                 } else {
-                    ContentUnavailableView("today.empty", systemImage: "book.closed")
+                    ContentUnavailableView("today.empty", systemImage: Symbols.todayEmpty)
                         .kokenBackground()
                         .navigationTitle("tab.today")
                 }
             }
             .navigationDestination(for: Word.self) { WordDetailView(word: $0) }
+            .toolbar {
+                // Favori/paylaşım künyenin kendi araç çubuğunda (`WordDetailView`,
+                // `.topBarTrailing`); bu menü çakışmasın diye karşı köşede.
+                ToolbarItem(placement: .topBarLeading) {
+                    // ponytail: tek giriş noktası, menü sarmalayıcısına gerek yok.
+                    NavigationLink {
+                        RootFamiliesView()
+                    } label: {
+                        Label("today.menu.rootFamilies", systemImage: Symbols.rootFamilies)
+                    }
+                    .tint(Theme.accent)
+                }
+            }
         }
     }
 }
