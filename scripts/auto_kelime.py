@@ -147,6 +147,40 @@ def generate(entries):
     return items
 
 
+REPAIR_NOTE = """
+
+## Düzeltme turu
+
+Aşağıdaki maddeleri daha önce sen ürettin; bağımsız denetçi itiraz etti.
+Her maddeyi itirazları gidererek yeniden yaz. Kaynakta dayanağı olmayan bir
+şeyi ekleme; dayanağı yoksa iddiayı çıkar. Yalnızca düzeltilmiş maddelerin
+JSON dizisini döndür.
+
+{items}
+"""
+
+
+def repair(entries, items, verdicts):
+    """`fix` alan maddeleri itirazlarla GPT'ye bir kez geri gönderir."""
+    todo = [dict(i, _itirazlar=verdicts[i["id"]].get("objections") or []) for i in items]
+    words = {i["id"] for i in items}
+    chunk = [e for e in entries if slugify_id(e["word"]) in words]
+    template = open(gb.PROMPT_PATH, encoding="utf-8").read()
+    prompt = gb.build_prompt(template, chunk) + REPAIR_NOTE.format(
+        items=json.dumps(todo, ensure_ascii=False, indent=2))
+    fixed = gb.extract_json_array(gpt(prompt))
+    fixed = [i for i in fixed if isinstance(i, dict) and isinstance(i.get("word"), str)
+             and slugify_id(i["word"]) in words]
+    for item in fixed:
+        item.pop("_itirazlar", None)
+        item["id"] = slugify_id(item["word"])
+    gb.apply_rarity(fixed, chunk)
+    gb.fill_chain_meanings(fixed)
+    gb.lowercase_chain_meanings(fixed)
+    gb.normalize_relatives(fixed)
+    return fixed
+
+
 def verify(items, auto):
     template = open(VERIFY_PROMPT, encoding="utf-8").read()
     block = json.dumps(items, ensure_ascii=False, indent=2)
@@ -194,6 +228,17 @@ def main(argv=None):
     items = json.load(open(batch_path, encoding="utf-8"))  # autofix yerinde düzeltir
 
     verdicts = verify(items, auto)
+    to_fix = [i for i in items if verdicts.get(i["id"], {}).get("verdict") == "fix"]
+    if to_fix:
+        # ponytail: tek düzeltme turu; ikinci kez itiraz alan madde elenir.
+        fixed = repair(entries, to_fix, verdicts)
+        if fixed:
+            again = verify(fixed, [crosscheck.crosscheck_item(i) for i in fixed])
+            by_id = {i["id"]: i for i in fixed}
+            for n, item in enumerate(items):
+                if item["id"] in by_id:
+                    items[n] = by_id[item["id"]]
+                    verdicts[item["id"]] = again.get(item["id"], {})
     kept = [i for i in items if verdicts.get(i["id"], {}).get("verdict") == "ok"]
     rejected = [(i["word"], verdicts.get(i["id"], {})) for i in items if i not in kept]
     if not kept:
