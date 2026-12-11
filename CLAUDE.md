@@ -99,7 +99,7 @@ String Catalogs. iOS 18+, iPhone. Hesap yok, sunucu yok; içerik yerelden okunur
   Farsça/Yunanca kök biçimi) eklenir; eşleme `chain[].form` + `root` üzerinden yapılır.
 - İçerik genişletme: edebî/Osmanlıca ağırlıklı ~300 kelime (`scripts/edebilist.raw.json`),
   mevcut `schedule.ids` sonuna eklenir; mağaza sürümü beklemeden GitHub'dan dağıtılır.
-- **Uzak katalog boyut sınırı:** `WordRepository` 2 MB kabul ediyor. v10'dan beri `build_words.py` sıkışık yazar (satır başına bir kelime) ve 2 MB'ı aşan dosyayı yazmaz; `validate_words.py` ve `ShippedCatalogTests` de denetler. v11 = 2,06 MB (2.063.300 bayt, 1437 kelime, ~1,44 KB/kelime): sınır kalkmadan ~20 kelime daha sığar. v9 ile çevriyazı okur yazımına çevrildi (`scripts/normalize_translit.py`; `build_words.py` uygular, `validate_words.py` denetler).
+- **Uzak katalog boyut sınırı:** `WordRepository` 2 MB kabul ediyor. v10'dan beri `build_words.py` sıkışık yazar (satır başına bir kelime) ve 2 MB'ı aşan dosyayı yazmaz; `validate_words.py` ve `ShippedCatalogTests` de denetler. v11 = 2,06 MB (2.064.543 bayt, 1438 kelime, ~1,44 KB/kelime): sınır kalkmadan ~20 kelime daha sığar. v9 ile çevriyazı okur yazımına çevrildi (`scripts/normalize_translit.py`; `build_words.py` uygular, `validate_words.py` denetler).
   ~1000 kelimeyi geçmeden 1.1'de sınırı 5 MB yap; o sürüm çıkana kadar içerik 2 MB altında kalmalı.
 - **Nişanyan erişimi (Aralık 2026):** eski `api/words` ucu kapandı, yeni site bot korumalı; aşılmaz. v11'in 110 temel
   kelimesi (68-73. partiler) TDK + Vikisözlük (`scripts/fetch_wiktionary.py`, kaynak kaydında `wiktionary`, yalnızca
