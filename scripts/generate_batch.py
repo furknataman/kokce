@@ -223,6 +223,18 @@ def render_source(word, record):
             out.append("")
             out.append("Bağlantı: %s" % entry["url"])
 
+    wik = (record or {}).get("wiktionary") or {}
+    if not nis.get("found") and wik:
+        # ponytail: Nişanyan erişilemediğinde (Aralık 2026, bot koruması) ikincil kaynak.
+        out.append("")
+        out.append("**Vikisözlük (İKİNCİL — `sources` alanına YAZMA)** — Nişanyan kaydı "
+                   "yok. Zinciri yalnızca TDK ve buradaki köken bilgisinin birlikte "
+                   "desteklediği kadar yaz; desteklenmeyen halka koyma. "
+                   "`firstAttestation: null`, `confidence: \"orta\"`.")
+        for lang in ("tr", "en"):
+            if lang in wik:
+                out.append("- %s: %s" % (lang, _cut(wik[lang].get("etymology"), 900)))
+
     for entry in (tdk.get("entries") or [])[:1]:
         out.append("")
         bits = []
