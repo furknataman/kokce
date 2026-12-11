@@ -16,5 +16,129 @@
     "id": "şimendifer",
     "verdict": "ok",
     "objections": []
+  },
+  {
+    "id": "ilkbahar",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol).",
+      "Kaynaklar Farsça bahārın anlamını ayrıca açıklamadığı için mevsim anlamının yalnızca bu parçadan geldiği yorumu dayanaklı değildir."
+    ]
+  },
+  {
+    "id": "yaz",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "sonbahar",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "kış",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "güz",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "renk",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "kırmızı",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol).",
+      "Kaynak, kırmız kökünü ve daha eski \"solucan\" anlamını verir; ancak bunu \"boya böceği\" diye tanımlamaz."
+    ]
+  },
+  {
+    "id": "mavi",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "yeşil",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "sarı",
+    "verdict": "fix",
+    "objections": [
+      "Vikisözlük İngilizce özeti Ana Türkçe *siarïg biçimini verdiği hâlde ultimateOrigin Eski Türkçe gösterilmiş ve bu yeniden kurulmuş halka zincirden çıkarılmış."
+    ]
+  },
+  {
+    "id": "mor",
+    "verdict": "drop",
+    "objections": [
+      "TDK köken vermiyor, Vikisözlük kayıtları da Ermenice bir kaynak biçimi ve aktarım yolu sunmadığından alıntının veren dili bu iki kaynakla kurulamaz.",
+      "alternatives alanı Vikisözlük ve TDK adlarını açıkça anarak bu turun kaynak adı yasağını ihlal ediyor."
+    ]
+  },
+  {
+    "id": "turuncu",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "pembe",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "beyaz",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "siyah",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "kahverengi",
+    "verdict": "fix",
+    "objections": [
+      "Renk, kahverengi sözcüğünün bileşenidir; aynı kökten ayrı bir yolla gelmediği için relatives alanındaki akraba ilişkisi şemaya aykırıdır.",
+      "İyelik ekinin iki sözcüğün sonuna geldiği ve yalnızca bağlayıcı olduğu anlatımı, eki bileşiğin sonunda gösteren kaynakla uyuşmuyor."
+    ]
+  },
+  {
+    "id": "gri",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol).",
+      "Fransızca sondaki s’nin okunmadığı, gri ile bozun eş tutulduğu ve adın uluslararası olduğu kaynaklarda yer almıyor."
+    ]
   }
 ]

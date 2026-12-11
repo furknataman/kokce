@@ -1,0 +1,146 @@
+[
+  {
+    "id": "dil",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra), kaynak denetimi aşağıda (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "kol",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra), kaynak denetimi aşağıda (gpt-5.6-sol).",
+      "Kaynak, en eski kol biçiminin yalnızca üst kolu anlattığını değil, üst kol anlamına geldiğini belirtiyor."
+    ]
+  },
+  {
+    "id": "kemik",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra), kaynak denetimi aşağıda (gpt-5.6-sol).",
+      "Kaynakta yumuşak doku değil, kıkırdak ve yumuşak kemik anlamları veriliyor."
+    ]
+  },
+  {
+    "id": "karın",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra), kaynak denetimi aşağıda (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "oğul",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra), kaynak denetimi aşağıda (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "torun",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra), kaynak denetimi aşağıda (gpt-5.6-sol).",
+      "En eski biçim kaynakta uzun ünlülü ve kök işaretli tōr- olarak verildiği hâlde metinde tor diye yazılmış."
+    ]
+  },
+  {
+    "id": "keçi",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra), kaynak denetimi aşağıda (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "yılan",
+    "verdict": "fix",
+    "objections": [
+      "Vikisözlük kaydı sözcüğü Ana Türkçe yï̄lan biçimine bağladığı için ultimateOrigin değerinin otk olması ve zincirin Eski Türkçede başlatılması eksiktir."
+    ]
+  },
+  {
+    "id": "kartal",
+    "verdict": "drop",
+    "objections": [
+      "Vikisözlük kayıtları Ana Türkçe tabanı kartal ve kạ̄rt- biçimleriyle farklı verirken ayrıca kara bağlantısını da aktardığından kesin köken zinciri bu kaynaklarla kurulamıyor."
+    ]
+  },
+  {
+    "id": "serçe",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra), kaynak denetimi aşağıda (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "gün",
+    "verdict": "fix",
+    "objections": [
+      "Madde, kelime listesindeki yirmi dört saatlik süre anlamı yerine güneş anlamını anlatıyor."
+    ]
+  },
+  {
+    "id": "dün",
+    "verdict": "fix",
+    "objections": [
+      "Vikisözlük kaydı Osmanlı Türkçesindeki dün biçimini Ana Türkçe tǖn biçimine bağladığı için ultimateOrigin otk değil trk olmalıdır."
+    ]
+  },
+  {
+    "id": "yarın",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra), kaynak denetimi aşağıda (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "sağ",
+    "verdict": "fix",
+    "objections": [
+      "Türkçe Vikisözlük yön anlamındaki sağ sözcüğünü Eski Türkçeye bağladığı hâlde zincir Osmanlı Türkçesinde başlatılmış ve ultimateOrigin ota yazılmıştır.",
+      "Kaynak, Eski Türkçe biçimi Latin harfleriyle sağ olarak verse de özgün yazımın üç harfli olduğu iddiasını desteklemiyor."
+    ]
+  },
+  {
+    "id": "sol",
+    "verdict": "drop",
+    "objections": [
+      "İngilizce Vikisözlük Ana Türkçe sōl kökenini, Türkçe Vikisözlük ise yön anlamı için Moğolca soluğay bağlantısını verdiğinden köken zinciri çelişkilidir."
+    ]
+  },
+  {
+    "id": "yağ",
+    "verdict": "drop",
+    "objections": [
+      "İngilizce Vikisözlük sözcüğü Ana Türkçe yāg adına, Türkçe Vikisözlük ise Eski Türkçe yay- eylemine bağladığından verilen kesin köken zinciri kaynaklar arasındaki çelişkiyi çözemiyor."
+    ]
+  },
+  {
+    "id": "sis",
+    "verdict": "fix",
+    "objections": [
+      "alternatives alanı bu turda açıkça yasaklanan kaynak adı anmasını içeriyor."
+    ]
+  },
+  {
+    "id": "bin",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra), kaynak denetimi aşağıda (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "iki",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra), kaynak denetimi aşağıda (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "on",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra), kaynak denetimi aşağıda (gpt-5.6-sol)."
+    ]
+  }
+]

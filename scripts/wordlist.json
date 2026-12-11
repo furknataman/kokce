@@ -7083,6 +7083,714 @@
   {
    "word": "şimendifer",
    "rarity": "az-bilinen"
+  },
+  {
+   "word": "ilkbahar",
+   "originHint": "fa+trk",
+   "rarity": "gündelik",
+   "note": "yılın ilk mevsimi"
+  },
+  {
+   "word": "yaz",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "yılın en sıcak mevsimi (fiil değil)"
+  },
+  {
+   "word": "sonbahar",
+   "originHint": "trk+fa",
+   "rarity": "gündelik",
+   "note": "yazdan sonraki mevsim"
+  },
+  {
+   "word": "kış",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "yılın en soğuk mevsimi"
+  },
+  {
+   "word": "güz",
+   "originHint": "trk",
+   "rarity": "az-bilinen",
+   "note": "sonbahar"
+  },
+  {
+   "word": "renk",
+   "originHint": "fa",
+   "rarity": "gündelik",
+   "note": "ışığın gözde uyandırdığı izlenim"
+  },
+  {
+   "word": "kırmızı",
+   "originHint": "trk<ar",
+   "rarity": "gündelik",
+   "note": "kan rengi"
+  },
+  {
+   "word": "mavi",
+   "originHint": "fa<ar",
+   "rarity": "gündelik",
+   "note": "gök rengi"
+  },
+  {
+   "word": "yeşil",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "çimen rengi"
+  },
+  {
+   "word": "sarı",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "limon rengi"
+  },
+  {
+   "word": "mor",
+   "originHint": "fa?",
+   "rarity": "gündelik",
+   "note": "menekşe rengi"
+  },
+  {
+   "word": "turuncu",
+   "originHint": "fa",
+   "rarity": "gündelik",
+   "note": "portakal rengi"
+  },
+  {
+   "word": "pembe",
+   "originHint": "fa",
+   "rarity": "gündelik",
+   "note": "açık kırmızı"
+  },
+  {
+   "word": "beyaz",
+   "originHint": "fa<ar",
+   "rarity": "gündelik",
+   "note": "kar rengi"
+  },
+  {
+   "word": "siyah",
+   "originHint": "fa",
+   "rarity": "gündelik",
+   "note": "kömür rengi"
+  },
+  {
+   "word": "kahverengi",
+   "originHint": "ar+fa",
+   "rarity": "gündelik",
+   "note": "kahve rengi"
+  },
+  {
+   "word": "gri",
+   "originHint": "fr",
+   "rarity": "gündelik",
+   "note": "kül rengi"
+  },
+  {
+   "word": "lacivert",
+   "originHint": "fa",
+   "rarity": "gündelik",
+   "note": "koyu mavi"
+  },
+  {
+   "word": "eflatun",
+   "originHint": "grc",
+   "rarity": "az-bilinen",
+   "note": "leylak rengi"
+  },
+  {
+   "word": "turkuaz",
+   "originHint": "fr",
+   "rarity": "gündelik",
+   "note": "firuze rengi"
+  },
+  {
+   "word": "bej",
+   "originHint": "fr",
+   "rarity": "gündelik",
+   "note": "açık kahverengi"
+  },
+  {
+   "word": "bordo",
+   "originHint": "fr",
+   "rarity": "gündelik",
+   "note": "koyu kırmızı"
+  },
+  {
+   "word": "al",
+   "originHint": "trk",
+   "rarity": "az-bilinen",
+   "note": "kırmızı (sıfat, fiil değil)"
+  },
+  {
+   "word": "ak",
+   "originHint": "trk",
+   "rarity": "az-bilinen",
+   "note": "beyaz (sıfat)"
+  },
+  {
+   "word": "kara",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "siyah (sıfat; toprak anlamı değil)"
+  },
+  {
+   "word": "boz",
+   "originHint": "trk",
+   "rarity": "az-bilinen",
+   "note": "toprak rengi"
+  },
+  {
+   "word": "ocak",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "yılın birinci ayı"
+  },
+  {
+   "word": "şubat",
+   "originHint": "arc",
+   "rarity": "gündelik",
+   "note": "yılın ikinci ayı"
+  },
+  {
+   "word": "mart",
+   "originHint": "it<la",
+   "rarity": "gündelik",
+   "note": "yılın üçüncü ayı"
+  },
+  {
+   "word": "nisan",
+   "originHint": "arc",
+   "rarity": "gündelik",
+   "note": "yılın dördüncü ayı"
+  },
+  {
+   "word": "mayıs",
+   "originHint": "it<la",
+   "rarity": "gündelik",
+   "note": "yılın beşinci ayı"
+  },
+  {
+   "word": "haziran",
+   "originHint": "arc",
+   "rarity": "gündelik",
+   "note": "yılın altıncı ayı"
+  },
+  {
+   "word": "ağustos",
+   "originHint": "grc<la",
+   "rarity": "gündelik",
+   "note": "yılın sekizinci ayı"
+  },
+  {
+   "word": "eylül",
+   "originHint": "arc",
+   "rarity": "gündelik",
+   "note": "yılın dokuzuncu ayı"
+  },
+  {
+   "word": "ekim",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "yılın onuncu ayı"
+  },
+  {
+   "word": "kasım",
+   "originHint": "ar",
+   "rarity": "gündelik",
+   "note": "yılın on birinci ayı"
+  },
+  {
+   "word": "aralık",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "yılın on ikinci ayı"
+  },
+  {
+   "word": "pazartesi",
+   "originHint": "fa",
+   "rarity": "gündelik",
+   "note": "haftanın birinci günü"
+  },
+  {
+   "word": "salı",
+   "originHint": "ar?",
+   "rarity": "gündelik",
+   "note": "haftanın ikinci günü"
+  },
+  {
+   "word": "çarşamba",
+   "originHint": "fa",
+   "rarity": "gündelik",
+   "note": "haftanın üçüncü günü"
+  },
+  {
+   "word": "cuma",
+   "originHint": "ar",
+   "rarity": "gündelik",
+   "note": "haftanın beşinci günü"
+  },
+  {
+   "word": "cumartesi",
+   "originHint": "ar+fa",
+   "rarity": "gündelik",
+   "note": "haftanın altıncı günü"
+  },
+  {
+   "word": "sıfır",
+   "originHint": "ar",
+   "rarity": "gündelik",
+   "note": "hiçbir değeri olmayan sayı"
+  },
+  {
+   "word": "milyon",
+   "originHint": "it",
+   "rarity": "gündelik",
+   "note": "bin kere bin"
+  },
+  {
+   "word": "baş",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "kafa"
+  },
+  {
+   "word": "göz",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "görme organı"
+  },
+  {
+   "word": "el",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "kolun ucundaki organ (yabancı anlamı değil)"
+  },
+  {
+   "word": "kan",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "damarlarda dolaşan sıvı"
+  },
+  {
+   "word": "anne",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "ana"
+  },
+  {
+   "word": "baba",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "ata"
+  },
+  {
+   "word": "dede",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "büyükbaba"
+  },
+  {
+   "word": "teyze",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "annenin kız kardeşi"
+  },
+  {
+   "word": "hala",
+   "originHint": "ar",
+   "rarity": "gündelik",
+   "note": "babanın kız kardeşi"
+  },
+  {
+   "word": "amca",
+   "originHint": "ar",
+   "rarity": "gündelik",
+   "note": "babanın erkek kardeşi"
+  },
+  {
+   "word": "dayı",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "annenin erkek kardeşi"
+  },
+  {
+   "word": "enişte",
+   "originHint": "fa",
+   "rarity": "gündelik",
+   "note": "teyze veya hala kocası"
+  },
+  {
+   "word": "damat",
+   "originHint": "fa",
+   "rarity": "gündelik",
+   "note": "kızın kocası; güvey"
+  },
+  {
+   "word": "gelin",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "oğlun karısı"
+  },
+  {
+   "word": "köpek",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "evcil hayvan"
+  },
+  {
+   "word": "kedi",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "evcil hayvan"
+  },
+  {
+   "word": "at",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "binek hayvanı (fiil değil)"
+  },
+  {
+   "word": "inek",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "dişi sığır"
+  },
+  {
+   "word": "koyun",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "yünlü hayvan"
+  },
+  {
+   "word": "tavuk",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "kümes hayvanı"
+  },
+  {
+   "word": "horoz",
+   "originHint": "fa",
+   "rarity": "gündelik",
+   "note": "erkek tavuk"
+  },
+  {
+   "word": "eşek",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "yük hayvanı"
+  },
+  {
+   "word": "deve",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "hörgüçlü hayvan"
+  },
+  {
+   "word": "kurt",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "yabani hayvan"
+  },
+  {
+   "word": "ayı",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "iri yabani hayvan"
+  },
+  {
+   "word": "tilki",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "kurnaz yabani hayvan"
+  },
+  {
+   "word": "aslan",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "yırtıcı kedi"
+  },
+  {
+   "word": "kaplan",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "çizgili yırtıcı"
+  },
+  {
+   "word": "fil",
+   "originHint": "fa",
+   "rarity": "gündelik",
+   "note": "hortumlu hayvan"
+  },
+  {
+   "word": "maymun",
+   "originHint": "fa<ar",
+   "rarity": "gündelik",
+   "note": "primat"
+  },
+  {
+   "word": "kuş",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "kanatlı hayvan"
+  },
+  {
+   "word": "balık",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "suda yaşayan hayvan"
+  },
+  {
+   "word": "güvercin",
+   "originHint": "fa",
+   "rarity": "gündelik",
+   "note": "kuş"
+  },
+  {
+   "word": "su",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "içilen sıvı"
+  },
+  {
+   "word": "et",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "yenen hayvan eti"
+  },
+  {
+   "word": "tuz",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "yemeğe katılan madde"
+  },
+  {
+   "word": "limon",
+   "originHint": "fa<hi",
+   "rarity": "gündelik",
+   "note": "ekşi meyve"
+  },
+  {
+   "word": "muz",
+   "originHint": "ar",
+   "rarity": "gündelik",
+   "note": "tropik meyve"
+  },
+  {
+   "word": "patates",
+   "originHint": "el<es",
+   "rarity": "gündelik",
+   "note": "yumru sebze"
+  },
+  {
+   "word": "karpuz",
+   "originHint": "fa",
+   "rarity": "gündelik",
+   "note": "yaz meyvesi"
+  },
+  {
+   "word": "çilek",
+   "originHint": "fa",
+   "rarity": "gündelik",
+   "note": "kırmızı meyve"
+  },
+  {
+   "word": "hava",
+   "originHint": "ar",
+   "rarity": "gündelik",
+   "note": "atmosfer"
+  },
+  {
+   "word": "bulut",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "gökteki su buharı"
+  },
+  {
+   "word": "gökkuşağı",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "yağmur sonrası renkli yay"
+  },
+  {
+   "word": "kuzey",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "yön"
+  },
+  {
+   "word": "güney",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "yön"
+  },
+  {
+   "word": "doğu",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "yön"
+  },
+  {
+   "word": "batı",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "yön"
+  },
+  {
+   "word": "hafta",
+   "originHint": "fa",
+   "rarity": "gündelik",
+   "note": "yedi günlük süre"
+  },
+  {
+   "word": "yıl",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "on iki aylık süre"
+  },
+  {
+   "word": "asır",
+   "originHint": "ar",
+   "rarity": "gündelik",
+   "note": "yüzyıl"
+  },
+  {
+   "word": "akşam",
+   "originHint": "fa",
+   "rarity": "gündelik",
+   "note": "günün batış vakti"
+  },
+  {
+   "word": "gece",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "günün karanlık bölümü"
+  },
+  {
+   "word": "dil",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "organ: ağızdaki tat alma organı"
+  },
+  {
+   "word": "kol",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "omuzdan ele kadar uzanan organ"
+  },
+  {
+   "word": "kemik",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "iskeleti oluşturan sert doku"
+  },
+  {
+   "word": "karın",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "gövdenin göğüsle kasık arası"
+  },
+  {
+   "word": "oğul",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "erkek evlat"
+  },
+  {
+   "word": "torun",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "çocuğun çocuğu"
+  },
+  {
+   "word": "keçi",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "evcil hayvan"
+  },
+  {
+   "word": "yılan",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "sürüngen"
+  },
+  {
+   "word": "kartal",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "yırtıcı kuş"
+  },
+  {
+   "word": "serçe",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "küçük kuş"
+  },
+  {
+   "word": "gün",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "yirmi dört saatlik süre"
+  },
+  {
+   "word": "dün",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "bugünden önceki gün"
+  },
+  {
+   "word": "yarın",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "bugünden sonraki gün"
+  },
+  {
+   "word": "sağ",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "yön: sağ taraf"
+  },
+  {
+   "word": "sol",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "yön: sol taraf"
+  },
+  {
+   "word": "yağ",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "yağlı madde"
+  },
+  {
+   "word": "sis",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "yere yakın yoğun buhar"
+  },
+  {
+   "word": "bin",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "sayı: dokuz yüz doksan dokuzdan sonraki sayı (fiil değil)"
+  },
+  {
+   "word": "iki",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "sayı"
+  },
+  {
+   "word": "on",
+   "originHint": "trk",
+   "rarity": "gündelik",
+   "note": "sayı: dokuzdan sonraki sayı"
+  },
+  {
+   "word": "Esra",
+   "originHint": "ar",
+   "rarity": "gündelik",
+   "note": "kız adı"
   }
  ]
 }

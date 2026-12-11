@@ -154,9 +154,13 @@ String Catalogs + App Intents. iOS 18+, iPhone (dikey + yatay), iPad ve iPhone D
 - İçerik genişletme: edebî/Osmanlıca ağırlıklı ~300 kelime (`scripts/edebilist.raw.json`),
   mevcut `schedule.ids` sonuna eklenir; mağaza sürümü beklemeden GitHub'dan dağıtılır.
 - **Uzak katalog boyut sınırı:** 1.2 sınırı 10 MiB'a çıkardı (bkz. Veri); yayın koruması 2 MiB'da
-  kalıyor. v10'dan beri `build_words.py` sıkışık yazar (satır başına bir kelime). v10 = 1,92 MB
-  (1327 kelime, ~1,45 KB/kelime): koruma kalkmadan ~115 kelime daha sığar. v9 ile çevriyazı okur
+  kalıyor. v10'dan beri `build_words.py` sıkışık yazar (satır başına bir kelime). v11 = 2,06 MB
+  (2.064.543 bayt, 1438 kelime, ~1,44 KB/kelime): koruma kalkmadan ~20 kelime daha sığar. v9 ile çevriyazı okur
   yazımına çevrildi (`scripts/normalize_translit.py`; `build_words.py` uygular, `validate_words.py` denetler).
+- **Nişanyan erişimi (Aralık 2026):** eski `api/words` ucu kapandı, yeni site bot korumalı; aşılmaz. v11'in 110 temel
+  kelimesi (68-73. partiler) TDK + Vikisözlük (`scripts/fetch_wiktionary.py`, kaynak kaydında `wiktionary`, yalnızca
+  ikincil bağlam, `sources`'a yazılmaz) ile üretildi: `firstAttestation: null`, `confidence: "orta"`. Kaynakla
+  kurulamayan 7 kelime elendi (mor, salı, enişte, limon, kartal, sol, yağ); Nişanyan'a erişim dönerse bunlar ve tanıklıklar tamamlanır.
 - **Kelime öner (1.2):** `App/Features/Suggest/`. Ayarlar'da "Katkıda bulunun" bölümü ve Arama'da
   sonuç yokken "Bu kelimeyi öner" düğmesi (sorgu ön doldurulur). Sayfa: kelime + isteğe bağlı not,
   `MFMailComposeViewController`; e-posta hesabı yoksa `mailto:` (yüzde kodlu), o da açılmazsa adresi

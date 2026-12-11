@@ -1,0 +1,1030 @@
+[
+  {
+    "id": "gelin",
+    "word": "gelin",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "kälin",
+        "meaning": "evlenen kadın, oğlun eşi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "ota",
+        "form": "gelin",
+        "meaning": "evlenen kadın, oğlun eşi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "gelin",
+        "meaning": "evlenmeye hazırlanan veya yeni evlenmiş kadın",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Evlenmeye hazırlanan veya yeni evlenmiş kadın.",
+    "currentMeaning": "Düğün için hazırlanıp süslenen ya da evliliğinin ilk döneminde bulunan kadın.",
+    "story": "Gelinin geçmişi, Eski Türkçede evlenen kadını ve oğlun eşini adlandıran kälin biçimine uzanır. Osmanlı Türkçesine gelin olarak taşınan ad, hem evlilikle kurulan bağı hem bu bağın içindeki kadını anlatır. Bugünkü kullanımında düğün için süslenen veya yeni evlenmiş kadın öne çıkar.",
+    "firstAttestation": null,
+    "relatives": [
+      {
+        "word": "gəlin",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "gelin",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "köpek",
+    "word": "köpek",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "köpek",
+        "meaning": "köpek",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "ota",
+        "form": "köpek",
+        "meaning": "köpek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "köpek",
+        "meaning": "bekçilik ve avcılık için de beslenen evcil memeli",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Koku alma duyusu güçlü, evcil bir memeli.",
+    "currentMeaning": "Çok çeşitli cinsleri bulunan, koku duyusu gelişmiş, bekçilik ve avcılıkta da kullanılan evcil memeli.",
+    "story": "Köpeğin adı, Ana Türkçe için yeniden kurulan köpek biçimine kadar uzanır. Osmanlı Türkçesinden bugüne aynı biçimde taşınan sözcük, bugün de insanın yanında beslediği hayvanı adlandırır. Küçük ve büyük pek çok cinsi kapsayan bu adın çevresinde bekçilik, avcılık ve güçlü koku duyusu bir araya gelir.",
+    "firstAttestation": null,
+    "relatives": [
+      {
+        "word": "köpək",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "köpek",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "kedi",
+    "word": "kedi",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "el",
+    "ultimateOrigin": "la",
+    "chain": [
+      {
+        "language": "la",
+        "form": "cattus",
+        "meaning": "kedi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "el",
+        "form": "gatí",
+        "meaning": "kedi yavrusu",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "ota",
+        "form": "kedi",
+        "meaning": "kedi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "kedi",
+        "meaning": "küçük, çevik, evcil bir memeli",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Kedigillerden küçük, çevik ve evcil bir memeli.",
+    "currentMeaning": "Kedigiller ailesinden, güçlü köpek dişleri bulunan, küçük yapılı, çevik ve evcil bir memeli.",
+    "story": "Kedinin adı, Latincedeki cattus ile bağlantılı Yunanca gatí biçimi üzerinden Türkçeye ulaşır. Yunancada yavru kediyi anlatan bu ad, Osmanlı Türkçesinde kedi biçimini alırken hayvanın genel adı olarak kullanılır. Bugünkü Türkçede de yalnız yavruyu değil, evcil kediyi her yaşında karşılar.",
+    "firstAttestation": null,
+    "relatives": [
+      {
+        "word": "cat",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "kedi",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "at",
+    "word": "at",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "at",
+        "meaning": "at",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "ota",
+        "form": "at",
+        "meaning": "at",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "at",
+        "meaning": "binilen, yük taşımada ve çekmede kullanılan hayvan",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Binme ve yük işlerinde kullanılan tek tırnaklı hayvan.",
+    "currentMeaning": "İnsan taşımak, yük çekmek ve yük taşımak için kullanılan, tek tırnaklı bir evcil hayvan.",
+    "story": "Atın adı, Ana Türkçe için yeniden kurulan at biçimiyle aynı hayvana bağlanır. Osmanlı Türkçesinden günümüze ulaşan bu kısa adın bugünkü karşılığı, sırtına binilen ve yük taşıyan tek tırnaklı hayvandır. Sözcük, insan taşımanın yanında yük çekme gibi işlerde de kullanılan hayvanı kapsar.",
+    "firstAttestation": null,
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "at",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "inek",
+    "word": "inek",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "ingek",
+        "meaning": "dişi sığır",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "ota",
+        "form": "inek",
+        "meaning": "dişi sığır",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "inek",
+        "meaning": "dişi sığır",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Sığırın dişisine verilen ad.",
+    "currentMeaning": "Sığır türünün dişi bireyini belirten, sarıkız adının da karşılığı olan hayvan adı.",
+    "story": "İneğin adı, Ana Türkçede dişi sığır için yeniden kurulan ingek biçimine dayanır. Sözcük Osmanlı Türkçesine inek olarak ulaşırken ortasındaki g sesi kaybolmuş, hayvanın dişisini belirten anlamı korunmuştur. Bugün de sığırın dişisini erkekten ayıran bu ad, sarıkız sözüyle aynı hayvanı karşılar.",
+    "firstAttestation": null,
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "inek",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "koyun",
+    "word": "koyun",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "koñ",
+        "meaning": "koyun",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "ota",
+        "form": "koyun",
+        "meaning": "koyun",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "koyun",
+        "meaning": "eti, sütü, yapağısı ve derisi için yetiştirilen hayvan",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Eti, sütü ve yapağısı için yetiştirilen evcil hayvan.",
+    "currentMeaning": "Etinden, sütünden, yapağısından ve derisinden yararlanılan, geviş getiren evcil hayvan.",
+    "story": "Koyunun adı, Eski Türkçede aynı hayvanı karşılayan koñ biçimine uzanır. Osmanlı Türkçesine koyun olarak ulaşan sözcüğün sesleri değişmiş, hayvanı adlandıran anlamı günümüze taşınmıştır. Bugünkü kullanımında etinden sütüne, yapağısından derisine kadar yararlanılan evcil hayvanı anlatır.",
+    "firstAttestation": null,
+    "relatives": [
+      {
+        "word": "qoyun",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "koyun",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "tavuk",
+    "word": "tavuk",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "takıgu",
+        "meaning": "tavuk, kümes kuşu",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "ota",
+        "form": "tavuk",
+        "meaning": "tavuk, kümes kuşu",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "tavuk",
+        "meaning": "eti ve yumurtası için yetiştirilen kümes kuşu",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Eti ve yumurtası için yetiştirilen kümes kuşu.",
+    "currentMeaning": "Sülüngiller ailesine ait, et ve yumurta elde etmek amacıyla yetiştirilen bir kümes hayvanı.",
+    "story": "Tavuğun adı, Ana Türkçe için yeniden kurulan takıgu biçimindeki kümes kuşu adına uzanır. Ses değişmeleriyle Osmanlı Türkçesinde tavuk biçimine ulaşan sözcük, kuşu adlandıran anlamını bugüne taşır. Günümüzde bu ad, eti ve yumurtası için yetiştirilen sülüngillerden bir kümes hayvanını karşılar.",
+    "firstAttestation": null,
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "tavuk",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "horoz",
+    "word": "horoz",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "fa",
+    "ultimateOrigin": "fa",
+    "chain": [
+      {
+        "language": "fa",
+        "form": "ḫorūs",
+        "meaning": "erkek tavuk",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "ota",
+        "form": "horoz",
+        "meaning": "erkek tavuk",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "horoz",
+        "meaning": "erkek tavuk",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Tavuğun erkeğine verilen ad.",
+    "currentMeaning": "Tavukgiller içinde yer alan ve tavuğun erkek bireyini adlandıran kümes hayvanı.",
+    "story": "Horozun adı, Farsçada erkek tavuğu karşılayan ḫorūs biçiminden Türkçeye geçer. Osmanlı Türkçesinde horoz biçimini alan sözcük, kümes hayvanının erkek oluşunu belirten anlamını günümüzde de sürdürür. Bugün tavukla birlikte anılan bu ad, aynı hayvanın erkeğini ayrı bir sözcükle belirtir.",
+    "firstAttestation": null,
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "horoz",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "eşek",
+    "word": "eşek",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "tartışmalı",
+    "donorLanguage": null,
+    "ultimateOrigin": null,
+    "chain": [
+      {
+        "language": "otk",
+        "form": "eşgek",
+        "meaning": "eşek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "ota",
+        "form": "eşek",
+        "meaning": "eşek",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "eşek",
+        "meaning": "uzun kulaklı binek ve yük hayvanı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Uzun kulaklı, binmeye ve yük taşımaya yarayan hayvan.",
+    "currentMeaning": "Atgiller ailesinden, uzun kulaklarıyla tanınan, binek ve taşıma işlerinde kullanılan hayvan.",
+    "story": "Eşeğin adı, Eski Türkçedeki eşgek biçimine uzanır; bu biçimin daha eski kökeni tartışmalıdır. Osmanlı Türkçesinde eşek biçimini alan sözcük, hayvanı adlandıran anlamını bugüne taşır. Günümüzde uzun kulaklı, sırtına binilen ve yük taşımada kullanılan hayvan için merkep adıyla birlikte kullanılır.",
+    "firstAttestation": null,
+    "relatives": [
+      {
+        "word": "eşşək",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": [
+      "Vikisözlük özeti, Türkçe bir kökten türeme ile Ermeniceden alıntı açıklamalarını tartışmalı görüşler olarak aktarır."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "eşek",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "deve",
+    "word": "deve",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "tebe",
+        "meaning": "deve",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "ota",
+        "form": "deve",
+        "meaning": "deve",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "deve",
+        "meaning": "uzun boyunlu, hörgüçlü yük hayvanı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Uzun boyunlu, bir veya iki hörgüçlü yük hayvanı.",
+    "currentMeaning": "Sırtında bir ya da iki hörgüç taşıyan, uzun boyunlu, yük taşımakta kullanılan memeli hayvan.",
+    "story": "Devenin adı, Ana Türkçe için yeniden kurulan tebe biçimindeki hayvan adına dayanır. Osmanlı Türkçesine deve olarak ulaşan sözcük, sesleri değişirken aynı hayvanı adlandırmayı sürdürür. Bugünkü anlamında uzun boyun, sırttaki bir ya da iki hörgüç ve yük taşıma işi aynı hayvanın çevresinde buluşur.",
+    "firstAttestation": null,
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "deve",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "kurt",
+    "word": "kurt",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "kurt",
+        "meaning": "tırtıl, larva; Oğuzcada yırtıcı köpekgil",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "ota",
+        "form": "kurt",
+        "meaning": "yırtıcı köpekgil",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "kurt",
+        "meaning": "börü, yabani ve etçil bir köpekgil",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Köpekgillerden yabani, etçil ve yırtıcı bir memeli.",
+    "currentMeaning": "Avrupa, Asya ve Kuzey Amerika'da yaşayan, gri ve sarı tonlarında postu olan yırtıcı köpekgil.",
+    "story": "Kurdun adı, Eski Türkçede tırtıl ve larvayı da karşılayan kurt sözüne uzanır. Oğuzcada aynı sözcük köpeğe benzeyen yabani yırtıcıyı da adlandırır ve bu anlam Osmanlı Türkçesi üzerinden günümüze ulaşır. Bugün börü adıyla da anılan etçil memeli, bu eski sözcüğün birbirinden uzak hayvanları kapsayan anlamlarından biridir.",
+    "firstAttestation": null,
+    "relatives": [
+      {
+        "word": "qurd",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "kurt",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "ayı",
+    "word": "ayı",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "adıg",
+        "meaning": "ayı",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "ota",
+        "form": "ayı",
+        "meaning": "ayı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "ayı",
+        "meaning": "tabanlarına basarak yürüyen iri bir memeli",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "İri gövdeli, tabanlarına basarak yürüyen memeli.",
+    "currentMeaning": "Beş parmaklı, tabanlarına basarak yürüyen, Türkiye'de boz türü bulunan iri gövdeli memeli.",
+    "story": "Ayının adı, Ana Türkçede aynı hayvan için yeniden kurulan adıg biçimine uzanır. Sözcüğün içindeki ve sonundaki ünsüzler değişerek Osmanlı Türkçesindeki ayı biçimine ulaşmış, hayvan adı günümüze böyle taşınmıştır. Bugün iri gövdesiyle tanınan, tabanlarına basarak yürüyen memeliyi adlandırır.",
+    "firstAttestation": null,
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "ayı",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "tilki",
+    "word": "tilki",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "tilkü",
+        "meaning": "tilki",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "ota",
+        "form": "tilki",
+        "meaning": "tilki",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "tilki",
+        "meaning": "sivri burunlu, uzun kuyruklu bir köpekgil",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Sivri burunlu, uzun kuyruklu bir köpekgil.",
+    "currentMeaning": "Uzun ve sivri burnu, uzun kuyruğu ve değer verilen kürküyle tanınan, kümeslere zarar veren memeli.",
+    "story": "Tilkinin adı, Eski Türkçedeki tilkü biçiminden bugüne uzanan bir hayvan adıdır. Osmanlı Türkçesinde tilki biçimini alan sözcük, son ünlüsü değişirken aynı hayvanı adlandırmayı sürdürür. Bugünkü anlamında sivri burun, uzun kuyruk ve kümes hayvanlarına zarar veren bir köpekgil bir araya gelir.",
+    "firstAttestation": null,
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "tilki",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "aslan",
+    "word": "aslan",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "arsılan",
+        "meaning": "aslan",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "ota",
+        "form": "arslan",
+        "meaning": "aslan",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "aslan",
+        "meaning": "erkeği yeleli, güçlü bir yırtıcı kedigil",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Erkeği yeleli, iri ve güçlü bir yırtıcı kedigil.",
+    "currentMeaning": "Afrika ve Asya'da yaşayan, erkekleri yeleli, kuyruğu püsküllü, güçlü yapılı yırtıcı kedigil.",
+    "story": "Aslanın adı, Ana Türkçe için yeniden kurulan arsılan biçimindeki hayvan adına uzanır. Osmanlı Türkçesindeki arslan biçiminden aslana geçerken r sesi düşmüş, aynı yırtıcıyı adlandıran anlam korunmuştur. Bugün erkeklerinin yelesi ve püsküllü kuyruğuyla tanınan güçlü kedigili anlatır.",
+    "firstAttestation": null,
+    "relatives": [
+      {
+        "word": "arslon",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "aslan",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "kaplan",
+    "word": "kaplan",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "kaplan",
+        "meaning": "leopar, kaplan",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "ota",
+        "form": "kaplan",
+        "meaning": "leopar, kaplan",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "kaplan",
+        "meaning": "sarı postu siyah çizgili yırtıcı kedigil",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Sarı postu siyah çizgili, Asya'da yaşayan yırtıcı.",
+    "currentMeaning": "Asya'da yaşayan, koyu sarı postunda enine siyah çizgiler bulunan çevik ve yırtıcı kedigil.",
+    "story": "Kaplanın adı, Ana Türkçede kapma ve yakalama eylemine bağlanan bir yırtıcı hayvan adıdır. Osmanlı Türkçesinde de kaplan biçimiyle kullanılan sözcük, geçmişte leoparı da kapsayan bir anlam taşır. Bugünkü kullanımında bu ad, Asya'da yaşayan ve sarı postu siyah çizgilerle bölünen kedigile ayrılır.",
+    "firstAttestation": null,
+    "relatives": [
+      {
+        "word": "qaplan",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "kaplan",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "fil",
+    "word": "fil",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "ar",
+    "ultimateOrigin": "akk",
+    "chain": [
+      {
+        "language": "akk",
+        "form": "pīru",
+        "meaning": "fil",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "pal",
+        "form": "pīl",
+        "meaning": "fil",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "ar",
+        "form": "fīl",
+        "meaning": "fil",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "ota",
+        "form": "fil",
+        "meaning": "fil",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "fil",
+        "meaning": "hortumlu, kalın derili, çok iri bir memeli",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Hortumlu, kalın derili ve çok iri bir memeli.",
+    "currentMeaning": "Afrika ve Asya'nın sıcak kesimlerinde yaşayan, hortumu ve kalın derisiyle tanınan iri memeli.",
+    "story": "Filin adı, Akkadcada aynı hayvanı karşılayan pīru biçimine kadar uzanır. Pehlevicede pīl, Arapçada fīl biçimini alan ad, Osmanlı Türkçesi üzerinden bugünkü Türkçeye ulaşır. Diller arasında sesleri değişen sözcük, bugün Afrika ve Asya'nın sıcak bölgelerinde yaşayan iri, hortumlu hayvanı anlatır.",
+    "firstAttestation": null,
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "fil",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "maymun",
+    "word": "maymun",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "ar",
+    "ultimateOrigin": "ar",
+    "chain": [
+      {
+        "language": "ar",
+        "form": "meymūn",
+        "meaning": "maymun",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "ota",
+        "form": "maymun",
+        "meaning": "maymun",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "maymun",
+        "meaning": "ormanlarda toplu yaşayan, iki ayağıyla da yürüyebilen hayvan",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Ormanda toplu yaşayan, iki ayağıyla da yürüyen hayvan.",
+    "currentMeaning": "Ormanda topluluklar oluşturan, dört ayağı yanında iki ayağı üzerinde de yürüyebilen kuyruklu hayvan.",
+    "story": "Maymunun adı, Arapçadaki meymūn biçiminden Türkçeye aktarılmış bir hayvan adıdır. Osmanlı Türkçesinde maymun biçimini alan sözcük, günümüz Türkçesine de bu biçimiyle ulaşır. Bugünkü anlamında ormanda toplu yaşayan, dört ayağıyla hareket ederken iki ayağı üzerinde de yürüyebilen kuyruklu hayvanı karşılar.",
+    "firstAttestation": null,
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "maymun",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "kuş",
+    "word": "kuş",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "kuş",
+        "meaning": "kuş",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "ota",
+        "form": "kuş",
+        "meaning": "kuş",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "kuş",
+        "meaning": "tüylü, gagalı, iki kanatlı omurgalıların ortak adı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Tüylü, gagalı ve iki kanatlı hayvanların ortak adı.",
+    "currentMeaning": "Tüylerle kaplı, gagalı, iki ayaklı ve iki kanatlı, yumurtlayan sıcakkanlı omurgalıların ortak adı.",
+    "story": "Kuşun adı, Eski Türkçeden Osmanlı Türkçesine ve günümüze taşınan eski bir hayvan adıdır. Sözcük bugün de tek bir türü değil, gagaları, tüyleri ve kanatlarıyla tanınan hayvanların ortak kümesini karşılar. Yumurtlayan, akciğerle soluyan ve sıcakkanlı olan bu omurgalılar aynı kısa ad altında toplanır.",
+    "firstAttestation": null,
+    "relatives": [
+      {
+        "word": "кош",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "kuş",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "balık",
+    "word": "balık",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "bālık",
+        "meaning": "balık",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "ota",
+        "form": "balık",
+        "meaning": "balık",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "balık",
+        "meaning": "suda yaşayan, solungaçla soluyan omurgalıların ortak adı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Suda yaşayan, solungaçla soluyan omurgalı hayvan.",
+    "currentMeaning": "Suda yaşayan, solunumunu solungaçlarıyla yapan ve yumurtadan üreyen omurgalıların genel adı.",
+    "story": "Balığın adı, Ana Türkçe için yeniden kurulan bālık biçimindeki hayvan adına uzanır. Osmanlı Türkçesinde balık biçimiyle yaşayan sözcük, aynı hayvan grubunu adlandıran anlamını günümüze taşır. Bugün suda yaşayan, solungaçlarıyla soluyan ve yumurtadan üreyen omurgalıları ortak bir ad altında buluşturur.",
+    "firstAttestation": null,
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "balık",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "güvercin",
+    "word": "güvercin",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "kȫkerçin",
+        "meaning": "güvercin",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "ota",
+        "form": "güğercin",
+        "meaning": "güvercin",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "güvercin",
+        "meaning": "kısa gövdeli, sık tüylü, hızlı uçan bir kuş",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Kısa gövdeli, sık tüylü ve hızlı uçan bir kuş.",
+    "currentMeaning": "Uzun süre hızlı uçabilen, sık tüylü, kısa gövdeli, evcilleştirilmiş birçok türü bulunan kuş.",
+    "story": "Güvercinin adı, Ana Türkçe için yeniden kurulan kȫkerçin biçimindeki kuş adına uzanır. Osmanlı Türkçesindeki güğercin biçiminden bugünkü güvercine ulaşan sözcük, aynı kuşu adlandırmayı sürdürür. Bugün kısa gövdeli, sık tüylü, hızlı ve uzun süre uçabilen, birçok türü evcilleştirilmiş kuşu karşılar.",
+    "firstAttestation": null,
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "güvercin",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  }
+]

@@ -1,0 +1,947 @@
+[
+ {
+  "id": "et",
+  "word": "et",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "öz",
+  "donorLanguage": null,
+  "ultimateOrigin": "otk",
+  "chain": [
+   {
+    "language": "otk",
+    "form": "ät",
+    "meaning": "et, bedenin yumuşak dokusu",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "ota",
+    "form": "et",
+    "meaning": "et, bedenin yumuşak dokusu",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "et",
+    "meaning": "kasaplık hayvanlardan elde edilen yenebilir kas dokusu",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Kasaplık hayvanlardan elde edilen yenebilir kas dokusu.",
+  "currentMeaning": "Kasaplık hayvanların kas dokusundan elde edilen ve besin olarak tüketilen maddedir.",
+  "story": "Et, Eski Türkçedeki ät sözüne dayanır; bedenin yumuşak dokusunu anlatan eski bir addır. Osmanlı Türkçesinde et biçimindeki söz, et ve beden dokusunun yanı sıra meyvenin etli kısmını da karşılar. Böylece aynı kısa ad, hayvan bedeninden meyvenin yumuşak bölümüne uzanır.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "etli",
+    "relation": "türev"
+   }
+  ],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "et",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "tuz",
+  "word": "tuz",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "öz",
+  "donorLanguage": null,
+  "ultimateOrigin": "trk",
+  "chain": [
+   {
+    "language": "trk",
+    "form": "tūŕ",
+    "meaning": "tuz",
+    "period": null,
+    "reconstructed": true
+   },
+   {
+    "language": "ota",
+    "form": "tuz",
+    "meaning": "yiyecekleri tatlandıran ve koruyan billursu madde",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "tuz",
+    "meaning": "yiyecekleri tatlandıran ve koruyan billursu madde",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Yiyeceklere tat veren, suda çözünen billursu madde.",
+  "currentMeaning": "Suda çözünebilen, kokusu olmayan, yiyeceklere tat vermekte ve onları korumakta kullanılan maddedir.",
+  "story": "Tuz, Türkçenin en eski katmanına uzanan ve Eski Anadolu Türkçesinde duz biçimi de bulunan bir sözcüktür. Bu d ile başlayan biçim, Azerbaycan Türkçesinde ve Türkmencede duz olarak karşımıza çıkar. Özbekçedeki tuz ise aynı eski adın Türkçedekiyle aynı biçimde yaşayan bir başka akrabasıdır.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "duz",
+    "relation": "eş köken"
+   }
+  ],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "tuz",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "muz",
+  "word": "muz",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "ar",
+  "ultimateOrigin": "ar",
+  "chain": [
+   {
+    "language": "ar",
+    "form": "mūz",
+    "meaning": "muz",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "ota",
+    "form": "muz",
+    "meaning": "muz",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "muz",
+    "meaning": "kalın kabuklu, uzun ve tatlı tropik meyve",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Kalın kabuklu, uzun ve tatlı tropik meyve.",
+  "currentMeaning": "Muz bitkisinin kendine özgü kokulu, tatlı, besleyici ve kalın kabuklu meyvesidir.",
+  "story": "Muz, Arapçada aynı meyveyi anlatan mûz sözünden gelir. Osmanlı Türkçesinde bu ad tek biçimli değildi: muzun yanında meviz ve mevz söyleyişleri de kullanılırdı. Bu biçimler arasından en kısası olan muz, sıcak bölgelerde yetişen meyvenin Türkçedeki adı olarak yaşamıştır.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "muz",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "patates",
+  "word": "patates",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "el",
+  "ultimateOrigin": "el",
+  "chain": [
+   {
+    "language": "el",
+    "form": "patátes",
+    "meaning": "patates",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "patates",
+    "meaning": "toprak altında oluşan, nişastalı ve yenebilen yumru",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Toprak altında oluşan, nişastalı ve yenebilen yumru.",
+  "currentMeaning": "Patates bitkisinin toprak altında oluşan, nişastalı ve yenebilen yumrusudur.",
+  "story": "Patates, Yunanca patátes biçiminden gelir; sözcüğün gerisinde İspanyolca patata vardır. Bu adın daha eski halkası, Taino dilindeki batata sözüdür. Türkçedeki patates biçiminde, Yunanca patátes ile daha eski patata ve batata biçimlerinin birbirine benzeyen heceleri izlenebilir.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "patates",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "karpuz",
+  "word": "karpuz",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "fa",
+  "ultimateOrigin": "fa",
+  "chain": [
+   {
+    "language": "fa",
+    "form": "ḫarbūz",
+    "meaning": "kavun veya karpuz",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "ota",
+    "form": "karpuz",
+    "meaning": "karpuz",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "karpuz",
+    "meaning": "dışı yeşil kabuklu, içi kırmızı ve sulu iri meyve",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Yeşil kabuklu, iri, kırmızı içli ve sulu yaz meyvesi.",
+  "currentMeaning": "Karpuz bitkisinin dışı yeşil kabuklu, içi çoğunlukla kırmızı, iri ve sulu meyvesidir.",
+  "story": "Karpuz, Farsçada hem kavun hem karpuz için kullanılan harbûz sözüne dayanır. Farsçada harbûze biçimi de bulunan bu meyve adı, Osmanlı Türkçesinde karpuz olarak kullanılmıştır. Türkçede karpuzla sınırlanan adın Farsçadaki anlamı, ayrı adlarla bildiğimiz iki meyveyi bir araya getirir.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "karpuz",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "çilek",
+  "word": "çilek",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "öz",
+  "donorLanguage": null,
+  "ultimateOrigin": "trk",
+  "chain": [
+   {
+    "language": "trk",
+    "form": "čiyelek",
+    "meaning": "çilek",
+    "period": null,
+    "reconstructed": true
+   },
+   {
+    "language": "ota",
+    "form": "çilek",
+    "meaning": "çilek",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "çilek",
+    "meaning": "güzel kokulu, pembe veya kırmızı renkli meyve",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Güzel kokulu, pembe veya kırmızı renkli küçük meyve.",
+  "currentMeaning": "Çilek bitkisinin güzel kokulu, pembe veya kırmızı renkli, küçük ve sulu meyvesidir.",
+  "story": "Çilek, Türkçenin en eski katmanındaki çiyelek biçimine uzanır; eski ad Türkçede bir hece kısalmıştır. Azerbaycan Türkçesindeki çiyələk, bu uzun biçime daha yakın duran bir akrabasıdır. Çağataycadaki çiläk biçimi de iki hecelidir; aynı meyve adının farklı Türk dillerindeki biçimleri, bu kısalmayı yan yana gösterir.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "çiyələk",
+    "relation": "eş köken"
+   }
+  ],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "çilek",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "bulut",
+  "word": "bulut",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "öz",
+  "donorLanguage": null,
+  "ultimateOrigin": "trk",
+  "chain": [
+   {
+    "language": "trk",
+    "form": "bulït",
+    "meaning": "bulut",
+    "period": null,
+    "reconstructed": true
+   },
+   {
+    "language": "ota",
+    "form": "bulut",
+    "meaning": "bulut",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "bulut",
+    "meaning": "havada görülebilir yoğunluğa ulaşan damlacık ve buz yığını",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Havadaki su damlacıkları ve buz tanecikleri yığını.",
+  "currentMeaning": "Atmosferde su damlacıkları ile buz taneciklerinin bir araya gelerek oluşturduğu görünür yığındır.",
+  "story": "Bulut, Eski Türkçede bulıt biçimiyle de bulunan, Türkçenin en eski katmanlarına uzanan bir sözcüktür. Sonundaki t sesinin eski bir çoğul eki olabileceği düşünülür, ancak bu açıklama kesin değildir. Osmanlı Türkçesinde bulut biçimini alan ad, eski biçimden yalnızca bir ünlüyle ayrılır.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": "Bulutun bilişimdeki anlamı, İngilizce cloud sözcüğünün anlamı örnek alınarak oluşmuştur.",
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "bulut",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "kuzey",
+  "word": "kuzey",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "öz",
+  "donorLanguage": null,
+  "ultimateOrigin": "trk",
+  "chain": [
+   {
+    "language": "trk",
+    "form": "kuŕ",
+    "meaning": "güneş almayan yer, dağın gölgeli yanı",
+    "period": null,
+    "reconstructed": true
+   },
+   {
+    "language": "ota",
+    "form": "kuzay",
+    "meaning": "kuzey",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "kuzey",
+    "meaning": "doğu sağdayken karşıya düşen yön",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Doğu sağdayken karşıda kalan ana yön.",
+  "currentMeaning": "Doğu sağa, batı sola alındığında karşıya düşen ve güneyin karşısında bulunan ana yöndür.",
+  "story": "Kuzey, Türkçenin en eski katmanında güneş almayan yeri, dağın gölgeli yanını anlatan söze dayanır. Osmanlı Türkçesinde kuzay ve kuzey biçimleri bulunan yön adı, bu gölge anlamına bağlanır. Türkmencedeki akrabası guzaý ise dağın gölgeli yanı anlamını hâlâ taşır.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "quzey",
+    "relation": "eş köken"
+   }
+  ],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "kuzey",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "güney",
+  "word": "güney",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "türeme",
+  "donorLanguage": "ota",
+  "ultimateOrigin": "ota",
+  "chain": [
+   {
+    "language": "ota",
+    "form": "gün",
+    "meaning": "güneş; gündüz",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "ota",
+    "form": "güney",
+    "meaning": "güneş gören yer; güney",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "güney",
+    "meaning": "doğu soldayken karşıya düşen yön",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Doğu soldayken karşıda kalan ana yön.",
+  "currentMeaning": "Doğu sola, batı sağa alındığında karşıya düşen ve kuzeyin karşısında bulunan ana yöndür.",
+  "story": "Güney, güneş ve gündüz anlamları taşıyan gün sözüne -ey ekinin getirilmesiyle oluşmuştur. Osmanlı Türkçesinde güneş gören yeri de güney yönünü de anlatan bu ad, ışıkla yönü aynı sözcükte birleştirir. Yön adının içindeki gün, sözcüğün güneşle olan bağını açıkça korur.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "gün",
+    "relation": "akraba"
+   }
+  ],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "güney",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "doğu",
+  "word": "doğu",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "türeme",
+  "donorLanguage": "ota",
+  "ultimateOrigin": "ota",
+  "chain": [
+   {
+    "language": "ota",
+    "form": "doğu",
+    "meaning": "güneşin doğduğu yön",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "doğu",
+    "meaning": "kuzey soldayken karşıya düşen yön",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Kuzey soldayken karşıda kalan ana yön.",
+  "currentMeaning": "Kuzey sola, güney sağa alındığında karşıya düşen, güneşin doğduğu taraftaki ana yöndür.",
+  "story": "Doğu, güneşin doğmasını anlatan doğ- köküne -u ekinin getirilmesiyle oluşan bir yön adıdır. Eski Anadolu Türkçesindeki toğu biçimi yalnızca birleşik sözcüklerin içinde görülür. Osmanlı Türkçesinde doğu olan sözcükte baştaki t yerini d'ye bırakır; doğmak eylemi böylece yönün adında yaşamayı sürdürür.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "doğmak",
+    "relation": "akraba"
+   }
+  ],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "doğu",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "batı",
+  "word": "batı",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "türeme",
+  "donorLanguage": "trk",
+  "ultimateOrigin": "trk",
+  "chain": [
+   {
+    "language": "trk",
+    "form": "bat-",
+    "meaning": "batmak",
+    "period": null,
+    "reconstructed": true
+   },
+   {
+    "language": "trk",
+    "form": "batïg",
+    "meaning": "batı",
+    "period": null,
+    "reconstructed": true
+   },
+   {
+    "language": "ota",
+    "form": "batı",
+    "meaning": "güneşin battığı yön",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "batı",
+    "meaning": "güney soldayken karşıya düşen yön",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Güney soldayken karşıda kalan ana yön.",
+  "currentMeaning": "Güney sola, kuzey sağa alındığında karşıya düşen, güneşin battığı taraftaki ana yöndür.",
+  "story": "Batı, batmak fiilinin kökünden türeyen eski batıg sözcüğüne uzanır. Güneşin battığı yönü anlatan bu ad, Osmanlı Türkçesinde sonundaki g sesi olmadan batı biçimindedir. Bir yönü gösteren sözcükle bir hareketi anlatan batmak fiilini, içlerindeki aynı bat- kökü birbirine bağlar.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "batmak",
+    "relation": "akraba"
+   }
+  ],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "batı",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "yıl",
+  "word": "yıl",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "öz",
+  "donorLanguage": null,
+  "ultimateOrigin": "trk",
+  "chain": [
+   {
+    "language": "trk",
+    "form": "yïl",
+    "meaning": "yıl",
+    "period": null,
+    "reconstructed": true
+   },
+   {
+    "language": "ota",
+    "form": "yıl",
+    "meaning": "yıl",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "yıl",
+    "meaning": "on iki aylık zaman birimi",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "On iki aydan oluşan zaman birimi.",
+  "currentMeaning": "Miladi takvimde ocak ayının başından aralık ayının sonuna uzanan on iki aylık dönemdir.",
+  "story": "Yıl, Eski Türkçedeki yıl sözüyle hem sesini hem anlamını paylaşır. Karahanlı Türkçesinde de aynı biçimde bulunan bu zaman adı, Eski Anadolu Türkçesi ve Osmanlı Türkçesinde yıl olarak kullanılır. Sözcüğün eski ve yeni biçimlerini yan yana koyunca, üç sesinin de değişmeden kaldığı görülür.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "yıl",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "asır",
+  "word": "asır",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "ar",
+  "ultimateOrigin": "ar",
+  "chain": [
+   {
+    "language": "ar",
+    "form": "ʿaṣr",
+    "meaning": "zaman, dönem",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "ota",
+    "form": "asır",
+    "meaning": "yüzyıl",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "asır",
+    "meaning": "yüzyıl",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Yüz yıllık süreyi karşılayan zaman birimi.",
+  "currentMeaning": "Yüz yıldan oluşan bir zaman dilimini, başka bir deyişle yüzyılı ifade eder.",
+  "story": "Asır, Arapçada zaman ve dönem anlamına gelen asr sözcüğünden alınmıştır. Osmanlı Türkçesinde asr ve asır biçimleriyle görülen ad, yüz yıllık süreyi anlatır; iki ünsüzün arasına bir ı sesi girer. Böylece daha geniş bir zaman anlamı, Türkçede sınırları belli bir süreye bağlanır.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "asır",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "akşam",
+  "word": "akşam",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "sog",
+  "ultimateOrigin": "sog",
+  "chain": [
+   {
+    "language": "sog",
+    "form": "xšām",
+    "meaning": "akşam",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "ota",
+    "form": "akşam",
+    "meaning": "akşam",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "akşam",
+    "meaning": "gün batımına yakın başlayıp geceye uzanan zaman",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Gün batımına yakın başlayıp geceye uzanan zaman.",
+  "currentMeaning": "Güneş batmak üzereyken başlayan ve gecenin başlamasıyla sona eren zaman aralığıdır.",
+  "story": "Akşam, Soğdcada günün aynı bölümünü anlatan xšâm sözünden gelir. Osmanlı Türkçesinde önce ahşam biçimiyle bulunan sözcük, h sesinin yerini k sesine bırakmasıyla akşam biçimini almıştır. Gündüzün sonuna verdiğimiz bu adın geçmişinde, birbirinden tek sesle ayrılan iki Türkçe biçim vardır.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "akşam",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "gece",
+  "word": "gece",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "öz",
+  "donorLanguage": null,
+  "ultimateOrigin": "otk",
+  "chain": [
+   {
+    "language": "otk",
+    "form": "kéče",
+    "meaning": "gece, akşam",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "ota",
+    "form": "gece",
+    "meaning": "gece, akşam",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "gece",
+    "meaning": "akşamın ardından gün ağarıncaya kadar süren zaman",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Akşamdan gün ağarıncaya kadar süren zaman dilimi.",
+  "currentMeaning": "Akşamın sona ermesiyle başlayıp günün ağarmasına kadar devam eden zaman aralığıdır.",
+  "story": "Gece, Eski Türkçede geceyi ve akşamı anlatan kéče sözünden gelir; geç ve gecikmek de aynı kökten doğar. Eski biçimdeki k ve ç sesleri Türkçede g ve c'ye dönüşürken sözcük gece hâlini almıştır. Böylece günün karanlık bölümünün adıyla bir yere geç kalmayı anlatan sözler, aynı eski kökte buluşur.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "geç",
+    "relation": "akraba"
+   },
+   {
+    "word": "gecikmek",
+    "relation": "akraba"
+   }
+  ],
+  "alternatives": null,
+  "funFact": "Macarcada geç kalmak anlamına gelen késik sözü, aynı kökten olup bir Türk dilinden alınmıştır.",
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "gece",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "su",
+  "word": "su",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "öz",
+  "donorLanguage": null,
+  "ultimateOrigin": "trk",
+  "chain": [
+   {
+    "language": "trk",
+    "form": "sub",
+    "meaning": "su",
+    "period": null,
+    "reconstructed": true
+   },
+   {
+    "language": "ota",
+    "form": "su",
+    "meaning": "su",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "su",
+    "meaning": "hidrojen ve oksijenden oluşan sıvı",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Hidrojen ve oksijenden oluşan renksiz sıvı.",
+  "currentMeaning": "Hidrojen ve oksijenden oluşan, sıvı hâlinde renksiz, kokusuz ve tatsız olan maddedir.",
+  "story": "Su, Eski Türkçedeki sub sözünün son ünsüzünü yitirmiş biçimidir. Sub ile su arasında suv biçimi de bulunur; sondaki b önce v'ye dönüşmüş, ardından bu ses de düşmüştür. Osmanlı Türkçesinde de su diye söylenen ad, bu değişimlerle üç sesten iki sese inerken aynı sıvıyı anlatmayı sürdürür.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "suluk",
+    "relation": "türev"
+   }
+  ],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "su",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "hava",
+  "word": "hava",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "ar",
+  "ultimateOrigin": "ar",
+  "chain": [
+   {
+    "language": "ar",
+    "form": "hevā",
+    "meaning": "hava",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "ota",
+    "form": "hava",
+    "meaning": "hava",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "hava",
+    "meaning": "atmosferi oluşturan gaz karışımı",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Atmosferi oluşturan, solunumda kullanılan gaz karışımı.",
+  "currentMeaning": "Atmosferi meydana getiren, solunuma yarayan, renksiz ve kokusuz, akışkan gazların karışımıdır.",
+  "story": "Hava, Arapçadaki hevâ sözcüğünün Türkçeye geçmiş biçimidir; kökenindeki söz de havayı anlatır. Osmanlı Türkçesinde hava olan ad, Arapçadaki biçimle karşılaştırıldığında ilk hecesindeki ünlüyle ayrılır. Anlamını koruyan bu sözcükteki değişim, ilk hecedeki e ünlüsünün a'ya dönüşmesinde görülür.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "hava",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "gökkuşağı",
+  "word": "gökkuşağı",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "birleşik",
+  "donorLanguage": "tr",
+  "ultimateOrigin": "tr",
+  "chain": [
+   {
+    "language": "tr",
+    "form": "gökkuşağı",
+    "meaning": "yağmur damlalarında kırılıp yansıyan ışığın oluşturduğu renkli kemer",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Yağmur damlalarından geçen ışığın renkli kemeri.",
+  "currentMeaning": "Güneş ışığının yağmur damlalarında kırılıp yansıması sonucu gökte beliren yedi renkli kemerdir.",
+  "story": "Gökkuşağı, gök ile kuşak sözlerinin birleşmesinden oluşur. Yağmur damlacıklarından geçen güneş ışınlarının kırılıp yansımasıyla gökyüzünde beliren yedi renkli kemeri anlatır. Azerbaycan Türkçesindeki göy qurşağı da aynı doğa olayını adlandıran ve bu Türkçe sözle karşılaştırılan yakın bir biçimdir.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "göy qurşağı",
+    "relation": "akraba"
+   }
+  ],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "gökkuşağı",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "hafta",
+  "word": "hafta",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "fa",
+  "ultimateOrigin": "fa",
+  "chain": [
+   {
+    "language": "fa",
+    "form": "hefte",
+    "meaning": "yedili bütün, yedi günlük süre",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "ota",
+    "form": "hafta",
+    "meaning": "yedi günlük süre",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "hafta",
+    "meaning": "art arda gelen yedi günlük zaman birimi",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Art arda gelen yedi günden oluşan zaman birimi.",
+  "currentMeaning": "Birbirini izleyen yedi günün birlikte oluşturduğu zaman dilimidir.",
+  "story": "Hafta, Farsçada hem yedili bir bütünü hem yedi günlük süreyi anlatan hefte sözünden gelir. Sözcük Osmanlı Türkçesinde hafta biçimini alırken, Farsçadaki iki e ünlüsünün yerinde a ünlüleri görülür. Adın sesleri değişse de kökenindeki yedili bütün ile zaman arasındaki bağ korunur.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "hafta",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ }
+]

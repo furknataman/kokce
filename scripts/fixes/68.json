@@ -1,66 +1,824 @@
 [
-  {
-    "id": "şalter",
-    "word": "şalter",
-    "rarity": "az-bilinen",
-    "partOfSpeech": "isim",
-    "formationType": "alıntı",
-    "donorLanguage": "de",
-    "ultimateOrigin": "gem",
-    "chain": [
-      {
-        "language": "gem",
-        "form": "skald-",
-        "meaning": "iterek değiştirmek",
-        "period": null,
-        "reconstructed": true
-      },
-      {
-        "language": "de",
-        "form": "schalten",
-        "meaning": "iterek değiştirmek",
-        "period": null,
-        "reconstructed": false
-      },
-      {
-        "language": "de",
-        "form": "Schalter",
-        "meaning": "aç-kapa anahtarı",
-        "period": null,
-        "reconstructed": false
-      },
-      {
-        "language": "tr",
-        "form": "şalter",
-        "meaning": "aç-kapa anahtarı",
-        "period": null,
-        "reconstructed": false
-      }
-    ],
-    "shortMeaning": "Açıp kapatmaya yarayan anahtar.",
-    "currentMeaning": "Bir devreyi açıp kapatmaya yarayan anahtar düzeneği.",
-    "story": "Şalterin uzak kökü, Germencede yeniden kurulan skald- biçimine dayanır. Almancada schalten, bir şeyi iterek değiştirmek demekti; bu eylemden aç-kapa anahtarını anlatan Schalter türedi. Türkçe bu adı Almancadan aldı ve elektrik akımını açıp kapayan anahtar için kullanır.",
-    "firstAttestation": {
-      "source": "Cumhuriyet - gazete",
-      "period": "1932",
-      "form": "şalter"
-    },
-    "relatives": [],
-    "alternatives": null,
-    "funFact": null,
-    "sources": [
-      {
-        "name": "Nişanyan Sözlük",
-        "ref": "şalter maddesi",
-        "url": "https://www.nisanyansozluk.com/kelime/%C5%9Falter"
-      },
-      {
-        "name": "TDK Güncel Türkçe Sözlük",
-        "ref": "şalter",
-        "url": null
-      }
-    ],
-    "confidence": "yüksek",
-    "reviewed": false
-  }
+ {
+  "id": "şalter",
+  "word": "şalter",
+  "rarity": "az-bilinen",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "de",
+  "ultimateOrigin": "gem",
+  "chain": [
+   {
+    "language": "gem",
+    "form": "skald-",
+    "meaning": "iterek değiştirmek",
+    "period": null,
+    "reconstructed": true
+   },
+   {
+    "language": "de",
+    "form": "schalten",
+    "meaning": "iterek değiştirmek",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "de",
+    "form": "Schalter",
+    "meaning": "aç-kapa anahtarı",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "şalter",
+    "meaning": "aç-kapa anahtarı",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Açıp kapatmaya yarayan anahtar.",
+  "currentMeaning": "Bir devreyi açıp kapatmaya yarayan anahtar düzeneği.",
+  "story": "Şalterin uzak kökü, Germencede yeniden kurulan skald- biçimine dayanır. Almancada schalten, bir şeyi iterek değiştirmek demekti; bu eylemden aç-kapa anahtarını anlatan Schalter türedi. Türkçe bu adı Almancadan aldı ve elektrik akımını açıp kapayan anahtar için kullanır.",
+  "firstAttestation": {
+   "source": "Cumhuriyet - gazete",
+   "period": "1932",
+   "form": "şalter"
+  },
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "Nişanyan Sözlük",
+    "ref": "şalter maddesi",
+    "url": "https://www.nisanyansozluk.com/kelime/%C5%9Falter"
+   },
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "şalter",
+    "url": null
+   }
+  ],
+  "confidence": "yüksek",
+  "reviewed": false
+ },
+ {
+  "id": "sarı",
+  "word": "sarı",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "öz",
+  "donorLanguage": null,
+  "ultimateOrigin": "trk",
+  "chain": [
+   {
+    "language": "trk",
+    "form": "siarïg",
+    "meaning": "sarı veya beyaz renk",
+    "period": null,
+    "reconstructed": true
+   },
+   {
+    "language": "otk",
+    "form": "sarıg",
+    "meaning": "sarı renk",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "ota",
+    "form": "sarı",
+    "meaning": "sarı renk",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "sarı",
+    "meaning": "yeşille turuncu arasındaki limon kabuğu rengi",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Yeşille turuncu arasında bulunan limon kabuğu rengi.",
+  "currentMeaning": "Renkler arasında yeşil ile turuncunun arasında yer alan, limon kabuğunda görülen tondur.",
+  "story": "Sarı, Eski Türkçedeki sarıg sözünden gelir; eski adın sonundaki g sesi zamanla düşmüştür. Daha geride, Türkçenin en eski katmanında sözcüğün anlamı sarının yanı sıra beyazı da kapsar. Böylece bu renk adının geçmişinde hem eksilen bir ses hem de daralan bir anlam görülür.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "sarı",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "kahverengi",
+  "word": "kahverengi",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "birleşik",
+  "donorLanguage": "tr",
+  "ultimateOrigin": "tr",
+  "chain": [
+   {
+    "language": "tr",
+    "form": "kahverengi",
+    "meaning": "kavrulmuş kahvenin taşıdığı renk",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Kavrulmuş kahvenin taşıdığı renk.",
+  "currentMeaning": "Kavrulmuş kahvede görülen ve başka nesnelerin rengini de anlatmak için kullanılan tondur.",
+  "story": "Kahverengi, kahve ile renk sözlerinin birleşmesine iyelik eki getirilerek kurulur. Osmanlı Türkçesindeki kahve rengi ifadesi, bu birleşimin parçalarını ayrı ayrı gösterir. Birleşimde renk sözünün sonundaki k sesi g'ye dönüşür; sondaki i ise iyelik ekidir ve kahvenin rengi bir renk adına dönüşür.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "kahverengi",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "ilkbahar",
+  "word": "ilkbahar",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "birleşik",
+  "donorLanguage": "tr",
+  "ultimateOrigin": "tr",
+  "chain": [
+   {
+    "language": "tr",
+    "form": "ilkbahar",
+    "meaning": "kışın ardından gelen, yazdan önceki mevsim",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Kışın ardından gelen, yazdan önceki mevsim.",
+  "currentMeaning": "Kış ile yaz arasında yer alan ve bahar adıyla da anılan mevsimdir.",
+  "story": "İlkbahar, Türkçe ilk sözüyle Farsça bahār sözünün birleşmesinden doğar; adın iki parçası iki ayrı dilden gelir. Yapısı, ilk ve bahar sözlerinin tek bir mevsim adında birleştiğini gösterir. Sözcük, kışın ardından gelen ve yazdan önceki mevsimi anlatır.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "sonbahar",
+    "relation": "akraba"
+   }
+  ],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "ilkbahar",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "yaz",
+  "word": "yaz",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "öz",
+  "donorLanguage": null,
+  "ultimateOrigin": "trk",
+  "chain": [
+   {
+    "language": "trk",
+    "form": "yāŕ",
+    "meaning": "yaz mevsimi",
+    "period": null,
+    "reconstructed": true
+   },
+   {
+    "language": "ota",
+    "form": "yaz",
+    "meaning": "yaz mevsimi",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "yaz",
+    "meaning": "ilkbaharla sonbahar arasındaki sıcak mevsim",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "İlkbahar ile sonbahar arasındaki sıcak mevsim.",
+  "currentMeaning": "İlkbaharın ardından başlayıp sonbahara kadar süren, yılın sıcak mevsimidir.",
+  "story": "Yaz, Eski Türkçede de yaz diye söylenen, biçimini korumuş bir mevsim adıdır. Sözcüğün Kazakçadaki akrabası yaz mevsimini, Çuvaşça ve Yakutçadaki akrabaları ise ilkbaharı anlatır. Böylece aynı kökten gelen mevsim adları, Türk dillerinde yılın iki ayrı dönemine karşılık gelir.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "жаз",
+    "relation": "akraba"
+   }
+  ],
+  "alternatives": null,
+  "funFact": "Macarcada yaz anlamındaki nyár sözü de bir Bulgar Türkçesi alıntısı olabilir.",
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "yaz",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "sonbahar",
+  "word": "sonbahar",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "birleşik",
+  "donorLanguage": "tr",
+  "ultimateOrigin": "tr",
+  "chain": [
+   {
+    "language": "tr",
+    "form": "sonbahar",
+    "meaning": "yazın ardından gelen, kıştan önceki mevsim",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Yazın ardından gelen, kıştan önceki mevsim.",
+  "currentMeaning": "Yaz ile kış arasında yer alan, güz ve hazan adlarıyla da anılan mevsimdir.",
+  "story": "Sonbahar, Türkçe son ile Farsçada ilkbahar anlamına gelen baharın birleşmesinden doğar. Osmanlı Türkçesindeki son bahar ifadesinde iki dilin sözcükleri yan yana durur. Adın ilginç yanı, yazdan sonraki mevsimi anlatırken içinde ilkbaharın Farsça adını da taşımasıdır.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "ilkbahar",
+    "relation": "akraba"
+   }
+  ],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "sonbahar",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "kış",
+  "word": "kış",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "öz",
+  "donorLanguage": null,
+  "ultimateOrigin": "trk",
+  "chain": [
+   {
+    "language": "trk",
+    "form": "kïĺ",
+    "meaning": "kış mevsimi",
+    "period": null,
+    "reconstructed": true
+   },
+   {
+    "language": "ota",
+    "form": "kış",
+    "meaning": "kış mevsimi",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "kış",
+    "meaning": "sonbaharla ilkbahar arasındaki soğuk mevsim",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Sonbahar ile ilkbahar arasındaki soğuk mevsim.",
+  "currentMeaning": "Sonbaharın ardından başlayıp ilkbahara kadar süren, yılın soğuk mevsimidir.",
+  "story": "Kış, Türkçenin en eski katmanında da aynı mevsimi anlatan bir sözcüğe dayanır. Bu eski biçimle kış arasındaki fark son sesteyken Osmanlı Türkçesindeki biçim, kullandığımız sözle aynıdır. Değişen seslerin gerisinde, mevsimin adıyla anlamı arasındaki bağ korunmuştur.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "kış",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "güz",
+  "word": "güz",
+  "rarity": "az-bilinen",
+  "partOfSpeech": "isim",
+  "formationType": "öz",
+  "donorLanguage": null,
+  "ultimateOrigin": "trk",
+  "chain": [
+   {
+    "language": "trk",
+    "form": "kǖŕ",
+    "meaning": "sonbahar",
+    "period": null,
+    "reconstructed": true
+   },
+   {
+    "language": "otk",
+    "form": "küz",
+    "meaning": "sonbahar",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "güz",
+    "meaning": "sonbahar",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Yazla kış arasındaki mevsimin bir başka adı.",
+  "currentMeaning": "Yazın ardından gelen ve kış başlayıncaya kadar süren sonbahar mevsimidir.",
+  "story": "Güz, Eski Türkçede sonbaharı anlatan küz sözünün ilk sesi değişmiş hâlidir. Baştaki k sesi yerini g sesine bırakırken, sözcüğün kalan sesleri ve sonbaharla kurduğu bağ korunmuştur. Eski küz ile alıştığımız güz arasında, tek hecelik bu mevsim adının başındaki ses kadar fark vardır.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "güz",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "renk",
+  "word": "renk",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "fa",
+  "ultimateOrigin": "fa",
+  "chain": [
+   {
+    "language": "fa",
+    "form": "reng",
+    "meaning": "renk",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "ota",
+    "form": "reng",
+    "meaning": "renk",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "renk",
+    "meaning": "yansıyan ışığın gözde uyandırdığı duyum",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Yansıyan ışığın gözde uyandırdığı görsel duyum.",
+  "currentMeaning": "Nesnelerden yansıyarak göze ulaşan ışığın oluşturduğu görsel duyumdur.",
+  "story": "Renk, Farsça reng sözü üzerinden boyamak anlamındaki eski bir İran dili köküne uzanır. Orta Farsçada rang biçiminde olan bu ad, Farsçada reng olarak karşımıza çıkar. Türkçeye geçerken anlamını koruyan sözcükteki en belirgin değişim, sondaki g sesinin yerini k sesine bırakmasıdır.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "kahverengi",
+    "relation": "birleşik"
+   }
+  ],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "renk",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "kırmızı",
+  "word": "kırmızı",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "ar",
+  "ultimateOrigin": "ar",
+  "chain": [
+   {
+    "language": "ar",
+    "form": "ḳirmizī",
+    "meaning": "kırmızı renk",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "ota",
+    "form": "kırmızı",
+    "meaning": "kırmızı renk",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "kırmızı",
+    "meaning": "kanın taşıdığı renk",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Kanın taşıdığı, al adıyla da anılan renk.",
+  "currentMeaning": "Kanda görülen ve Türkçede al adıyla da karşılanan renktir.",
+  "story": "Kırmızı, Arapça kirmizî sözüne dayanır; Osmanlı Türkçesindeki biçimi de kırmızıdır. Sözcük, kırmız kökü ile ilişki bildiren -i ekinin birleşiminden oluşur. Türkçede kanın rengini anlatan bu ad, Arapça biçimden Osmanlı Türkçesi üzerinden aktarılmıştır.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "crimson",
+    "relation": "eş köken"
+   }
+  ],
+  "alternatives": null,
+  "funFact": "İngilizcedeki crimson ile Türkçedeki kırmızı aynı kökene bağlıdır.",
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "kırmızı",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "mavi",
+  "word": "mavi",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "ar",
+  "ultimateOrigin": "ar",
+  "chain": [
+   {
+    "language": "ar",
+    "form": "māˀī",
+    "meaning": "suya ilişkin",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "ota",
+    "form": "mavi",
+    "meaning": "mavi renk",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "mavi",
+    "meaning": "açık gökyüzünde görülen renk",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Bulutsuz gökyüzünde görülen, yeşille mor arası renk.",
+  "currentMeaning": "Yeşil ile mor arasında bulunan ve açık gökyüzünde görülen renktir.",
+  "story": "Mavi, Arapçada “suya ilişkin” anlamına gelen mâ’î sözüne dayanır. Osmanlı Türkçesinde mavi biçimini alan sözcük, suyla kurduğu bu bağdan bir renk adına dönüşmüştür. Açık gökyüzünün rengini anlatırken kullandığımız bu adın kökeninde, gökyüzünden önce suyla ilgili bir anlam vardır.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "mavi",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "yeşil",
+  "word": "yeşil",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "öz",
+  "donorLanguage": null,
+  "ultimateOrigin": "trk",
+  "chain": [
+   {
+    "language": "trk",
+    "form": "yāĺïl",
+    "meaning": "yeşil renk",
+    "period": null,
+    "reconstructed": true
+   },
+   {
+    "language": "ota",
+    "form": "yeşil",
+    "meaning": "yeşil renk",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "yeşil",
+    "meaning": "sarıyla mavinin karışımı olan yaprak rengi",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Sarıyla mavinin karışımı olan, yapraklarda görülen renk.",
+  "currentMeaning": "Sarı ile mavinin birleşiminden oluşan ve çoğu bitkinin yaprağında görülen renktir.",
+  "story": "Yeşil, Eski Anadolu Türkçesinde yaşıl biçimindeydi ve yine aynı rengi anlatıyordu. Sözcüğün ilk hecesindeki a sesi e'ye dönüşürken Azerbaycan Türkçesi yaşıl biçimini korudu. Gagavuzcada eşil, Özbekçede yashil diye söylenen akrabaları da bu eski renk adının farklı seslerle yaşayan biçimleridir.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "yaşıl",
+    "relation": "akraba"
+   },
+   {
+    "word": "жашыл",
+    "relation": "akraba"
+   }
+  ],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "yeşil",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "turuncu",
+  "word": "turuncu",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "fa",
+  "ultimateOrigin": "fa",
+  "chain": [
+   {
+    "language": "fa",
+    "form": "turuncī",
+    "meaning": "turunç meyvesinin rengi",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "ota",
+    "form": "turuncu",
+    "meaning": "turunç meyvesinin rengi",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "turuncu",
+    "meaning": "sarıyla kırmızının karışımı olan renk",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Sarıyla kırmızının karışımı olan turunç rengi.",
+  "currentMeaning": "Sarı ve kırmızının birleşmesinden oluşan, turunç meyvesinde görülen renktir.",
+  "story": "Turuncu, Farsçada turunç meyvesinin rengini anlatan turuncî sözünden gelir. Bu adın içinde Farsça turunc sözüyle Arapça -î eki birleşir; Türkçedeki turuncu biçiminde ise son ünlü değişmiştir. Bir meyvenin adı, iki dilin katkısıyla kurulan bu sözcükte renginin de adı olmuştur.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "turuncu",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "pembe",
+  "word": "pembe",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "fa",
+  "ultimateOrigin": "fa",
+  "chain": [
+   {
+    "language": "fa",
+    "form": "penbe",
+    "meaning": "pamuk",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "pembe",
+    "meaning": "kırmızıyla beyazın karışımı olan renk",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Kırmızı ile beyazın karışımından oluşan renk.",
+  "currentMeaning": "Kırmızıya beyaz katılmasıyla oluşan açık renk tonudur.",
+  "story": "Pembe, Farsçada pamuk anlamına gelen penbe sözünün Türkçedeki biçimidir. Osmanlı Türkçesinde penbe diye söylenen bu kelimede n sesi m'ye dönüşmüştür. Sözcüğün anlamında da belirgin bir değişim vardır: Pamuğun adı Türkçede kırmızıyla beyazın karışımını anlatan bir renk sözü olmuştur.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "pamuk",
+    "relation": "eş köken"
+   }
+  ],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "pembe",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "beyaz",
+  "word": "beyaz",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "ar",
+  "ultimateOrigin": "ar",
+  "chain": [
+   {
+    "language": "ar",
+    "form": "beyāż",
+    "meaning": "beyazlık, beyaz olma",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "ota",
+    "form": "beyāz",
+    "meaning": "beyaz renk",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "beyaz",
+    "meaning": "ak renk, siyahın karşıtı",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Ak adıyla da anılan, siyahın karşıtı renk.",
+  "currentMeaning": "Türkçede ak sözüyle de karşılanan, kara ve siyahın karşıtı olan renktir.",
+  "story": "Beyaz, Arapçada yumurta anlamındaki bayd sözcüğünden türeyen beyâz sözüne dayanır. Arapçadaki bu biçim beyazlığı ve beyaz olmayı anlatırken Türkçede bir renk adı olarak yerleşmiştir. Ak diye de bildiğimiz rengin öteki adında, yumurtayla kurulan bu somut bağ vardır.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "beyaz",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "siyah",
+  "word": "siyah",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "fa",
+  "ultimateOrigin": "fa",
+  "chain": [
+   {
+    "language": "fa",
+    "form": "siyāh",
+    "meaning": "kara, siyah",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "ota",
+    "form": "siyah",
+    "meaning": "kara, siyah",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "siyah",
+    "meaning": "kara renk, beyazın karşıtı",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Kara adıyla da anılan, beyazın karşıtı renk.",
+  "currentMeaning": "Türkçede kara sözüyle de karşılanan, ak ve beyazın karşıtı olan renktir.",
+  "story": "Siyah, Farsçada kara anlamına gelen siyâh sözünden Türkçeye geçmiştir. Osmanlı Türkçesinde de siyah biçiminde kullanılan sözcük, Farsçadaki anlamını koruyarak Türkçenin kara sözüyle aynı rengi anlatır. İki dil arasındaki geçişte sözcüğün ses yapısı da büyük ölçüde korunmuştur.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "siyah",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "gri",
+  "word": "gri",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "fr",
+  "ultimateOrigin": "fr",
+  "chain": [
+   {
+    "language": "fr",
+    "form": "gris",
+    "meaning": "kül rengi",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "gri",
+    "meaning": "kül rengi",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Külün görünüşüyle karşılaştırılarak adlandırılan renk.",
+  "currentMeaning": "Türkçede kül rengi sözüyle de anlatılan, külün görünüşünü hatırlatan renktir.",
+  "story": "Gri, Fransızcada kül rengini anlatan gris sözünden alınmıştır. Fransızca biçim gris iken Türkçedeki biçim gridir; sözcük iki dilde de kül rengini karşılar. Türkçede hem rengin adı hem de bu renkte olan şeyleri niteleyen bir söz olarak kullanılır; kül rengiyle kurulan anlam bağı geçişte korunur.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "gri",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ }
 ]

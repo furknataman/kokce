@@ -1,0 +1,993 @@
+[
+  {
+    "id": "dil",
+    "word": "dil",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "til",
+        "meaning": "tat alma ve konuşma organı; dil",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "ota",
+        "form": "dil",
+        "meaning": "tat alma ve konuşma organı; dil",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "dil",
+        "meaning": "ağızdaki tat alma ve konuşma organı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Ağızda tat almaya ve konuşmaya yarayan organ.",
+    "currentMeaning": "Ağız içinde tat almayı, yutkunmayı ve konuşma seslerini oluşturmayı sağlayan hareketli organ.",
+    "story": "Dilin kökü, Ana Türkçede hem ağızdaki organı hem de dili karşılayan til biçimine uzanır. Osmanlı Türkçesine dil olarak ulaşan ad, tat alma organıyla konuşma arasındaki bağı da taşır. Bugünkü organ anlamında sözcük, ağzın içinde hareket ederek tatmayı, yutkunmayı ve sesleri biçimlendirmeyi sağlayan yapıyı adlandırır.",
+    "firstAttestation": null,
+    "relatives": [
+      {
+        "word": "dilsiz",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "dil",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "kol",
+    "word": "kol",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "kol",
+        "meaning": "kolun üst bölümü",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "ota",
+        "form": "ḳol",
+        "meaning": "kol; giysi kolu; dal",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "kol",
+        "meaning": "omuzdan parmak uçlarına uzanan vücut bölümü",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Omuzdan parmak uçlarına uzanan vücut bölümü.",
+    "currentMeaning": "İnsan bedeninde omuz başından başlayıp elin parmak uçlarına kadar uzanan bölüm.",
+    "story": "Kolun kökü, Ana Türkçede kolun üst bölümünü karşılayan kol biçimine uzanır. Osmanlı Türkçesindeki karşılığı, bedenin bu bölümünün yanında onu örten giysi parçasını ve dalı da adlandırır. Bugün kol, organ anlamıyla omuz başından parmak uçlarına kadar uzanan bölümün bütününü kapsar.",
+    "firstAttestation": null,
+    "relatives": [
+      {
+        "word": "kolçak",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "kol",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "kemik",
+    "word": "kemik",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "kemük",
+        "meaning": "kıkırdak; yumuşak kemik",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "ota",
+        "form": "kemik",
+        "meaning": "iskeleti oluşturan sert organ",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "kemik",
+        "meaning": "iskeleti oluşturan sert organ",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "İnsan ve omurgalıların iskeletindeki sert organ.",
+    "currentMeaning": "İnsanların ve omurgalı hayvanların iskeletini meydana getiren, farklı biçimlerdeki sert organ.",
+    "story": "Kemiğin geçmişi, Ana Türkçede kıkırdak ve yumuşak kemikle ilişkili kemük biçimine uzanır. Osmanlı Türkçesindeki kemik üzerinden bugüne ulaşan adın anlamında, bedene içten yapı kazandıran parçalar öne çıkar. Bugün sözcük, insan ve omurgalı hayvanların iskeletini oluşturan sert organların ortak adıdır.",
+    "firstAttestation": null,
+    "relatives": [
+      {
+        "word": "kemikli",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "kemik",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "karın",
+    "word": "karın",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "karın",
+        "meaning": "gövdenin önündeki karın bölgesi",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "ota",
+        "form": "ḳarn",
+        "meaning": "gövdenin önündeki karın bölgesi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "karın",
+        "meaning": "kaburga kenarlarıyla kasıklar arasındaki ön bölge",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Gövdenin kaburgalarla kasıklar arasındaki ön bölümü.",
+    "currentMeaning": "İnsan ve hayvan gövdesinin ön tarafında, kaburga kenarlarından kasıklara uzanan bölge.",
+    "story": "Karının kökü, Ana Türkçe için yeniden kurulan karın biçimine uzanır. Osmanlı Türkçesinde de gövdenin bu bölümünü adlandıran sözcük, bedenin ön yüzündeki bölgeyi anlatmayı sürdürür. Bugünkü Türkçede karın, insanlarda ve hayvanlarda kaburga kenarlarıyla kasıklar arasında kalan alanın adıdır.",
+    "firstAttestation": null,
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "karın",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "oğul",
+    "word": "oğul",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "ota",
+    "chain": [
+      {
+        "language": "ota",
+        "form": "oğul",
+        "meaning": "erkek evlat",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "oğul",
+        "meaning": "erkek evlat",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Bir anne veya babanın erkek evladı.",
+    "currentMeaning": "Bir erkek çocuğunu ya da yetişkin erkeği, annesi veya babasıyla ilişkisi bakımından belirten ad.",
+    "story": "Oğul, Osmanlı Türkçesindeki oğul biçimini bugüne taşıyan bir akrabalık adıdır. Sözcük, anne veya babayla erkek çocuk arasındaki bağı anlatır; bu adlandırmada belirleyici olan kişinin ebeveyniyle ilişkisidir. Bugünkü Türkçede de aynı bağı koruyarak bir kimsenin erkek evladını adlandırır.",
+    "firstAttestation": null,
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "oğul",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "torun",
+    "word": "torun",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "tōr-",
+        "meaning": "hayvan yavrusu",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "ota",
+        "form": "torun",
+        "meaning": "çocuğun çocuğu",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "torun",
+        "meaning": "çocuğun çocuğu",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Bir kişinin kendi çocuğundan olan çocuk.",
+    "currentMeaning": "Bir kimsenin oğlunun veya kızının çocuğunu, o kimseyle akrabalığı bakımından belirten ad.",
+    "story": "Torunun kökü, Ana Türkçede hayvan yavrusunu karşılayan tōr- biçimine uzanır. Yavruyu adlandıran bu anlam, insanın çocukları ve sonraki kuşağıyla ilgili bir akrabalık adına dönüşür. Osmanlı Türkçesinden torun biçimiyle gelen sözcük, bugün bir kişinin kendi çocuğunun çocuğunu belirtir.",
+    "firstAttestation": null,
+    "relatives": [
+      {
+        "word": "turun",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "torun",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "keçi",
+    "word": "keçi",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "keçi",
+        "meaning": "keçi",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "ota",
+        "form": "keçi",
+        "meaning": "keçi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "keçi",
+        "meaning": "sütü, eti, derisi ve kılı için yetiştirilen geviş getiren hayvan",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Sütü, eti, derisi ve kılı için yetiştirilen hayvan.",
+    "currentMeaning": "Genellikle çenesi sakallı olan, sütü, eti, derisi ve kılı için beslenen geviş getiren memeli.",
+    "story": "Keçinin adı, Ana Türkçe için yeniden kurulan keçi biçimine uzanan bir hayvan adıdır. Osmanlı Türkçesindeki keçi üzerinden bugüne taşınan sözcük, aynı hayvanı adlandırmayı sürdürür. Günümüz Türkçesinde bu ad, eti, sütü, derisi ve kılı için yetiştirilen, çoğunlukla sakallı memeliyi karşılar.",
+    "firstAttestation": null,
+    "relatives": [
+      {
+        "word": "эчки",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "keçi",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "yılan",
+    "word": "yılan",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "yılan",
+        "meaning": "yılan",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "ota",
+        "form": "yılan",
+        "meaning": "yılan",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "yılan",
+        "meaning": "ince ve uzun gövdeli, ayaksız sürüngen",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "İnce, uzun gövdeli ve ayaksız sürüngenlerin adı.",
+    "currentMeaning": "Sürüngenler arasında ayakları bulunmayan, ince ve uzun gövdeli hayvanlara verilen ortak ad.",
+    "story": "Yılanın adı, Eski Türkçedeki yılan biçimini Osmanlı Türkçesi üzerinden bugüne taşır. Sözcüğün bu yolculuğunda adlandırdığı hayvan değişmez; ince, uzun ve ayaksız gövdesiyle tanınan sürüngen söz konusudur. Günümüz Türkçesinde yılan, bu özellikleri taşıyan hayvanların ortak adı olarak kullanılır.",
+    "firstAttestation": null,
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "yılan",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "kartal",
+    "word": "kartal",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "kartal",
+        "meaning": "benekli, çizgili; kartal, akbaba",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "ota",
+        "form": "ḳartal",
+        "meaning": "kartal",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "kartal",
+        "meaning": "yüksek kayalıklarda yuvalanan iri ve güçlü yırtıcı kuş",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Kayalıklarda yuvalanan iri ve güçlü yırtıcı kuş.",
+    "currentMeaning": "Genellikle kızıl ve siyah tüylü, yüksek kayalıklarda yuvalanan iri yapılı, güçlü yırtıcı kuş.",
+    "story": "Kartalın geçmişi, Ana Türkçede benekli ve çizgili görünüşle birlikte kartal ve akbabayı da karşılayan kartal biçimine uzanır. Osmanlı Türkçesinde kartalı adlandıran sözcük, Türkçeye bu kuş adıyla ulaşır. Bugün adı, yüksek kayalıklara yuva kuran iri ve güçlü yırtıcı kuşu belirtir.",
+    "firstAttestation": null,
+    "relatives": [
+      {
+        "word": "qartal",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "kartal",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "serçe",
+    "word": "serçe",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "alıntı",
+    "donorLanguage": "sog",
+    "ultimateOrigin": "sog",
+    "chain": [
+      {
+        "language": "sog",
+        "form": "𐼼𐼷𐼿𐼷",
+        "meaning": "serçe",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "ota",
+        "form": "serçe",
+        "meaning": "serçe",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "serçe",
+        "meaning": "insanların yakınında yaşayan küçük, boz renkli ötücü kuş",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "İnsanların yakınında yaşayan küçük, boz ötücü kuş.",
+    "currentMeaning": "Yerleşim çevrelerinde yaşayan, kışın göç etmeyen, koyu boz renkli küçük bir ötücü kuş.",
+    "story": "Serçenin adı, eski Oğuz Türkçesine Soğdcadan geçen bir kuş adına uzanır. Eski Oğuzcadaki seçe biçimi, Osmanlı Türkçesinde serçe olarak devam eder ve kuşu adlandırmayı sürdürür. Bugünkü Türkçede sözcük, insanların yakınında yaşayan, kışın göçmeyen küçük ve koyu boz renkli ötücü kuşun adıdır.",
+    "firstAttestation": null,
+    "relatives": [
+      {
+        "word": "sərçə",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "serçe",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "gün",
+    "word": "gün",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "kün",
+        "meaning": "güneş; gün",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "ota",
+        "form": "gün",
+        "meaning": "güneş; gün; zaman",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "gün",
+        "meaning": "güneş",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Güneşi karşılayan ad.",
+    "currentMeaning": "Dünya'ya ışık ve ısı veren gök cismini, yani güneşi adlandırmak için kullanılan sözcük.",
+    "story": "Günün kökü, Ana Türkçede güneşi ve günü birlikte karşılayan kün biçimine uzanır. Osmanlı Türkçesindeki gün de hem gökteki güneşi hem günü ve zamanı adlandırarak bu anlamları taşır. Bugünkü güneş anlamında sözcük, bir zaman diliminden çok o dilimi aydınlatan gök cismini öne çıkarır.",
+    "firstAttestation": null,
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "gün",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "dün",
+    "word": "dün",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "tün",
+        "meaning": "gece; karanlık gece",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "ota",
+        "form": "dün",
+        "meaning": "bir önceki gün",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "dün",
+        "meaning": "bir önceki gün",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "İçinde bulunulan günden bir önceki gün.",
+    "currentMeaning": "Konuşmanın gerçekleştiği ya da içinde bulunulan günün hemen öncesindeki gün.",
+    "story": "Dünün geçmişinde, Eski Türkçede geceyi ve karanlık geceyi karşılayan tün bulunur. Osmanlı Türkçesindeki dün üzerinden bugüne gelen sözcüğün anlam yolculuğu, gece kavramından geride kalan güne uzanır. Bugün dün dendiğinde, günün karanlık bölümü değil, içinde bulunduğumuz günden bir önceki gün anlaşılır.",
+    "firstAttestation": null,
+    "relatives": [
+      {
+        "word": "dünən",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "dün",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "yarın",
+    "word": "yarın",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "yarın",
+        "meaning": "sabah; ertesi gün",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "ota",
+        "form": "yarın",
+        "meaning": "ertesi gün",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "yarın",
+        "meaning": "bugünü izleyen ilk gün",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "İçinde bulunulan günü izleyen ilk gün.",
+    "currentMeaning": "Bugünün hemen ardından gelen ve içinde bulunulan güne göre gelecekte kalan ilk gün.",
+    "story": "Yarının kökü, Ana Türkçede sabahı ve ertesi günü birlikte karşılayan yarın biçimine uzanır. Eski Anadolu Türkçesinden Osmanlı Türkçesine taşınırken sözcüğün ertesi gün anlamı devam eder. Bugünkü Türkçede yarın, sabahın ötesinde bütün bir günü, bugünden sonra gelecek ilk günü adlandırır.",
+    "firstAttestation": null,
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "yarın",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "sağ",
+    "word": "sağ",
+    "rarity": "gündelik",
+    "partOfSpeech": "sıfat",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "ota",
+    "chain": [
+      {
+        "language": "ota",
+        "form": "ṣağ",
+        "meaning": "solun karşısındaki tarafta olan",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "sağ",
+        "meaning": "solun karşısındaki tarafta olan",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Bedenin sol tarafının karşısında bulunan.",
+    "currentMeaning": "Vücudun kalbin bulunduğu tarafına karşılık gelen yönün tersinde bulunan; solun karşıtı.",
+    "story": "Sağ, Osmanlı Türkçesindeki sağ biçiminden bugüne ulaşan bir yön adlandırmasıdır. Sözcük, bedeni temel alan bir karşıtlık içinde yerini bulur; kalbin bulunduğu tarafın karşısındaki yanı belirtir. Bugünkü Türkçede de sağ denilen taraf, aynı beden ilişkisiyle solun karşısında konumlanır.",
+    "firstAttestation": null,
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "sağ",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "sol",
+    "word": "sol",
+    "rarity": "gündelik",
+    "partOfSpeech": "sıfat",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "sōl",
+        "meaning": "sağın karşısındaki tarafta olan",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "ota",
+        "form": "ṣol",
+        "meaning": "sağın karşısındaki tarafta olan",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "sol",
+        "meaning": "kalbin bulunduğu tarafta olan",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Bedenin kalbin bulunduğu tarafında olan.",
+    "currentMeaning": "Vücutta kalbin bulunduğu tarafa karşılık gelen yanda olan; sağ yönünün karşıtı.",
+    "story": "Solun kökü, Ana Türkçe için yeniden kurulan sōl biçimine uzanır. Osmanlı Türkçesinde sol olarak devam eden sözcük, bedenin iki yanı arasındaki yön karşıtlığını taşıyarak bugüne ulaşır. Günümüz Türkçesinde sol, kalbin bulunduğu tarafı esas alır ve sağın karşısında kalan yanı belirtir.",
+    "firstAttestation": null,
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "sol",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "yağ",
+    "word": "yağ",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "yāg",
+        "meaning": "yağ",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "ota",
+        "form": "yağ",
+        "meaning": "yağ",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "yağ",
+        "meaning": "bitkisel veya hayvansal, bileşimine göre kıvamı değişen madde",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Bitki veya hayvandan elde edilen yağlı madde.",
+    "currentMeaning": "Gliserin ve çeşitli yağ asitleri içeren, bileşim oranlarıyla kıvamı değişen bitkisel veya hayvansal madde.",
+    "story": "Yağın kökü, Ana Türkçe için yeniden kurulan yāg biçimine uzanır. Osmanlı Türkçesindeki yağ üzerinden bugüne taşınan sözcük, bitkilerden ya da hayvanlardan elde edilen maddeyi adlandırır. Bugünkü kullanımında tek bir kıvamı değil, bileşimindeki maddelerin oranına göre farklı kıvamlar alan yağları kapsar.",
+    "firstAttestation": null,
+    "relatives": [
+      {
+        "word": "yağlı",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "yağ",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "sis",
+    "word": "sis",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": null,
+    "chain": [
+      {
+        "language": "ota",
+        "form": "sis",
+        "meaning": "çil; leke; sis",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "sis",
+        "meaning": "yere yakın su buharının yoğunlaşmasıyla oluşan bulut tabakası",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Yeryüzüne yakın yerde oluşan alçak bulut tabakası.",
+    "currentMeaning": "Havadaki su buharının yere yakın kesimlerde yoğunlaşması sonucu meydana gelen bulut tabakası.",
+    "story": "Sisin geçmişinde Osmanlı Türkçesindeki sis bulunur; sözcüğün daha eski kökü ise bilinmez. Bu biçim hem leke ve çil gibi yüzeyde görülen izleri hem de havayı örten sisi karşılıyordu. Günümüz Türkçesinde sis, yere yakın havadaki su buharının yoğunlaşmasıyla oluşan alçak bulut tabakasının adıdır.",
+    "firstAttestation": null,
+    "relatives": [],
+    "alternatives": [
+      "Vikisözlük, sözcüğün Osmanlı Türkçesindeki sis biçiminden geldiğini belirtir; daha eski kökenini bilinmiyor olarak verir."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "sis",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "bin",
+    "word": "bin",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "bıŋ",
+        "meaning": "bin sayısı",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "ota",
+        "form": "biŋ",
+        "meaning": "bin sayısı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "bin",
+        "meaning": "dokuz yüz doksan dokuzu izleyen sayı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Dokuz yüz doksan dokuzun ardından gelen sayı.",
+    "currentMeaning": "Sayı dizisinde dokuz yüz doksan dokuzu izleyen, rakamlarla 1000 biçiminde gösterilen sayı.",
+    "story": "Binin kökü, Ana Türkçede aynı sayıyı karşılayan bıŋ biçimine uzanır. Eski Anadolu Türkçesinden Osmanlı Türkçesine biŋ olarak taşınan bu sayı adı, ses biçimi değişirken sayısal değerini korur. Bugünkü bin de aynı miktarı, sayı dizisinde dokuz yüz doksan dokuzun ardından gelen değeri belirtir.",
+    "firstAttestation": null,
+    "relatives": [
+      {
+        "word": "мең",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "bin",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "iki",
+    "word": "iki",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "ẹk(k)i",
+        "meaning": "iki sayısı",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "ota",
+        "form": "iki",
+        "meaning": "iki sayısı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "iki",
+        "meaning": "biri izleyen sayı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Bir sayısının hemen ardından gelen sayı.",
+    "currentMeaning": "Sayı dizisinde birden sonra gelen, rakamla 2 biçiminde gösterilen sayının adı.",
+    "story": "İkinin kökü, Ana Türkçede aynı sayıyı karşılamak üzere yeniden kurulan ẹk(k)i biçimine uzanır. Eski Anadolu Türkçesi üzerinden Osmanlı Türkçesindeki ikiye ulaşan sözcük, sayısal değerini koruyarak bugüne taşınır. Bugünkü Türkçede de iki, sayı dizisinde birin hemen ardından gelen değerin adıdır.",
+    "firstAttestation": null,
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "iki",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "on",
+    "word": "on",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "ōn",
+        "meaning": "on sayısı",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "ota",
+        "form": "on",
+        "meaning": "on sayısı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "on",
+        "meaning": "dokuzu izleyen sayı",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Dokuz sayısının hemen ardından gelen sayı.",
+    "currentMeaning": "Sayı dizisinde dokuzdan sonra gelen, rakamlarla 10 biçiminde gösterilen sayının adı.",
+    "story": "Onun kökü, Ana Türkçede aynı sayıyı karşılayan ve uzun ünlüyle yeniden kurulan ōn biçimine uzanır. Osmanlı Türkçesindeki on, bu eski sayı adını sayısal değerini değiştirmeden bugüne taşıyan halkadır. Günümüz Türkçesinde de sözcük, sayarken dokuzun hemen ardından gelen değeri adlandırır.",
+    "firstAttestation": null,
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "on",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  }
+]
