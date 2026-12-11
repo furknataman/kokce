@@ -1,0 +1,149 @@
+[
+  {
+    "id": "gelin",
+    "verdict": "fix",
+    "objections": [
+      "Kaynakta Ana Türkçe kẹl- kökü ile bundan türetilen kẹlin biçimi verildiği hâlde zincir Eski Türkçe kälin ile başlatılmış ve ultimateOrigin yanlışlıkla \"otk\" yazılmış.",
+      "Kök ve ekle kurulan sözcüğün formationType değeri \"öz\" değil \"türeme\", donorLanguage değeri ise \"trk\" olmalıdır."
+    ]
+  },
+  {
+    "id": "köpek",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "kedi",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "at",
+    "verdict": "fix",
+    "objections": [
+      "currentMeaning alanındaki \"evcil\" nitelemesi ham TDK tanımında yer almıyor."
+    ]
+  },
+  {
+    "id": "inek",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol).",
+      "İngilizce kaynak ingek biçimini Eski Türkçeden gelen bir aktarım halkası değil, Ana Türkçe biçimin Eski Türkçedeki akrabası olarak gösteriyor."
+    ]
+  },
+  {
+    "id": "koyun",
+    "verdict": "fix",
+    "objections": [
+      "Kaynakta Ana Türkçe kōñ rekonstrüksiyonu bulunduğu hâlde zincir Eski Türkçe koñ ile başlatılmış ve ultimateOrigin yanlışlıkla \"otk\" yazılmış."
+    ]
+  },
+  {
+    "id": "tavuk",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "horoz",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "eşek",
+    "verdict": "fix",
+    "objections": [
+      "alternatives alanında \"Vikisözlük özeti\" denilerek kaynak adı anılmış; bu turun ek kuralı kaynak adlarının okura dönük metinlerde geçmesini yasaklıyor."
+    ]
+  },
+  {
+    "id": "deve",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "kurt",
+    "verdict": "fix",
+    "objections": [
+      "Kaynakta Ana Türkçe kūrt rekonstrüksiyonu bulunduğu hâlde zincir Eski Türkçe kurt ile başlatılmış ve ultimateOrigin yanlışlıkla \"otk\" yazılmış."
+    ]
+  },
+  {
+    "id": "ayı",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "tilki",
+    "verdict": "fix",
+    "objections": [
+      "Kaynakta Ana Türkçe tilkü ve tülki rekonstrüksiyonları bulunduğu hâlde zincir Eski Türkçe tilkü ile başlatılmış ve ultimateOrigin yanlışlıkla \"otk\" yazılmış.",
+      "Ana Türkçe biçimine ilişkin iki rekonstrüksiyon arasındaki belirsizlik alternatives alanında belirtilmemiş."
+    ]
+  },
+  {
+    "id": "aslan",
+    "verdict": "fix",
+    "objections": [
+      "Kaynaklar sözcüğü ars veya arsıl tabanına -lan ekinin getirilmesiyle açıkladığı için formationType \"öz\" değil \"türeme\", donorLanguage ise \"trk\" olmalıdır.",
+      "Türetmenin tabanına ilişkin ars ve arsıl biçimleri arasındaki ayrılık alternatives alanında belirtilmemiş."
+    ]
+  },
+  {
+    "id": "kaplan",
+    "verdict": "fix",
+    "objections": [
+      "Kaynaklar kaplan adını Ana Türkçe kap- kökü ile -lan ekinden türettiği için formationType \"öz\" değil \"türeme\", donorLanguage ise \"trk\" olmalıdır.",
+      "Ana Türkçe kap- kökü kaynakta bulunduğu hâlde türetme zincirinden çıkarılmış."
+    ]
+  },
+  {
+    "id": "fil",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol).",
+      "Dil adı kurala aykırı biçimde \"Akkadca\" yazılmıştır; \"Akatça\" olmalıdır."
+    ]
+  },
+  {
+    "id": "maymun",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol).",
+      "Maymunların çevik olduğu bilgisi verilen kaynaklarda yer almıyor."
+    ]
+  },
+  {
+    "id": "kuş",
+    "verdict": "fix",
+    "objections": [
+      "Kaynakta Ana Türkçe kuş rekonstrüksiyonu bulunduğu hâlde zincir Eski Türkçe kuş ile başlatılmış ve ultimateOrigin yanlışlıkla \"otk\" yazılmış."
+    ]
+  },
+  {
+    "id": "balık",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "güvercin",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  }
+]

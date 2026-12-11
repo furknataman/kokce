@@ -1,0 +1,154 @@
+[
+  {
+    "id": "lacivert",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "eflatun",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "turkuaz",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "bej",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol).",
+      "Fransızca yazımın Türkçe söylenişe göre aktarıldığı ve diğer renk adlarının da Fransızcadan geldiği kaynaklarda belirtilmiyor."
+    ]
+  },
+  {
+    "id": "bordo",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol).",
+      "Bordeaux'nun Güneybatı Fransa'daki bir kent olduğu ve çevresinde üretilen şaraba ad verdiği bilgileri kaynaklarda yer almıyor.",
+      "Fransızca biçimin Türkçeye söylendiği gibi alındığına ilişkin telaffuz bilgisi kaynaklarda verilmiyor."
+    ]
+  },
+  {
+    "id": "al",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "ak",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "kara",
+    "verdict": "fix",
+    "objections": [
+      "Madde, kelime listesindeki siyah renk anlamı yerine Arapça kökenli “deniz dışındaki yeryüzü” eş seslisini anlatıyor.",
+      "formationType, donorLanguage, ultimateOrigin, zincir, anlam alanları, story ve karasal akrabası yanlış eş sese aittir.",
+      "Türkçedeki kara biçiminin eski biçimi aynen koruduğu iddiası kaynaklarda açıkça desteklenmiyor."
+    ]
+  },
+  {
+    "id": "boz",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "ocak",
+    "verdict": "fix",
+    "objections": [
+      "Madde, istenen yılın birinci ayı anlamı yerine ateş yakılan yer anlamını anlatıyor.",
+      "Ocak ayı anlamının Arapça kânun “ocak” adından bir anlam çevirisi olduğu bilgisi funFact'e bırakılmış; ana anlam yolculuğuna alınmalıdır."
+    ]
+  },
+  {
+    "id": "şubat",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "mart",
+    "verdict": "fix",
+    "objections": [
+      "story, aktarım yolundaki belirsizliği anlatan çekingen bir cümleyle anlam yolculuğunu kesintiye uğratıyor.",
+      "alternatives içinde bu turda metinlerde anılması yasaklanan kaynak adları geçiyor."
+    ]
+  },
+  {
+    "id": "nisan",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "mayıs",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "haziran",
+    "verdict": "fix",
+    "objections": [
+      "Zincirdeki Süryanice → Arapça halkası ham kayıtlarda kurulmadığı hâlde kesin bir aktarım adımı olarak verilmiş.",
+      "story çekingen bir aktarım cümlesi içeriyor ve alternatives bu turda yasaklanan kaynak adlarını anıyor."
+    ]
+  },
+  {
+    "id": "ağustos",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "eylül",
+    "verdict": "fix",
+    "objections": [
+      "story, Süryanice aktarımını “kesin değildir” diyerek anlatıp anlam yolculuğunu zayıflatıyor.",
+      "alternatives içinde bu turda metinlerde anılması yasaklanan kaynak adları geçiyor."
+    ]
+  },
+  {
+    "id": "ekim",
+    "verdict": "fix",
+    "objections": [
+      "Madde, kelime listesindeki yılın onuncu ayı anlamı yerine tohum ekme işi anlamını anlatıyor.",
+      "Türk Dil Kurumuna ve 1945 yılına dayalı oluşturulma anlatımı, firstAttestation null olduğu için çıkarılmalıdır."
+    ]
+  },
+  {
+    "id": "kasım",
+    "verdict": "fix",
+    "objections": [
+      "Arapça ḳāsim biçimine verilen “bölen, ayıran” anlamı ham kaynak kaydında yer almıyor.",
+      "story bu kaynaklandırılmamış anlamı kesin bir olgu olarak kullanıyor.",
+      "Teşrinisani adının eskiden kullanıldığı ve zamanla kasım adının öne çıktığı yönündeki tarihsel anlatım kaynaklarda yer almıyor."
+    ]
+  },
+  {
+    "id": "aralık",
+    "verdict": "fix",
+    "objections": [
+      "Madde, kelime listesindeki yılın on ikinci ayı anlamı yerine iki şey arasındaki boşluk anlamını anlatıyor."
+    ]
+  }
+]

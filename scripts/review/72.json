@@ -1,0 +1,157 @@
+[
+  {
+    "id": "su",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "et",
+    "verdict": "fix",
+    "objections": [
+      "Madde, kelime listesindeki yenilen hayvan eti anlamı yerine deri ile kemik arasındaki genel dokuyu anlatıyor."
+    ]
+  },
+  {
+    "id": "tuz",
+    "verdict": "fix",
+    "objections": [
+      "ultimateOrigin alanının Osmanlı Türkçesiyle sınırlandırılması yanlıştır; köken kaydı sözcüğü Ana Türkçe için yeniden kurulan tūŕ biçimine kadar götürür.",
+      "Zincir, Osmanlı Türkçesinden önceki Türkçe köken halkasını atlıyor."
+    ]
+  },
+  {
+    "id": "limon",
+    "verdict": "drop",
+    "objections": [
+      "TDK veren dili Farsça gösterirken Türkçe Vikisözlük Arapça bir kaynak biçim veriyor; bu turda çelişen köken yolu yayımlanamaz.",
+      "alternatives alanı kaynak ve sözlük adlarını anarak bu turun açık içerik kuralını ihlal ediyor."
+    ]
+  },
+  {
+    "id": "muz",
+    "verdict": "fix",
+    "objections": [
+      "Madde, kelime listesindeki tropik meyve anlamı yerine muz bitkisini anlatıyor.",
+      "Meyvenin sıcak ülkelerden geldiği iddiası kaynakta yoktur; kaynak yalnızca bitkinin sıcak bölgelerde yetiştiğini belirtir."
+    ]
+  },
+  {
+    "id": "patates",
+    "verdict": "fix",
+    "objections": [
+      "Madde, kelime listesindeki yenebilir yumru anlamı yerine patates bitkisini anlatıyor.",
+      "İspanyolca patata halkası yalnızca ikincil İngilizce özette yer alıyor; TDK ile Türkçe köken özeti sözcüğün Türkçeye Yunancadan geçtiği konusunda birleşiyor.",
+      "Patates sözünün Türkçede tek bir yumru için de kullanıldığı bilgisi verilen kaynaklarda yer almıyor."
+    ]
+  },
+  {
+    "id": "karpuz",
+    "verdict": "fix",
+    "objections": [
+      "Madde, kelime listesindeki yaz meyvesi anlamı yerine karpuz bitkisini anlatıyor."
+    ]
+  },
+  {
+    "id": "çilek",
+    "verdict": "fix",
+    "objections": [
+      "Madde, kelime listesindeki kırmızı meyve anlamı yerine çilek bitkisini anlatıyor.",
+      "Ana Türkçe biçim kaynakta čiyelek olarak verildiği hâlde zincirde çiyelek yazılmış."
+    ]
+  },
+  {
+    "id": "hava",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol).",
+      "\"He sesinin ha oluşu\" ifadesi tek bir sesi değil, hece ile ünlü değişimini karıştırarak anlatıyor."
+    ]
+  },
+  {
+    "id": "bulut",
+    "verdict": "fix",
+    "objections": [
+      "Ana Türkçe biçim ham kayıtta bulït iken zincirde ve story alanında bulıt yazılmış."
+    ]
+  },
+  {
+    "id": "gökkuşağı",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol).",
+      "Kuşağın bele bağlandığı bilgisi verilen kaynaklarda yer almıyor.",
+      "Kuşak sözündeki k sesinin ğ'ye dönüştüğü ve sona iyelik eki geldiği açıklaması kaynaklarda açıkça belirtilmiyor."
+    ]
+  },
+  {
+    "id": "kuzey",
+    "verdict": "fix",
+    "objections": [
+      "ultimateOrigin alanı Osmanlı Türkçesinde bırakılmış; köken kaydı sözcüğü Ana Türkçe için yeniden kurulan kuŕ biçimine kadar götürüyor.",
+      "Zincir, kuzay biçiminden önceki Ana Türkçe kuŕ halkasını atlıyor."
+    ]
+  },
+  {
+    "id": "güney",
+    "verdict": "fix",
+    "objections": [
+      "Sözcük Osmanlı Türkçesinde güney biçimiyle bulunduğu için yalnızca modern Türkçe gün ve güney halkalarından kurulan zincir tarih sırasını yansıtmıyor.",
+      "Osmanlı Türkçesinde bulunan bu türetmede donorLanguage alanının tr olması yanlıştır."
+    ]
+  },
+  {
+    "id": "doğu",
+    "verdict": "fix",
+    "objections": [
+      "Sözcüğün Osmanlı Türkçesinde doğu biçimiyle bulunduğu desteklendiği hâlde zincir yalnızca modern Türkçe kök ve türevden kurulmuş.",
+      "Osmanlı Türkçesinde bulunan bu türetmede donorLanguage alanının tr olması yanlıştır."
+    ]
+  },
+  {
+    "id": "batı",
+    "verdict": "fix",
+    "objections": [
+      "Zincir, kaynakta açıkça verilen Osmanlı Türkçesi batı halkasını atlıyor.",
+      "Ana Türkçe kaynak biçim ham kayıtta batïg iken zincirde batıg yazılmış."
+    ]
+  },
+  {
+    "id": "hafta",
+    "verdict": "fix",
+    "objections": [
+      "story tekdüze kalıptaydı; yeniden yazıldı (gpt-6-astra) ve kaynak denetiminden geçti (gpt-5.6-sol)."
+    ]
+  },
+  {
+    "id": "yıl",
+    "verdict": "fix",
+    "objections": [
+      "Madde, kelime listesindeki on iki aylık süre anlamı yerine yalnızca Dünya’nın Güneş çevresindeki astronomik dolanım süresini anlatıyor.",
+      "Ana Türkçe biçim ham kayıtta yïl iken zincirde yıl yazılmış."
+    ]
+  },
+  {
+    "id": "asır",
+    "verdict": "fix",
+    "objections": [
+      "Arapça kaynak biçim TDK kaydındaki ʿaṣr yerine farklı bir işaretle ˁaṣr yazılmış."
+    ]
+  },
+  {
+    "id": "akşam",
+    "verdict": "fix",
+    "objections": [
+      "Soğdca kaynak biçim ham kayıtta xšām iken zincirde ḫşām yazılmış."
+    ]
+  },
+  {
+    "id": "gece",
+    "verdict": "fix",
+    "objections": [
+      "ultimateOrigin alanı Osmanlı Türkçesinde bırakılmış olsa da köken kaydı Eski Türkçe kéče biçimini açıkça gösteriyor.",
+      "Zincir, Osmanlı Türkçesinden önceki Eski Türkçe kéče halkasını atlıyor."
+    ]
+  }
+]

@@ -1,0 +1,897 @@
+[
+ {
+  "id": "cuma",
+  "word": "cuma",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "ar",
+  "ultimateOrigin": "ar",
+  "chain": [
+   {
+    "language": "ar",
+    "form": "cumˁa",
+    "meaning": "perşembe ile cumartesi arasındaki gün",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "ota",
+    "form": "cüma",
+    "meaning": "perşembe ile cumartesi arasındaki gün",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "cuma",
+    "meaning": "perşembe ile cumartesi arasındaki gün",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Perşembenin ardından, cumartesiden önce gelen gün.",
+  "currentMeaning": "Haftanın perşembe gününü izleyen ve cumartesi gününden önce gelen günü.",
+  "story": "Cuma, Arapça cum‘a sözüne dayanır; Türkçeye Farsça aracılığıyla geçmiş olması da mümkündür. Osmanlı Türkçesindeki cüma sözünün ilk hecesindeki ü, cuma biçiminde u olur. Azerbaycan Türkçesindeki cümə ile Özbekçedeki juma da bu gün adının başka dillerde aldığı, sesçe birbirine yakın biçimlerdir.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "cumartesi",
+    "relation": "birleşik"
+   }
+  ],
+  "alternatives": [
+   "Arapça biçimin Türkçeye Farsça aracılığıyla ulaşmış olması da mümkündür."
+  ],
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "cuma",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "anne",
+  "word": "anne",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "öz",
+  "donorLanguage": null,
+  "ultimateOrigin": "trk",
+  "chain": [
+   {
+    "language": "trk",
+    "form": "ana",
+    "meaning": "çocuğun annesi",
+    "period": null,
+    "reconstructed": true
+   },
+   {
+    "language": "ota",
+    "form": "anne",
+    "meaning": "çocuğun annesi",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "anne",
+    "meaning": "çocuk sahibi kadın",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Çocuk sahibi olan kadın; ana.",
+  "currentMeaning": "Bir çocuğun dünyaya gelmesiyle kurulan aile ilişkisinde ana olan kadın.",
+  "story": "Anne, Türkçenin eski ana sözüne dayanır; kökeni eńe biçimiyle de ilişkilendirilir. Eski Türkçede ana olarak bulunan bu akrabalık adı, Osmanlı Türkçesinde hem ana hem anne biçimleriyle karşımıza çıkar. Çuvaşçadaki anne sözü de aynı ailenin başka bir Türk dilindeki yakın akrabasıdır.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "annelik",
+    "relation": "türev"
+   }
+  ],
+  "alternatives": [
+   "Anne adı, Ana Türkçedeki ana biçiminin yanı sıra eńe biçimiyle de ilişkilendirilir."
+  ],
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "anne",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "damat",
+  "word": "damat",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "fa",
+  "ultimateOrigin": "fa",
+  "chain": [
+   {
+    "language": "fa",
+    "form": "dāmād",
+    "meaning": "güvey",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "ota",
+    "form": "dāmād",
+    "meaning": "güvey",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "damat",
+    "meaning": "evlenen erkek veya bir ailenin kızının kocası",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Evlenen erkek veya bir ailenin kızının kocası; güvey.",
+  "currentMeaning": "Evlenmekte olan erkek veya bir ailenin kızının kocası için kullanılan söz.",
+  "story": "Damat, Farsça dâmâd üzerinden evlenmek anlamındaki eski bir köke uzanır. Orta Farsçada da dâmâd biçiminde olan sözcük, Osmanlı Türkçesine dâmâd olarak geçmiştir. Türkçede sonundaki d sesinin t'ye dönüşmesiyle damat biçimini alır; sözcüğün kökünde yine evlilik bağı bulunur.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "damatlık",
+    "relation": "türev"
+   }
+  ],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "damat",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "pazartesi",
+  "word": "pazartesi",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "birleşik",
+  "donorLanguage": "tr",
+  "ultimateOrigin": "ota",
+  "chain": [
+   {
+    "language": "ota",
+    "form": "pazar ertesi",
+    "meaning": "pazardan sonraki gün",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "pazartesi",
+    "meaning": "pazarı izleyen gün",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Pazarın ardından, salıdan önce gelen gün.",
+  "currentMeaning": "Haftanın pazar gününü izleyen ve salı gününden önce gelen günü.",
+  "story": "Pazartesi, pazar ile ertesi sözlerinin birleşip kısalmasından oluşur. Osmanlı Türkçesindeki pazar ertesi ifadesinde iki parça ayrı ayrı görünürken birleşmede ertesi sözünün ilk hecesi düşer. Böylece bir günün başka bir güne göre yerini anlatan iki sözcük tek ada sığar.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "pazartesi",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "çarşamba",
+  "word": "çarşamba",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "fa",
+  "ultimateOrigin": "fa",
+  "chain": [
+   {
+    "language": "fa",
+    "form": "çahārşanbe",
+    "meaning": "cumartesiden dört gün sonraki gün",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "ota",
+    "form": "çarşanba",
+    "meaning": "salı ile perşembe arasındaki gün",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "çarşamba",
+    "meaning": "salı ile perşembe arasındaki gün",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Salının ardından, perşembeden önce gelen gün.",
+  "currentMeaning": "Haftanın salı gününü izleyen ve perşembe gününden önce gelen günü.",
+  "story": "Çarşamba, Farsçada dört sayısını şenbe ile birleştiren çahârşanbe sözünden gelir. Bu ad, cumartesiyi başlangıç alıp dört gün sonrasına ulaşan bir sayma düzenini yansıtır. Osmanlı Türkçesindeki çarşanba biçimi çarşambaya dönüşürken, gün adının içindeki dört sayısı daha az görünür olmuştur.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "çarşamba",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "cumartesi",
+  "word": "cumartesi",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "birleşik",
+  "donorLanguage": "tr",
+  "ultimateOrigin": "ar",
+  "chain": [
+   {
+    "language": "ar",
+    "form": "cumˁa",
+    "meaning": "cuma günü",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "ota",
+    "form": "cuma ertesi",
+    "meaning": "cumadan sonraki gün",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "cumartesi",
+    "meaning": "cumayı izleyen gün",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Cumanın ardından, pazardan önce gelen gün.",
+  "currentMeaning": "Haftanın cuma gününü izleyen ve pazar gününden önce gelen günü.",
+  "story": "Cumartesi, Arapçadan gelen cuma ile Türkçe ertesi sözünün kaynaşmasıyla doğar. Eski cuma ertesi ifadesi kısalırken iki sözcüğün sınırı silinmiş, cuma adının sonundaki a sesi birleşikte kalmıştır. Günün adı, iki dilin sözlerini bir araya getiren bu birleşmeyi saklar.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "cumartesi",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "sıfır",
+  "word": "sıfır",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "ar",
+  "ultimateOrigin": "ar",
+  "chain": [
+   {
+    "language": "ar",
+    "form": "ṣifr",
+    "meaning": "sıfır",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "ota",
+    "form": "sıfr",
+    "meaning": "sıfır",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "sıfır",
+    "meaning": "sayı yazımında kullanılan 0 işareti",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Sayı yazımında kullanılan 0 işaretinin adı.",
+  "currentMeaning": "Tek başına değer belirtmeyen, bir rakamın sağına yazıldığında değerini on katına çıkaran işaret.",
+  "story": "Sıfır, Arapça sifr sözünden gelir ve şifre sözcüğüyle aynı kökü paylaşır. Osmanlı Türkçesinde sıfr ve sıfır biçimleriyle kullanılan adın kısa biçimindeki f ile r arasına bir ünlü girmiştir. Sayı yazımındaki bir işaretle şifrenin adını buluşturan bağ, bu ortak Arapça kökte saklıdır.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "şifre",
+    "relation": "eş köken"
+   }
+  ],
+  "alternatives": null,
+  "funFact": "Arapça sifr, Sanskritçede hem boş hem sıfır anlamına gelen sözcüğün anlamını örnek almıştır.",
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "sıfır",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "milyon",
+  "word": "milyon",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "fr",
+  "ultimateOrigin": "fr",
+  "chain": [
+   {
+    "language": "fr",
+    "form": "million",
+    "meaning": "binin bin katı",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "ota",
+    "form": "milyon",
+    "meaning": "binin bin katı",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "milyon",
+    "meaning": "binin bin katı",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Binin bin katına eşit olan sayının adı.",
+  "currentMeaning": "Bin sayısının binle çarpılmasıyla elde edilen, 1.000.000 biçiminde yazılan sayı.",
+  "story": "Milyon, Fransızca million sözünden alınmıştır. Fransızca kaynak biçimi million, Osmanlı Türkçesindeki biçimi ise milyondur. Bugünkü Türkçede de milyon olarak kullanılan sözcük, bin kere bini, yani 1.000.000 sayısını anlatır; hem bu sayının değerini hem de adını karşılar.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "milyon",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "baş",
+  "word": "baş",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "öz",
+  "donorLanguage": null,
+  "ultimateOrigin": "trk",
+  "chain": [
+   {
+    "language": "trk",
+    "form": "baĺç",
+    "meaning": "kafa",
+    "period": null,
+    "reconstructed": true
+   },
+   {
+    "language": "ota",
+    "form": "baş",
+    "meaning": "kafa",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "baş",
+    "meaning": "bedenin beyni ve yüz organlarını barındıran bölümü",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Beyni ve yüz organlarını barındıran beden bölümü.",
+  "currentMeaning": "İnsan ve hayvan bedeninde beyni, gözleri, kulakları, burnu ve ağzı barındıran bölüm.",
+  "story": "Baş, Türkçenin en eski katmanındaki kafa anlamlı söze uzanır; Eski Türkçede de baş biçimi vardır. Osmanlı Türkçesindeki baş ile kullandığımız sözcük de hem biçim hem temel anlam bakımından örtüşür. Bu kısa beden adı, eski biçimini koruyarak dilin farklı dönemlerini birbirine bağlar.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "başlık",
+    "relation": "türev"
+   }
+  ],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "baş",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "göz",
+  "word": "göz",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "öz",
+  "donorLanguage": null,
+  "ultimateOrigin": "trk",
+  "chain": [
+   {
+    "language": "trk",
+    "form": "köŕ",
+    "meaning": "göz, görme",
+    "period": null,
+    "reconstructed": true
+   },
+   {
+    "language": "ota",
+    "form": "göz",
+    "meaning": "görmeyi sağlayan organ",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "göz",
+    "meaning": "görmeyi sağlayan organ",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Çevremizi görmemizi sağlayan duyu organı.",
+  "currentMeaning": "İnsanlarda ve hayvanlarda görme duyusunu sağlayan organ.",
+  "story": "Göz, Türkçenin en eski katmanında göz ve görme anlamlarını taşıyan köŕ biçimine uzanır. Osmanlı Türkçesinde göz biçimiyle kullanılan sözcükte, eski biçimin başındaki k sesinin yerini g almıştır. Görme organının bu kısa adı, sesleri değişirken görmeyle olan anlam bağını korumuştur.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "gözlük",
+    "relation": "türev"
+   }
+  ],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "göz",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "el",
+  "word": "el",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "öz",
+  "donorLanguage": null,
+  "ultimateOrigin": "otk",
+  "chain": [
+   {
+    "language": "otk",
+    "form": "elig",
+    "meaning": "elin bilekten parmaklara uzanan bütünü",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "ota",
+    "form": "el",
+    "meaning": "elin bilekten parmaklara uzanan bütünü",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "el",
+    "meaning": "kolun tutmaya yarayan uç bölümü",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Kolun bilekten parmak uçlarına uzanan bölümü.",
+  "currentMeaning": "Kolun bilekte başlayan, parmakları kapsayan ve nesneleri tutmaya yarayan uç bölümü.",
+  "story": "El, Eski Türkçedeki elig sözünün kısalmış biçimidir; iki heceli ad Türkçede tek heceye iner. Aynı sözcüğün Özbekçedeki ilik biçimi eski adın iki hecesini korurken Türkmencede de el denir. Nesneleri tutan elin adı, almak anlamındaki eski al- köküyle de bağlantılı olabilir; bu bağ kesin değildir.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "el",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "kan",
+  "word": "kan",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "öz",
+  "donorLanguage": null,
+  "ultimateOrigin": "trk",
+  "chain": [
+   {
+    "language": "trk",
+    "form": "kān",
+    "meaning": "damarlarda dolaşan kırmızı sıvı",
+    "period": null,
+    "reconstructed": true
+   },
+   {
+    "language": "ota",
+    "form": "kan",
+    "meaning": "damarlarda dolaşan kırmızı sıvı",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "kan",
+    "meaning": "damarlarda dolaşan kırmızı sıvı",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Damarlarda dolaşan, plazma ve yuvarlardan oluşan sıvı.",
+  "currentMeaning": "Damarlar içinde dolaşarak hücrelerin yaşamsal işlevlerine katılan kırmızı renkli sıvı.",
+  "story": "Kan, Türkçenin en eski katmanında uzun a sesiyle söylenen aynı adlı sözcüğe dayanır. Eski Türkçede de bulunan bu ad, Osmanlı Türkçesinde kan biçimiyle damarların içindeki kırmızı sıvıyı anlatır. Eski biçimle aradaki küçük ses farkına karşılık sözcüğün anlamındaki bağ değişmez.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "kanlı",
+    "relation": "türev"
+   }
+  ],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "kan",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "baba",
+  "word": "baba",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "yansıma",
+  "donorLanguage": null,
+  "ultimateOrigin": "ota",
+  "chain": [
+   {
+    "language": "ota",
+    "form": "baba",
+    "meaning": "çocuğun babası",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "baba",
+    "meaning": "çocuk sahibi erkek",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Çocuk sahibi olan erkek; peder.",
+  "currentMeaning": "Bir çocuğun dünyaya gelmesiyle kurulan aile ilişkisinde baba olan erkek.",
+  "story": "Baba, çocuk dilindeki seslerden doğan bir aile adıdır. Birçok dilde anne ve baba için papa, mama gibi benzer seslerden kurulu sözcükler bulunur. Türkçedeki baba da bu yaygın ses benzerliğini taşır; Osmanlı Türkçesindeki baba biçimi bugünkü Türkçede de değişmeden kullanılır.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "babalık",
+    "relation": "türev"
+   }
+  ],
+  "alternatives": null,
+  "funFact": "Azerbaycan Türkçesinde baba sözcüğü büyükbabayı anlatır.",
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "baba",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "dede",
+  "word": "dede",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "yansıma",
+  "donorLanguage": null,
+  "ultimateOrigin": "ota",
+  "chain": [
+   {
+    "language": "ota",
+    "form": "dede",
+    "meaning": "büyükbaba",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "dede",
+    "meaning": "torun sahibi erkek",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Torun sahibi olan erkek; büyükbaba.",
+  "currentMeaning": "Bir kimsenin annesinin ya da babasının babası olan erkek.",
+  "story": "Dede, çocuk dilindeki seslerden doğduğu düşünülen yakın aile adlarından biridir. Osmanlı Türkçesindeki dede biçimi büyükbabayı anlatır; Türkçede de torun sahibi erkek için kullanılır. Sözcüğün iki hecesi birbirinin aynısıdır; çocuk dilinin izi bu tekrarda da duyulur.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "dedelik",
+    "relation": "türev"
+   }
+  ],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "dede",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "teyze",
+  "word": "teyze",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "birleşik",
+  "donorLanguage": "tr",
+  "ultimateOrigin": "ota",
+  "chain": [
+   {
+    "language": "ota",
+    "form": "teyze",
+    "meaning": "annenin kız kardeşi",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "teyze",
+    "meaning": "annenin kız kardeşi",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Bir kimsenin annesinin kız kardeşi.",
+  "currentMeaning": "Bir kişinin annesiyle kardeş olan kadın; anne tarafından kadın akraba.",
+  "story": "Teyze, dayı ile eze sözlerinin birleşmesine bağlanan eski dayaza biçiminden gelir. Eski Anadolu Türkçesindeki dayaza, Osmanlı Türkçesinde teyze biçimini alırken birleşmenin parçaları da belirginliğini yitirmiştir. Türkmencedeki dayza sözü, bu eski biçime benzerliğiyle dikkat çeker.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "teyzelik",
+    "relation": "türev"
+   }
+  ],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "teyze",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "hala",
+  "word": "hala",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "ar",
+  "ultimateOrigin": "ar",
+  "chain": [
+   {
+    "language": "ar",
+    "form": "ḫāle",
+    "meaning": "annenin kız kardeşi",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "ota",
+    "form": "hala",
+    "meaning": "babanın kız kardeşi",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "hala",
+    "meaning": "babanın kız kardeşi",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Bir kimsenin babasının kız kardeşi.",
+  "currentMeaning": "Bir kişinin babasıyla kardeş olan kadın; baba tarafından kadın akraba.",
+  "story": "Hala, Arapçada annenin kız kardeşi anlamına gelen hâle sözünden alınmıştır. Sözcük Osmanlı Türkçesinde hala biçimini alırken annenin kız kardeşinden babanın kız kardeşine uzanan bir anlam değişimi gösterir. Akrabalığın derecesi aynı kalır, fakat aile ağacında sözcüğün işaret ettiği taraf değişir.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "hala",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "amca",
+  "word": "amca",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "türeme",
+  "donorLanguage": "trk",
+  "ultimateOrigin": "trk",
+  "chain": [
+   {
+    "language": "trk",
+    "form": "apa",
+    "meaning": "baba",
+    "period": null,
+    "reconstructed": true
+   },
+   {
+    "language": "ota",
+    "form": "amuca",
+    "meaning": "babanın erkek kardeşi",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "amca",
+    "meaning": "babanın erkek kardeşi",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Bir kimsenin babasının erkek kardeşi.",
+  "currentMeaning": "Bir kişinin babasıyla kardeş olan erkek; baba tarafından erkek akraba.",
+  "story": "Amca, baba anlamındaki eski apa sözüne ek getirilmesiyle oluşan bir akrabalık adına dayanır. Eski abıca ve abuca biçimleri, ardından amuca, sözcüğün geçirdiği ses değişimlerini gösterir. Amuca kısalıp amca olurken baba anlamındaki kök, babanın kardeşinin adında yaşamayı sürdürür.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "amcalık",
+    "relation": "türev"
+   }
+  ],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "amca",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "dayı",
+  "word": "dayı",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "öz",
+  "donorLanguage": null,
+  "ultimateOrigin": "trk",
+  "chain": [
+   {
+    "language": "trk",
+    "form": "tāy",
+    "meaning": "annenin erkek kardeşi",
+    "period": null,
+    "reconstructed": true
+   },
+   {
+    "language": "ota",
+    "form": "dayı",
+    "meaning": "annenin erkek kardeşi",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "dayı",
+    "meaning": "annenin erkek kardeşi",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Bir kimsenin annesinin erkek kardeşi.",
+  "currentMeaning": "Bir kişinin annesiyle kardeş olan erkek; anne tarafından erkek akraba.",
+  "story": "Dayı, Türkçenin en eski katmanında annenin erkek kardeşini anlatan tây biçimine uzanır. Eski biçimin başındaki t sesi d'ye dönüşmüş, sonuna gelen ünlüyle sözcük dayı biçimini almıştır. Osmanlı Türkçesinde de dayı olarak kullanılan bu akrabalık adında, anlamdan çok sesler değişmiştir.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "dayı",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ }
+]

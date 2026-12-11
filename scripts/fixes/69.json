@@ -1,0 +1,923 @@
+[
+ {
+  "id": "kara",
+  "word": "kara",
+  "rarity": "gündelik",
+  "partOfSpeech": "sıfat",
+  "formationType": "öz",
+  "donorLanguage": null,
+  "ultimateOrigin": "ota",
+  "chain": [
+   {
+    "language": "ota",
+    "form": "kara",
+    "meaning": "siyah, en koyu renk",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "kara",
+    "meaning": "siyah, ak ve beyaz karşıtı renk",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Siyah renkte olanı niteleyen, ak ve beyaz karşıtı söz.",
+  "currentMeaning": "Bir varlığı siyah rengiyle niteleyen, ak ve beyazın karşıtı olan sıfat.",
+  "story": "Kara, Eski Türkçeden gelen ve Osmanlı Türkçesinde de kara biçiminde kullanılan bir renk sözüdür. Azerbaycan Türkçesindeki qara, Türkmencedeki gara ve Özbekçedeki qora aynı sözcüğün akrabalarıdır. Bu dillerde ilk ses veya ilk ünlü değişse de biçimlerin hepsi aynı renk adıyla bağlantılıdır.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "kara",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "ocak",
+  "word": "ocak",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "öz",
+  "donorLanguage": null,
+  "ultimateOrigin": "trk",
+  "chain": [
+   {
+    "language": "trk",
+    "form": "*ōtčak",
+    "meaning": "ateş yakılan yer",
+    "period": null,
+    "reconstructed": true
+   },
+   {
+    "language": "ota",
+    "form": "ocak",
+    "meaning": "ateş yakılan yer",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "ocak",
+    "meaning": "yılın birinci ayı",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Yılın aralıktan sonra gelen birinci ayı.",
+  "currentMeaning": "Takvimde aralıktan sonra, şubattan önce gelen yılın birinci ayı.",
+  "story": "Ocak ayının adı, Türkçenin en eski katmanında ateş yakılan yeri anlatan sözcüğe dayanır. Ay adı olurken, Arapçada hem ateş yerini hem de takvim ayını anlatan kânun sözü anlam bakımından örnek alınmıştır. Böylece ateşin yakıldığı yerle yılın başlangıcı aynı sözcükte buluşmuştur.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": "Kânun, Rumi takvimde iki ayrı ayın adında yer alır.",
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "ocak",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "mart",
+  "word": "mart",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "la",
+  "ultimateOrigin": "la",
+  "chain": [
+   {
+    "language": "la",
+    "form": "martius",
+    "meaning": "mart ayı",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "mart",
+    "meaning": "yılın üçüncü ayı",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Yılın şubattan sonra gelen üçüncü ayı.",
+  "currentMeaning": "Takvimde şubat ile nisan arasında bulunan, yılın üçüncü ayı.",
+  "story": "Mart, Latince martius ay adına dayanır; Türkçedeki kısa biçimin gerisinde daha uzun bir ad vardır. Sözcüğün doğrudan Latinceden mi, Orta Yunanca aracılığıyla mı alındığı kesin değildir. Osmanlı Türkçesinde de mart olarak görülen bu ad, martiusun ilk dört harfini korur.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": [
+   "Sözcüğün Türkçeye Latince kökten doğrudan mı yoksa Orta Yunanca aracılığıyla mı geçtiği kesin değildir."
+  ],
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "mart",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "haziran",
+  "word": "haziran",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "ar",
+  "ultimateOrigin": "ar",
+  "chain": [
+   {
+    "language": "ar",
+    "form": "ḥazīrān",
+    "meaning": "haziran ayı",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "haziran",
+    "meaning": "yılın altıncı ayı",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Yılın mayıstan sonra gelen altıncı ayı.",
+  "currentMeaning": "Takvimde mayıs ile temmuz arasında yer alan, yılın altıncı ayı.",
+  "story": "Haziran, Arapçadaki hazîrân ve Süryanicedeki aynı ayı anlatan adla bağlantılıdır. Türkçeye Arapça üzerinden mi, doğrudan Süryaniceden mi geçtiği kesin değildir. Arapça hazîrân ile Türkçe haziran yan yana geldiğinde, ay adının sesçe ne kadar az değiştiği görülür.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": [
+   "Ay adının Türkçeye Arapça üzerinden mi yoksa doğrudan Süryaniceden mi geçtiği kesin değildir."
+  ],
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "haziran",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "eylül",
+  "word": "eylül",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "ar",
+  "ultimateOrigin": "ar",
+  "chain": [
+   {
+    "language": "ar",
+    "form": "eylūl",
+    "meaning": "eylül ayı",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "eylül",
+    "meaning": "yılın dokuzuncu ayı",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Yılın ağustostan sonra gelen dokuzuncu ayı.",
+  "currentMeaning": "Takvimde ağustos ile ekim arasında bulunan, ilkgüz de denen dokuzuncu ay.",
+  "story": "Eylül, Arapçadaki eylûl ve Süryanicedeki eylôl ay adlarıyla bağlantılıdır. Türkçeye bu iki dilden hangisi aracılığıyla geçtiği konusunda farklı açıklamalar vardır. Arapça biçimdeki û ile Süryanice biçimdeki ô, Türkçedeki eylülün ü sesinden ayrılır; üç biçimin geri kalanı birbirine çok yakındır.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": [
+   "Ay adının Türkçeye Arapçadan mı yoksa Süryaniceden mi geçtiği konusunda farklı açıklamalar vardır."
+  ],
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "eylül",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "ekim",
+  "word": "ekim",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "türeme",
+  "donorLanguage": "tr",
+  "ultimateOrigin": "tr",
+  "chain": [
+   {
+    "language": "tr",
+    "form": "ek-",
+    "meaning": "tohumu toprağa bırakmak",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "ekim",
+    "meaning": "yılın onuncu ayı",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Yılın eylülden sonra gelen onuncu ayı.",
+  "currentMeaning": "Takvimde eylül ile kasım arasında bulunan, yılın onuncu ayı.",
+  "story": "Ekim, tohumu toprağa bırakmayı anlatan ekmek fiiline -im ekinin getirilmesiyle oluşur. Bu türemiş söz, Türkçede hem ekmek işini hem de takvimde yılın onuncu ayını anlatır. Bir tarım eylemi, kökü ve aldığı ekle birlikte bir ayın adına sığmış; ekmek ile ekim arasındaki bağ korunmuştur.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "ekmek",
+    "relation": "akraba"
+   }
+  ],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "ekim",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "kasım",
+  "word": "kasım",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "ar",
+  "ultimateOrigin": "ar",
+  "chain": [
+   {
+    "language": "ar",
+    "form": "ḳāsim",
+    "meaning": "Türkçedeki ay adının kaynağı olan söz",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "ota",
+    "form": "kasım",
+    "meaning": "kasım ayı",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "kasım",
+    "meaning": "yılın on birinci ayı",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Yılın ekimden sonra gelen on birinci ayı.",
+  "currentMeaning": "Takvimde ekim ile aralık arasında bulunan, son teşrin de denen on birinci ay.",
+  "story": "Kasım, Arapça kâsim sözünden gelir ve Osmanlı Türkçesinde kasım biçimiyle kullanılmıştır. Türkçede yılın on birinci ayını anlatır; aynı ay için ikinci teşrin, son teşrin ve teşrinisani adları da kullanılır. Kasım ayrıca kışın başlangıcı sayılan günden Hıdırellez'in ilk gününe kadar süren altı aylık dönemin de adıdır.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "kasım",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "aralık",
+  "word": "aralık",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "türeme",
+  "donorLanguage": "tr",
+  "ultimateOrigin": "tr",
+  "chain": [
+   {
+    "language": "tr",
+    "form": "ara",
+    "meaning": "iki şeyin ortasındaki yer",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "aralık",
+    "meaning": "yılın on ikinci ayı",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Yılın kasımdan sonra gelen on ikinci ayı.",
+  "currentMeaning": "Takvimde kasım ile ocak arasında bulunan, yılın on ikinci ve son ayı.",
+  "story": "Aralık, iki şeyin ortasındaki yeri anlatan ara sözüne -lık ekinin getirilmesiyle oluşur. Osmanlı Türkçesinde de aralık biçimiyle bulunan bu sözcük, Türkçede yılın on ikinci ayının da adıdır. Bir mekân ilişkisini anlatan ara, bu türemiş biçimin içinde takvimdeki bir zaman dilimine bağlanır.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "aralık",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "lacivert",
+  "word": "lacivert",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "fa",
+  "ultimateOrigin": "fa",
+  "chain": [
+   {
+    "language": "fa",
+    "form": "lācverd",
+    "meaning": "mavi süs taşı ve onun rengi",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "lacivert",
+    "meaning": "morla mavinin birleştiği renk",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Morla mavinin karışmasından oluşan renk.",
+  "currentMeaning": "Mor ve mavi renklerin karışımıyla oluşan rengi adlandıran sözcük.",
+  "story": "Lacivert, Farsçada mavi bir süs taşını ve onun rengini anlatan lâcverd sözünden gelir. Osmanlı Türkçesinde lâceverd biçimi de bulunan sözcük, Türkçede morla mavinin birleştiği renge karşılık gelir. Renk adının gerisinde, gök rengindeki bir taşla kurulmuş somut bir bağ vardır.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "lacivertlik",
+    "relation": "türev"
+   }
+  ],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "lacivert",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "eflatun",
+  "word": "eflatun",
+  "rarity": "az-bilinen",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "ar",
+  "ultimateOrigin": "grc",
+  "chain": [
+   {
+    "language": "grc",
+    "form": "Plátōn",
+    "meaning": "Eski Yunan filozofu Platon'un adı",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "ar",
+    "form": "eflāṭūn",
+    "meaning": "Platon'un Arapçadaki adı",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "eflatun",
+    "meaning": "açık mor renk",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Mavi, kırmızı ve az beyazla oluşan açık mor.",
+  "currentMeaning": "Maviyle kırmızıya çok az beyaz katılmasıyla oluşan, lila da denen açık mor renk.",
+  "story": "Eflatun, Eski Yunan filozofu Platon'un Arapçadaki adından gelir. Yunanca Pláton adı Arapçada eflâtûn biçimini almış, oradan Türkçeye geçerek açık mor bir rengin adı olmuştur. Böylece filozofun adı Türkçede iki ayrı kullanım kazanır: kişi adı olarak Eflatun, renk adı olarak eflatun.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "eflatuni",
+    "relation": "türev"
+   }
+  ],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "eflatun",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "turkuaz",
+  "word": "turkuaz",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "fr",
+  "ultimateOrigin": "fro",
+  "chain": [
+   {
+    "language": "fro",
+    "form": "turquoise",
+    "meaning": "Türk taşı nitelemesi",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "fr",
+    "form": "turquoise",
+    "meaning": "firuze taşı ve rengi",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "turkuaz",
+    "meaning": "mavi, yeşil ve beyaz karışımı renk",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Mavi, yeşil ve beyazın birleştiği firuze rengi.",
+  "currentMeaning": "Mavi, yeşil ve beyazın karışmasıyla oluşan, firuze adıyla da bilinen renk.",
+  "story": "Turkuaz, Eski Fransızcada Türk taşı anlamına gelen bir nitelemeye uzanır. Fransızca turquoise hem firuze taşını hem de onun rengini anlatır; Türkçeye geçen turkuaz da bu renk bağını taşır. Sözcüğün geçmişinde bir taşın adıyla Türk adı aynı noktada buluşur.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "turkuaz",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "bej",
+  "word": "bej",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "fr",
+  "ultimateOrigin": "fr",
+  "chain": [
+   {
+    "language": "fr",
+    "form": "beige",
+    "meaning": "sarıya yaklaşan açık kahverengi",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "bej",
+    "meaning": "sarıya yaklaşan açık kahverengi",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Sarıya yaklaşan açık bir kahverengi tonu.",
+  "currentMeaning": "Açık kahverenginin sarıya dönük tonunu belirten renk adı.",
+  "story": "Bej, Fransızca beige sözünden alınmıştır. Fransızca beige biçimi Türkçede bej olmuş, sözcüğün anlamı ise değişmeden kalmıştır. Her iki dilde de sarıya çalan açık kahverengiyi anlatan bu renk adı, Türkçede “bu renkte olan” anlamında sıfat olarak da kullanılır.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "bej",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "bordo",
+  "word": "bordo",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "fr",
+  "ultimateOrigin": "fr",
+  "chain": [
+   {
+    "language": "fr",
+    "form": "bordeaux",
+    "meaning": "şarap tortusunu andıran renk",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "bordo",
+    "meaning": "morla kırmızının birleştiği renk",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Şarap tortusunu andıran mor ve kırmızı karışımı.",
+  "currentMeaning": "Morla kırmızının karışmasıyla oluşan, şarap tortusuna benzetilen renk.",
+  "story": "Bordo, Fransızca bordeaux sözünden Türkçeye geçmiştir. Türkçede mor ile kırmızının karışımından oluşan, şarap tortusunu andıran rengi anlatır. Fransızca biçim Türkçede bordo biçimini almış; sözcük hem bu rengin adı hem de bu renkte olan şeyleri niteleyen bir söz olmuştur.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "bordo",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "al",
+  "word": "al",
+  "rarity": "az-bilinen",
+  "partOfSpeech": "sıfat",
+  "formationType": "öz",
+  "donorLanguage": null,
+  "ultimateOrigin": "trk",
+  "chain": [
+   {
+    "language": "trk",
+    "form": "āl",
+    "meaning": "kırmızı",
+    "period": null,
+    "reconstructed": true
+   },
+   {
+    "language": "ota",
+    "form": "al",
+    "meaning": "kırmızı",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "al",
+    "meaning": "kırmızı",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Bir varlığın kırmızı olduğunu belirten söz.",
+  "currentMeaning": "Bir nesneyi veya yüzeyi kırmızı rengiyle niteleyen sıfat.",
+  "story": "Al, Türkçenin en eski katmanına uzanan ve kırmızıyı anlatan kısa bir renk sözüdür. Eski biçiminde a sesi uzundur; Eski Türkçede de bulunan bu ad, Osmanlı Türkçesinde al olarak sürer. Sözcüğün geçmişi boyunca renk anlamı korunurken uzun ünlüsü kısa bir a sesine dönüşür.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "al",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "ak",
+  "word": "ak",
+  "rarity": "az-bilinen",
+  "partOfSpeech": "sıfat",
+  "formationType": "öz",
+  "donorLanguage": null,
+  "ultimateOrigin": "ota",
+  "chain": [
+   {
+    "language": "ota",
+    "form": "ak",
+    "meaning": "beyaz",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "ak",
+    "meaning": "beyaz",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Kar ve süt renginde olanı niteleyen söz.",
+  "currentMeaning": "Karın veya sütün rengini taşıyan varlıkları niteleyen, siyahın karşıtı olan sıfat.",
+  "story": "Ak, Osmanlı Türkçesinde de beyaz anlamıyla kullanılan eski bir Türkçe renk adıdır. Sözcüğün geçmişteki biçimiyle şimdiki biçimi arasında ses ya da anlam bakımından bir değişiklik yoktur. İki harfe sığan bu kısa ad, tek hecelik yapısını da beyazla olan bağını da korumuştur.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "aklık",
+    "relation": "türev"
+   }
+  ],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "ak",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "boz",
+  "word": "boz",
+  "rarity": "az-bilinen",
+  "partOfSpeech": "isim",
+  "formationType": "öz",
+  "donorLanguage": null,
+  "ultimateOrigin": "trk",
+  "chain": [
+   {
+    "language": "trk",
+    "form": "boŕ",
+    "meaning": "açık toprak tonu",
+    "period": null,
+    "reconstructed": true
+   },
+   {
+    "language": "ota",
+    "form": "boz",
+    "meaning": "açık toprak tonu",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "boz",
+    "meaning": "açık toprak tonu",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Toprağı andıran açık bir renk tonu.",
+  "currentMeaning": "Toprak renginin açık tonunu karşılayan renk adı.",
+  "story": "Boz, Türkçenin en eski katmanındaki açık toprak rengini anlatan söze dayanır. Osmanlı Türkçesinde de boz olan bu kısa adın bir akrabası, Özbekçedeki bo‘z sözcüğüdür. Böylece üç harflik renk adı, hem Türkçenin geçmişine hem de başka bir Türk dilindeki benzerine bağlanır.",
+  "firstAttestation": null,
+  "relatives": [
+   {
+    "word": "bozarmak",
+    "relation": "türev"
+   }
+  ],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "boz",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "şubat",
+  "word": "şubat",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "ar",
+  "ultimateOrigin": "syc",
+  "chain": [
+   {
+    "language": "syc",
+    "form": "şbāṭ",
+    "meaning": "bir ayın adı",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "ar",
+    "form": "şubāt",
+    "meaning": "yılın ikinci ayı",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "şubat",
+    "meaning": "yılın ikinci ayı",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Yılın ocaktan sonra gelen ikinci ayı.",
+  "currentMeaning": "Takvim yılının ikinci ayında kullanılan, küçük ay ve gücük ay adlarıyla da karşılanan ad.",
+  "story": "Şubat, Arapça şubât üzerinden Süryanicedeki şbât ay adına uzanır. Süryanice biçimin başında yan yana duran ş ve b seslerinin arasına Arapçada bir u girer; sözcük şubât olur. Türkçedeki şubat, bu Arapça biçime dayanır ve Süryanicedeki ay adının ş, b, t seslerini aynı sırayla taşır.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "şubat",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "nisan",
+  "word": "nisan",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "ar",
+  "ultimateOrigin": "akk",
+  "chain": [
+   {
+    "language": "akk",
+    "form": "nisannu",
+    "meaning": "bir ayın adı",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "ar",
+    "form": "nīsān",
+    "meaning": "nisan ayı",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "nisan",
+    "meaning": "yılın dördüncü ayı",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Yılın marttan sonra gelen dördüncü ayı.",
+  "currentMeaning": "Takvimde mart ile mayıs arasında bulunan, april adıyla da karşılanan dördüncü ay.",
+  "story": "Nisan, Akatçada “başlangıç, ilk” anlamındaki nîsu sözüne uzanan bir ay adıdır. Bu kökten gelen nisannu, Arapçada nîsân biçimini almış ve Türkçeye nisan olarak geçmiştir. Takvimde dördüncü sırada duran ayın adı, kökeninde bir sıra sayısından çok başlangıç düşüncesini taşır.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "nisan",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "mayıs",
+  "word": "mayıs",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "el",
+  "ultimateOrigin": "la",
+  "chain": [
+   {
+    "language": "la",
+    "form": "Maius",
+    "meaning": "mayıs ayı",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "el",
+    "form": "Máios",
+    "meaning": "mayıs ayı",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "mayıs",
+    "meaning": "yılın beşinci ayı",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Yılın nisandan sonra gelen beşinci ayı.",
+  "currentMeaning": "Takvimde nisan ile haziran arasında yer alan, yılın beşinci ayı.",
+  "story": "Mayıs, adını Latince Maius aracılığıyla Roma tanrıçası Maia'dan alır. Maia'nın adı Büyük Hanım anlamını taşır; ondan türeyen ay adı Yunancada Máios biçimini almıştır. Türkçeye Rumcadan geçen mayısın içinde, bir tanrıçanın özel adından bir takvim sözüne dönüşen bu eski adın izi bulunur.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": "Maia'nın bayramı mayıs ayının başında kutlanırdı.",
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "mayıs",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ },
+ {
+  "id": "ağustos",
+  "word": "ağustos",
+  "rarity": "gündelik",
+  "partOfSpeech": "isim",
+  "formationType": "alıntı",
+  "donorLanguage": "el",
+  "ultimateOrigin": "la",
+  "chain": [
+   {
+    "language": "la",
+    "form": "Augustus",
+    "meaning": "Roma imparatorunun unvanı ve bir ayın adı",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "el",
+    "form": "Ávgustos",
+    "meaning": "ağustos ayı",
+    "period": null,
+    "reconstructed": false
+   },
+   {
+    "language": "tr",
+    "form": "ağustos",
+    "meaning": "yılın sekizinci ayı",
+    "period": null,
+    "reconstructed": false
+   }
+  ],
+  "shortMeaning": "Yılın temmuzdan sonra gelen sekizinci ayı.",
+  "currentMeaning": "Takvimde temmuz ile eylül arasında bulunan, yılın sekizinci ayı.",
+  "story": "Ağustos, Roma imparatoru Octavianus'un Augustus unvanına uzanan Latince ay adından gelir. Bu ad Yunancada Ávgustos biçimini almış, Türkçeye de Yunanca üzerinden ağustos olarak geçmiştir. Bir imparatorun unvanı, farklı dillerin takvimlerinde kullanılan ortak bir ay adına dönüşmüştür.",
+  "firstAttestation": null,
+  "relatives": [],
+  "alternatives": null,
+  "funFact": null,
+  "sources": [
+   {
+    "name": "TDK Güncel Türkçe Sözlük",
+    "ref": "ağustos",
+    "url": null
+   }
+  ],
+  "confidence": "orta",
+  "reviewed": false
+ }
+]

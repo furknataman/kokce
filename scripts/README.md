@@ -11,6 +11,7 @@ kökünden (`koken/`) çalıştırılır.
 | `prompts/generate_batch.md` | Codex üretim prompt'u (sürüm başlıkta, şu an **v14**). `{{WORDS}}` ve `{{SOURCES}}` yer tutucuları. |
 | `prompts/verify_batch.md` | Bağımsız doğrulayıcı prompt'u (v2). `{{ITEMS}}` yer tutucusu. |
 | `fetch_sources.py` | Nişanyan ve TDK kayıtlarını indirir. |
+| `fetch_wiktionary.py` | Nişanyan'a erişilemeyen kelimelere Vikisözlük (tr + en) köken bölümünü ikincil bağlam olarak ekler. |
 | `generate_batch.py` | Kelime listesinden parti üretir (`codex exec`). |
 | `crosscheck.py` | Üretilmiş partiyi kaynaklarla programatik karşılaştırır. |
 | `validate_words.py` | Parti dosyasını veya birleşik `words.json`'u doğrular. |
