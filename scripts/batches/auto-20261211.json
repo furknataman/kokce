@@ -1,0 +1,354 @@
+[
+  {
+    "id": "ordu",
+    "word": "ordu",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "ordo",
+        "meaning": "karargâh, hükümdar sarayı",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "ota",
+        "form": "ordu",
+        "meaning": "asker topluluğu",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "ordu",
+        "meaning": "bir devletin silahlı kuvvetleri",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Bir ülkenin bütün askerî kuvvetleri.",
+    "currentMeaning": "Bir devlete bağlı silahlı kuvvetleri bir bütün olarak karşılayan ad.",
+    "story": "Ordunun eski biçimi olan ordo, askerlerin kendisini değil, karargâhı ya da hükümdarın sarayını adlandırıyordu. Osmanlı Türkçesinde ordu dendiğinde bir yerde toplanan askerler de bu adla anılıyordu. Bugün sözcük bir yerin değil, bir devletin silahlı kuvvetlerinin ortak adıdır.",
+    "firstAttestation": null,
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "ordu",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "dalkavuk",
+    "word": "dalkavuk",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "birleşik",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "tr",
+    "chain": [
+      {
+        "language": "tr",
+        "form": "kavuk",
+        "meaning": "üzerine sarık sarılabilen başlık",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "dalkavuk",
+        "meaning": "çıkar umduğu kişiye yaranmaya çalışan kimse",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Çıkar umduğu kişiyi ölçüsüzce öven kimse.",
+    "currentMeaning": "Kendisine yararı dokunacak birine yaranmak için abartılı bir hayranlık gösteren kişi.",
+    "story": "Dalkavuk adının ikinci parçası, başa giyilen kavuktur; ilk parçanın hangi söz olduğu ise tartışmalıdır. Bir açıklama sarık sarılmamış bir kavuğu, öteki birine yaranmak için kavuk sallamayı öne çıkarır. Bugün bu ad, bir çıkar umduğu kişiyi övgüye boğan kimse için kullanılır.",
+    "firstAttestation": null,
+    "relatives": [],
+    "alternatives": [
+      "Tietze ile Ayverdi ilk öğeyi “çıplak” anlamındaki dal olarak açıklar.",
+      "Nişanyan ilk öğeyi dalmak fiiline bağlar ve kavuk sallamak deyimine işaret eder."
+    ],
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "dalkavuk",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "arkadaş",
+    "word": "arkadaş",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "tr",
+    "chain": [
+      {
+        "language": "tr",
+        "form": "arka",
+        "meaning": "sırt; destek olan kişi",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "arkadaş",
+        "meaning": "sevgi ve anlayışla birbirine bağlı kişilerden her biri",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Karşılıklı sevgi ve anlayışla bağlanılan kişi.",
+    "currentMeaning": "Aralarında sevgi ve anlayışa dayanan bir yakınlık bulunan kişilerden her biri.",
+    "story": "Arkadaş adının temelindeki arka, insanın sırtı kadar dar günde ona destek olan kişiyi de anlatır. Ortaklık bildiren -daş eki, yoldaş sözünde yolun paylaşılmasını nasıl dile getiriyorsa burada da iki kişiyi birbirine bağlar. Bugün arkadaşlıkta öne çıkan, bu iki kişinin birbirine gösterdiği sevgi ve anlayıştır.",
+    "firstAttestation": null,
+    "relatives": [
+      {
+        "word": "arkadaşlık",
+        "relation": "türev"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "arkadaş",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "konak",
+    "word": "konak",
+    "rarity": "gündelik",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "konak",
+        "meaning": "konuk; yolculukta kalınan yer",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "ota",
+        "form": "konak",
+        "meaning": "yolculukta kalınan yer",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "konak",
+        "meaning": "iri ve görkemli konut",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Büyüklüğü ve görkemiyle öne çıkan ev.",
+    "currentMeaning": "Hem büyüklüğü hem de gösterişiyle dikkat çeken konut.",
+    "story": "Konağın geçmişinde, hem yolculukta kalınan yeri hem de orada ağırlanan konuğu anlatan eski bir Türkçe ad vardır. Bu ad Osmanlı Türkçesinde de konak biçimini korurken bugünkü kullanımında yapının kendisi öne çıkar. Artık bir eve konak dendiğinde orada kimin kaldığından çok evin büyüklüğü ve gösterişi anlaşılır.",
+    "firstAttestation": null,
+    "relatives": [
+      {
+        "word": "konuk",
+        "relation": "eş köken"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "konak",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "yaramaz",
+    "word": "yaramaz",
+    "rarity": "gündelik",
+    "partOfSpeech": "sıfat",
+    "formationType": "türeme",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "tr",
+    "chain": [
+      {
+        "language": "tr",
+        "form": "yara-",
+        "meaning": "bir işe uygun olmak, fayda sağlamak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "yaramaz",
+        "meaning": "belli bir işe uygun olmayan, yarar sağlamayan",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Amaca uygun düşmeyen, yarar sağlamayan.",
+    "currentMeaning": "Belirli bir ihtiyacı karşılamayan ya da yapılacak iş için elverişli olmayan.",
+    "story": "Yaramazın çıkış noktası, bir iş görmeyi ya da bir ihtiyacı karşılamayı anlatan yaramak fiilidir. Bir araç için söylenen “Bu işe yaramaz” sözünde, fiilin olumsuz biçimi o aracın istenen işi görmediğini bildirir. Aynı söz sıfat olarak kullanıldığında bir şeyin amaca uygun olmadığını anlatır.",
+    "firstAttestation": null,
+    "relatives": [
+      {
+        "word": "yaramak",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "yaramaz",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "sancak",
+    "word": "sancak",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "türeme",
+    "donorLanguage": "tr",
+    "ultimateOrigin": "otk",
+    "chain": [
+      {
+        "language": "otk",
+        "form": "sanç-",
+        "meaning": "sivri bir şeyi batırmak",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "sançak",
+        "meaning": "mızrak; mızrağa bağlanan flama",
+        "period": "Orta Türkçe",
+        "reconstructed": false
+      },
+      {
+        "language": "ota",
+        "form": "sancak",
+        "meaning": "bayrak; bir vilayetin alt bölümü",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "sancak",
+        "meaning": "özellikle askerî birliklere verilen işlemeli bayrak",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Özellikle askerî birliklere verilen işlemeli bayrak.",
+    "currentMeaning": "Genellikle bir askerî birliğe verilen, gönderi ve saçakları olan, üzerine yazı işlenmiş bayrak.",
+    "story": "Sancağın adı, sivri bir şeyi saplamayı anlatan Eski Türkçe sanç- fiiline dayanır. Orta Türkçede sançak hem mızrağın hem de mızrağa takılan flamanın adıydı; Osmanlı Türkçesinde sancak denince bayrak da anlaşılırdı. Bugün bir askerî birliğin sancağında mızrağın değil, ona takılan bayrağın adı yaşar.",
+    "firstAttestation": null,
+    "relatives": [
+      {
+        "word": "sancı",
+        "relation": "akraba"
+      }
+    ],
+    "alternatives": null,
+    "funFact": "Osmanlı yönetiminde bir vilayetin alt bölümlerine de sancak denirdi.",
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "sancak",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  },
+  {
+    "id": "kopuz",
+    "word": "kopuz",
+    "rarity": "az-bilinen",
+    "partOfSpeech": "isim",
+    "formationType": "öz",
+    "donorLanguage": null,
+    "ultimateOrigin": "trk",
+    "chain": [
+      {
+        "language": "trk",
+        "form": "kopuŕ",
+        "meaning": "bir tür telli çalgı",
+        "period": null,
+        "reconstructed": true
+      },
+      {
+        "language": "tr",
+        "form": "kopuz",
+        "meaning": "telli çalgı",
+        "period": "Eski Anadolu Türkçesi",
+        "reconstructed": false
+      },
+      {
+        "language": "ota",
+        "form": "kopuz",
+        "meaning": "yuvarlağa yakın gövdeli telli saz",
+        "period": null,
+        "reconstructed": false
+      },
+      {
+        "language": "tr",
+        "form": "kopuz",
+        "meaning": "ozanların çaldığı telli saz",
+        "period": null,
+        "reconstructed": false
+      }
+    ],
+    "shortMeaning": "Türk ozanlarının çaldığı telli saz.",
+    "currentMeaning": "Türk müzik geleneğinde ozanların şiirlerine eşlik etmek için çaldıkları telli saz.",
+    "story": "Kopuzun adı, Türk dillerinin ortak geçmişinde telli bir çalgıyı karşılayan söze uzanır. Eski Anadolu Türkçesinde kopuz diye anılan sazın adı Osmanlı Türkçesinde de aynı kaldı; bu adla anılan çalgının gövdesi yuvarlağa yakındı. Bugün kopuz dendiğinde ozanın elindeki telli saz anlaşılır.",
+    "firstAttestation": null,
+    "relatives": [],
+    "alternatives": null,
+    "funFact": null,
+    "sources": [
+      {
+        "name": "TDK Güncel Türkçe Sözlük",
+        "ref": "kopuz",
+        "url": null
+      }
+    ],
+    "confidence": "orta",
+    "reviewed": false
+  }
+]
